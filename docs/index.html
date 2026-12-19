@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE SCENEST — Santa Fe Art & Gallery Calendar</title>
+  <meta name="description" content="A curated calendar of Santa Fe gallery openings, museum exhibitions, and art events featuring The Scenest weekly newsletter alongside Santa Fe Reporter, Santa Fe New Mexican, and Southwest Contemporary.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container masthead-wrap">
+      <a href="#calendar" class="masthead-link" aria-label="The Scenest Home">
+        <div class="scenest-logo" role="img" aria-label="SCENEST">
+          <span class="panel p-1">S</span>
+          <span class="panel p-2">C</span>
+          <span class="panel p-3">E</span>
+          <span class="panel p-4">N</span>
+          <span class="panel p-5">E</span>
+          <span class="panel p-6">S</span>
+          <span class="panel p-7">T</span>
+        </div>
+        <div class="masthead-meta">
+          <span id="masthead-issue">No. 55</span>
+          <span class="masthead-tagline">Santa Fe Art &amp; Gallery Calendar</span>
+          <span id="masthead-date">12/10/12/17</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button class="nav-tab active" data-view="calendar" id="tab-calendar">Upcoming Calendar</button>
+        <button class="nav-tab" data-view="archive" id="tab-archive">Newsletter Archive</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Slim editorial jump bar for instant navigation -->
+  <div class="jump-bar" id="jump-bar">
+    <div class="container jump-bar-inner">
+      <a href="#featured-section" class="jump-link">Featured</a>
+      <a href="#featured-guides" class="jump-link" id="jump-guides-link">Guide</a>
+      <a href="#calendar-section" class="jump-link jump-link--primary" id="jump-calendar-link">Calendar &darr;</a>
+      <a href="#ongoing-section" class="jump-link" id="jump-ongoing-link">On View</a>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <!-- ==================== CALENDAR VIEW ==================== -->
+    <div id="view-calendar" class="view active">
+      <!-- Featured in The Scenest Spotlight -->
+      <section class="featured-section" id="featured-section" aria-labelledby="featured-heading">
+        <div class="section-header-bar">
+          <div>
+            <p class="eyebrow" id="featured-eyebrow">Weekly Picks from The Scenest</p>
+            <h2 id="featured-heading" class="section-title">Featured in The Scenest</h2>
+          </div>
+          <div class="featured-header-actions">
+            <button class="btn-outline" id="btn-read-full-edition">Read Full Issue &rarr;</button>
+          </div>
+        </div>
+        <p class="featured-intro" id="featured-edition-subtitle"></p>
+
+        <div id="featured-grid" class="featured-grid-2col" role="region" aria-label="Featured events from The Scenest">
+          <div class="loading-state">Loading featured picks from The Scenest...</div>
+        </div>
+
+        <div id="featured-guides" class="featured-guides-wrap"></div>
+      </section>
+
+      <!-- Weekly Epigraph Interlude (echoing The Scenest newsletter's print soul) -->
+      <div id="epigraph-interlude" class="epigraph-interlude" hidden></div>
+
+      <!-- Unified Santa Fe Art Calendar -->
+      <section class="calendar-section" id="calendar-section" aria-labelledby="calendar-heading">
+        <div class="section-header-bar">
+          <div>
+            <p class="eyebrow">Santa Fe Reporter · Santa Fe New Mexican · Southwest Contemporary</p>
+            <h2 id="calendar-heading" class="section-title">Art, Gallery &amp; Museum Calendar</h2>
+          </div>
+          <div class="calendar-header-right">
+            <div class="updated-meta" id="updated-meta"></div>
+            <div class="view-mode-toggle" role="group" aria-label="Calendar display mode">
+              <button class="view-mode-btn active" data-mode="list" id="mode-list" title="List view" aria-label="List view">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </button>
+              <button class="view-mode-btn" data-mode="month" id="mode-month" title="Month calendar view" aria-label="Month calendar view">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="calendar-explainer" id="calendar-explainer"></p>
+
+        <!-- Clean scope tabs: Events & Openings (default) | On View | All -->
+        <div class="scope-tabs" id="scope-tabs" role="tablist" aria-label="Calendar scope">
+          <button class="scope-tab active" data-scope="events" role="tab" aria-selected="true" type="button">Events &amp; Openings <span class="scope-count" id="scope-count-events">0</span></button>
+          <button class="scope-tab" data-scope="onview" role="tab" aria-selected="false" type="button">On View <span class="scope-count" id="scope-count-onview">0</span></button>
+          <button class="scope-tab" data-scope="all" role="tab" aria-selected="false" type="button">All <span class="scope-count" id="scope-count-all">0</span></button>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls-panel" id="controls-panel">
+          <div class="controls-top-row">
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="search-input" placeholder="Search exhibitions, artists, galleries, museums..." autocomplete="off">
+            </div>
+
+            <button class="btn-toggle filters-toggle" id="btn-mobile-filters" type="button" aria-expanded="false" aria-controls="filters-collapsible">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+              <span>Filters</span>
+              <span class="active-filter-badge" id="active-filter-badge" hidden>0</span>
+            </button>
+
+            <button class="btn-toggle" id="btn-openings-only" title="Show openings, receptions & dated special events only">
+              Openings
+            </button>
+
+            <button class="btn-toggle" id="btn-saved-only" title="Show saved events only" aria-label="Show saved events only">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              <span id="saved-count">0</span>
+            </button>
+          </div>
+
+          <div class="filter-row when-always-row">
+            <span class="filter-label">When</span>
+            <div class="pill-group" id="date-pills">
+              <button class="pill active" data-value="all">Any Date</button>
+              <button class="pill" data-value="today">Today</button>
+              <button class="pill" data-value="weekend">This Weekend</button>
+              <button class="pill" data-value="week">Next 7 Days</button>
+              <button class="pill" data-value="month">This Month</button>
+              <span class="date-picker-wrap">
+                <button class="pill date-picker-trigger" id="btn-date-picker" type="button">Pick Dates ▾</button>
+                <div class="date-picker-popover" id="date-picker-popover" hidden>
+                  <div class="date-picker-fields">
+                    <label>
+                      <span>From</span>
+                      <input type="date" id="date-range-start">
+                    </label>
+                    <label>
+                      <span>To</span>
+                      <input type="date" id="date-range-end">
+                    </label>
+                  </div>
+                  <div class="date-picker-actions">
+                    <button class="btn-link" id="date-range-clear" type="button">Clear</button>
+                    <button class="btn-primary-sm" id="date-range-apply" type="button">Apply</button>
+                  </div>
+                </div>
+              </span>
+            </div>
+          </div>
+
+          <div class="filters-collapsible" id="filters-collapsible">
+            <div class="filter-row">
+              <span class="filter-label">Venue</span>
+              <div class="select-wrap" style="flex: 0 1 320px;">
+                <select id="venue-filter" aria-label="Filter by venue">
+                  <option value="all">All Venues &amp; Galleries</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="filter-row">
+              <span class="filter-label">Area</span>
+              <div class="pill-group" id="neighborhood-pills">
+                <button class="pill active" data-value="all">All Areas</button>
+              </div>
+            </div>
+
+            <div class="filter-row">
+              <span class="filter-label">Type</span>
+              <div class="pill-group" id="category-pills">
+                <button class="pill active" data-value="all">All Types</button>
+              </div>
+            </div>
+
+            <div class="filter-row">
+              <span class="filter-label">Source</span>
+              <div class="pill-group" id="source-pills">
+                <button class="pill active" data-value="all">All Sources</button>
+                <button class="pill" data-value="The Scenest">The Scenest</button>
+                <button class="pill" data-value="Southwest Contemporary">Southwest Contemporary</button>
+                <button class="pill" data-value="Santa Fe Reporter">SF Reporter</button>
+                <button class="pill" data-value="Santa Fe New Mexican">SF New Mexican</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="results-bar">
+            <span id="results-count">Showing 0 events</span>
+            <div class="results-actions">
+              <button class="btn-link" id="btn-export-saved" style="display: none;">Export Saved (.ics)</button>
+              <button class="btn-link" id="btn-reset-filters" style="display: none;">Reset Filters</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="events-container" class="events-container">
+          <div class="loading-state">Loading Santa Fe art calendar...</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== ARCHIVE VIEW ==================== -->
+    <div id="view-archive" class="view">
+      <section class="archive-section" aria-labelledby="archive-heading">
+        <div class="section-header-bar">
+          <div>
+            <p class="eyebrow">Past &amp; Current Weekly Editions</p>
+            <h2 id="archive-heading" class="section-title">Newsletter Archive</h2>
+          </div>
+          <div id="archive-selector" class="archive-selector"></div>
+        </div>
+
+        <article id="archive-reader" class="archive-reader">
+          <div class="loading-state">Loading newsletter archive...</div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>THE SCENEST</strong> · Santa Fe Art &amp; Culture Guide
+      </div>
+      <p class="footer-note">
+        Weekly editorial selections from <em>The Scenest</em> (Rose Media, Santa Fe, NM), paired with live gallery &amp; museum listings from
+        <a href="https://sfreporter.com/cal" target="_blank" rel="noopener noreferrer">Santa Fe Reporter</a>,
+        <a href="https://www.santafenewmexican.com/calendar/" target="_blank" rel="noopener noreferrer">Santa Fe New Mexican</a>, and
+        <a href="https://southwestcontemporary.com/events/" target="_blank" rel="noopener noreferrer">Southwest Contemporary</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Event & Featured Detail Slide-Over Drawer -->
+  <div id="detail-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" hidden>
+    <div class="drawer-mobile-handle" aria-hidden="true"></div>
+    <div class="drawer-header">
+      <span class="drawer-eyebrow" id="drawer-eyebrow">Event Details</span>
+      <button class="drawer-close" id="drawer-close" aria-label="Close panel" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=17"></script>
+</body>
+</html>

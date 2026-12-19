@@ -1,0 +1,39 @@
+name: Update Santa Fe Art Calendar
+
+on:
+  schedule:
+    # Runs daily at 13:00 UTC (6:00 AM MST / 7:00 AM MDT)
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build and refresh calendar data
+        run: npm run update:prod
+
+      - name: Commit updated calendar JSON
+        run: |
+          if git diff --quiet docs/events.json docs/editions.json; then
+            echo "No calendar changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/events.json docs/editions.json
+          git commit -m "Auto-update Santa Fe art calendar"
+          git push

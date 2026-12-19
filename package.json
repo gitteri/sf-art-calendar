@@ -1,0 +1,36 @@
+{
+  "name": "scenest-online",
+  "version": "1.0.0",
+  "description": "Santa Fe art events calendar & archive featuring The Scenest weekly newsletter picks alongside Santa Fe Reporter, Santa Fe New Mexican, and Southwest Contemporary.",
+  "main": "dist/build_calendar.js",
+  "scripts": {
+    "build": "tsc",
+    "update": "ts-node src/build_calendar.ts",
+    "update:prod": "npm run build && node dist/build_calendar.js",
+    "import:newsletter": "ts-node src/import_newsletter.ts",
+    "serve": "npx -y http-server docs -p 3000 -c-1",
+    "test": "node tests/e2e.mjs"
+  },
+  "keywords": [
+    "santa-fe",
+    "art",
+    "galleries",
+    "museums",
+    "calendar",
+    "the-scenest"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "string-similarity": "^4.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/string-similarity": "^4.0.2",
+    "playwright-core": "^1.66.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
