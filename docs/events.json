@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-19T14:49:32.960Z",
+    "updatedAt": "2026-12-19T17:30:44.301Z",
     "totalEvents": 458,
     "featuredMatches": 4,
     "latestEditionNumber": 56,
@@ -1389,46 +1389,6 @@
       "occurrenceCount": 13
     },
     {
-      "id": "sfreporter-20434625-2026-12-19",
-      "title": "Julia Roberts - Sueños de Colores",
-      "venue": "New Concept Gallery",
-      "address": "610A Canyon Road",
-      "city": "Santa Fe",
-      "startDate": "2026-12-19T19:00:00.000Z",
-      "endDate": "2026-12-20T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "The exhibit will showcase an assortment of southwestern settings that, while informed by real locations, largely exist only in the local artist's dreams; through Sunday, Jan. 3, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/s6V7AgfDrUm27h4VM56nwQ.large.jpg",
-      "listingUrl": "http://www.newconceptgallery.com",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/julia-roberts-suenos-de-colores/20434625"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/julia-roberts-suenos-de-colores/20434625"
-        }
-      ],
-      "venueUrl": "https://www.newconceptgallery.com",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Jan 3",
-      "runStartDate": "2026-12-19T19:00:00.000Z",
-      "runEndDate": "2027-01-04T00:00:00.000Z",
-      "occurrenceCount": 14
-    },
-    {
       "id": "sfreporter-20434581-2026-12-19",
       "title": "Paul Shapiro - Southwest by Northwest",
       "venue": "New Concept Gallery",
@@ -1468,6 +1428,46 @@
       "runStartDate": "2026-12-19T19:00:00.000Z",
       "runEndDate": "2027-01-16T00:00:00.000Z",
       "occurrenceCount": 24
+    },
+    {
+      "id": "sfreporter-20434625-2026-12-19",
+      "title": "Julia Roberts - Sueños de Colores",
+      "venue": "New Concept Gallery",
+      "address": "610A Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2026-12-19T19:00:00.000Z",
+      "endDate": "2026-12-20T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The exhibit will showcase an assortment of southwestern settings that, while informed by real locations, largely exist only in the local artist's dreams; through Sunday, Jan. 3, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/s6V7AgfDrUm27h4VM56nwQ.large.jpg",
+      "listingUrl": "http://www.newconceptgallery.com",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/julia-roberts-suenos-de-colores/20434625"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/julia-roberts-suenos-de-colores/20434625"
+        }
+      ],
+      "venueUrl": "https://www.newconceptgallery.com",
+      "neighborhood": "Canyon Road",
+      "displayDate": "On view · Through Jan 3",
+      "runStartDate": "2026-12-19T19:00:00.000Z",
+      "runEndDate": "2027-01-04T00:00:00.000Z",
+      "occurrenceCount": 14
     },
     {
       "id": "sfreporter-20547377-2026-12-19",
