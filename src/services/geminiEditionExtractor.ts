@@ -4,7 +4,7 @@ import { EventCategory } from '../types/event';
 import { mapWithConcurrency } from '../utils/concurrency';
 import type { ParsedCampaignPage } from './constantContactArchive';
 
-const DEFAULT_GEMINI_MODEL = 'gemini-flash-latest';
+const DEFAULT_GEMINI_MODEL = 'gemini-flash-lite-latest';
 
 const VALID_CATEGORIES = new Set<EventCategory>([
   'Opening / Reception',

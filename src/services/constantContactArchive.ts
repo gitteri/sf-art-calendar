@@ -269,7 +269,8 @@ export async function syncConstantContactArchive(
   let added = 0;
   let upgraded = 0;
   let skipped = 0;
-  let extractionsRun = 0;
+  let extractionAttempts = 0;
+  let geminiHalted = false;
   const seenArchiveKeys = new Set<string>();
 
   for (const activity of activities) {
@@ -314,9 +315,10 @@ export async function syncConstantContactArchive(
       }
 
       // Upgrade panels-only editions when GEMINI_API_KEY becomes available
-      if (match.extractionStatus === 'panels-only' && geminiReady && extractionsRun < maxPerRun) {
+      if (match.extractionStatus === 'panels-only' && geminiReady && !geminiHalted && extractionAttempts < maxPerRun) {
+        extractionAttempts++;
         try {
-          console.log(`[CC Archive] Upgrading ${match.slug} (${page.subject}) with Gemini Vision...`);
+          console.log(`[CC Archive] Upgrading ${match.slug} (${page.subject}) with Gemini Vision (${extractionAttempts}/${maxPerRun})...`);
           const extracted = await extractEditionWithGemini(page, match.slug);
           const merged: ScenestEdition = {
             ...extracted,
@@ -331,10 +333,15 @@ export async function syncConstantContactArchive(
           fs.writeFileSync(path.join(editionsDir, `${match.slug}.json`), JSON.stringify(merged, null, 2) + '\n', 'utf8');
           Object.assign(match, merged);
           upgraded++;
-          extractionsRun++;
           continue;
         } catch (err: any) {
-          console.warn(`[CC Archive] Gemini extraction failed for ${match.slug}: ${err.message}`);
+          const status = err?.response?.status;
+          const detail = err?.response?.data?.error?.message || err.message;
+          console.warn(`[CC Archive] Gemini extraction failed for ${match.slug}: ${status ? `HTTP ${status} ` : ''}${detail}`);
+          if ([400, 401, 403, 404, 429].includes(status)) {
+            console.warn('[CC Archive] Stopping further Gemini calls for this run.');
+            geminiHalted = true;
+          }
         }
       }
 
@@ -349,9 +356,10 @@ export async function syncConstantContactArchive(
     usedSlugs.add(slug);
 
     let newEdition: ScenestEdition;
-    if (geminiReady && extractionsRun < maxPerRun) {
+    if (geminiReady && !geminiHalted && extractionAttempts < maxPerRun) {
+      extractionAttempts++;
       try {
-        console.log(`[CC Archive] Extracting new issue ${slug} (${page.subject}) with Gemini Vision...`);
+        console.log(`[CC Archive] Extracting new issue ${slug} (${page.subject}) with Gemini Vision (${extractionAttempts}/${maxPerRun})...`);
         newEdition = await extractEditionWithGemini(page, slug);
         newEdition.slug = slug;
         newEdition.sourceCampaignUrl = page.campaignUrl;
@@ -359,9 +367,14 @@ export async function syncConstantContactArchive(
         newEdition.graphicPanels = page.panels;
         newEdition.sourceType = 'constant-contact-archive';
         newEdition.extractionStatus = 'complete';
-        extractionsRun++;
       } catch (err: any) {
-        console.warn(`[CC Archive] Gemini extraction failed for ${slug}, saving panels-only fallback: ${err.message}`);
+        const status = err?.response?.status;
+        const detail = err?.response?.data?.error?.message || err.message;
+        console.warn(`[CC Archive] Gemini extraction failed for ${slug}, saving panels-only fallback: ${status ? `HTTP ${status} ` : ''}${detail}`);
+        if ([400, 401, 403, 404, 429].includes(status)) {
+          console.warn('[CC Archive] Stopping further Gemini calls for this run.');
+          geminiHalted = true;
+        }
         newEdition = buildPanelsOnlyEdition(page, slug, number);
       }
     } else {
