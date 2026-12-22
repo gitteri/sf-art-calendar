@@ -5,6 +5,7 @@ import { mapWithConcurrency } from '../utils/concurrency';
 import type { ParsedCampaignPage } from './constantContactArchive';
 
 const DEFAULT_GEMINI_MODEL = 'gemini-flash-lite-latest';
+const FALLBACK_GEMINI_MODELS = ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'];
 
 const VALID_CATEGORIES = new Set<EventCategory>([
   'Opening / Reception',
@@ -202,7 +203,8 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is not configured');
   }
-  const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_GEMINI_MODEL;
+  const primaryModel = process.env.GEMINI_MODEL?.trim() || DEFAULT_GEMINI_MODEL;
+  const modelsToTry = Array.from(new Set([primaryModel, ...FALLBACK_GEMINI_MODELS]));
 
   // Download panel images concurrently (keep ordering intact)
   const downloaded = await mapWithConcurrency(page.panels, 4, async (panel, idx) => ({
@@ -226,21 +228,44 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
     throw new Error(`No graphic panels could be downloaded for ${page.campaignUrl}`);
   }
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const res = await axios.post(
-    endpoint,
-    {
-      contents: [{ role: 'user', parts }],
-      generationConfig: {
-        temperature: 0.1,
-        responseMimeType: 'application/json'
+  let res: any;
+  let lastErr: any;
+  for (let i = 0; i < modelsToTry.length; i++) {
+    const model = modelsToTry[i];
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        res = await axios.post(
+          endpoint,
+          {
+            contents: [{ role: 'user', parts }],
+            generationConfig: {
+              temperature: 0.1,
+              responseMimeType: 'application/json'
+            }
+          },
+          {
+            timeout: 120000,
+            headers: { 'Content-Type': 'application/json' }
+          }
+        );
+        lastErr = undefined;
+        break;
+      } catch (err: any) {
+        lastErr = err;
+        const status = err?.response?.status;
+        const retryable = status === 503 || status === 500 || status === 429 || err?.code === 'ECONNABORTED';
+        if (!retryable) throw err;
+        const delayMs = attempt === 1 ? 4000 : 8000;
+        console.warn(`[Gemini Extractor] ${model} attempt ${attempt} failed (${status ? `HTTP ${status}` : err.message}); ${attempt < 2 ? `retrying in ${delayMs / 1000}s...` : 'trying fallback model...'}`);
+        await new Promise(resolve => setTimeout(resolve, delayMs));
       }
-    },
-    {
-      timeout: 120000,
-      headers: { 'Content-Type': 'application/json' }
     }
-  );
+    if (!lastErr) break;
+  }
+  if (lastErr || !res) {
+    throw lastErr || new Error('All Gemini models failed');
+  }
 
   const rawText = res.data?.candidates?.[0]?.content?.parts
     ?.map((p: any) => p.text || '')
