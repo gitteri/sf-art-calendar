@@ -144,12 +144,24 @@ export async function fetchArchiveActivities(
 }
 
 export async function fetchCampaignPage(activity: ArchiveActivity): Promise<ParsedCampaignPage> {
-  const res = await axios.get<string>(activity.campaignUrl, {
-    timeout: 25000,
-    maxRedirects: 5,
-    responseType: 'text',
-    headers: { 'User-Agent': 'TheScenestCalendarBot/1.0' }
-  });
+  let res: any;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      res = await axios.get<string>(activity.campaignUrl, {
+        timeout: 25000,
+        maxRedirects: 5,
+        responseType: 'text',
+        headers: { 'User-Agent': 'TheScenestCalendarBot/1.0' }
+      });
+      break;
+    } catch (err: any) {
+      if (err?.response?.status === 429 && attempt < 2) {
+        await new Promise(resolve => setTimeout(resolve, 3500));
+        continue;
+      }
+      throw err;
+    }
+  }
 
   const resolvedUrl = res.request?.res?.responseUrl || activity.campaignUrl;
   const aid = extractAidFromUrl(resolvedUrl);
@@ -204,7 +216,7 @@ function buildPanelsOnlyEdition(page: ParsedCampaignPage, slug: string, number: 
     slug,
     number,
     dateRangeLabel: page.dateRangeLabel || 'Weekly Edition',
-    shortDateLabel: page.shortDateLabel || `No. ${number}`,
+    shortDateLabel: page.shortDateLabel || (number > 0 ? `No. ${number}` : 'Guide'),
     sentAt: page.sentAt,
     subject: page.subject,
     sender: 'Santa Fe Art Scene <joshua@rosecreative.ccsend.com>',
@@ -278,6 +290,59 @@ export async function syncConstantContactArchive(
       skipped++;
       continue;
     }
+
+    // Fast path: skip re-fetching conta.cc when we already stored this exact campaignUrl
+    const urlMatch = existing.find(ed => ed.sourceCampaignUrl === activity.campaignUrl);
+    if (urlMatch && urlMatch.graphicPanels && urlMatch.graphicPanels.length > 0) {
+      if (urlMatch.extractionStatus !== 'panels-only' || !geminiReady || geminiHalted || extractionAttempts >= maxPerRun) {
+        skipped++;
+        continue;
+      }
+      extractionAttempts++;
+      const cachedPage: ParsedCampaignPage = {
+        campaignUrl: activity.campaignUrl,
+        resolvedUrl: activity.campaignUrl,
+        aid: urlMatch.constantContactAid,
+        subject: urlMatch.subject,
+        ogDescription: `${urlMatch.number ? `SCENEST ${urlMatch.number}: ` : ''}${urlMatch.dateRangeLabel}`,
+        issueNumber: urlMatch.number || undefined,
+        dateRangeLabel: urlMatch.dateRangeLabel,
+        shortDateLabel: urlMatch.shortDateLabel,
+        sentAt: urlMatch.sentAt,
+        panels: urlMatch.graphicPanels
+      };
+      try {
+        console.log(`[CC Archive] Upgrading ${urlMatch.slug} (${cachedPage.subject}) with Gemini Vision (${extractionAttempts}/${maxPerRun})...`);
+        const extracted = await extractEditionWithGemini(cachedPage, urlMatch.slug);
+        const merged: ScenestEdition = {
+          ...extracted,
+          slug: urlMatch.slug,
+          number: extracted.number || urlMatch.number,
+          sourceCampaignUrl: cachedPage.campaignUrl,
+          constantContactAid: cachedPage.aid,
+          graphicPanels: cachedPage.panels,
+          sourceType: 'constant-contact-archive',
+          extractionStatus: 'complete'
+        };
+        fs.writeFileSync(path.join(editionsDir, `${urlMatch.slug}.json`), JSON.stringify(merged, null, 2) + '\n', 'utf8');
+        Object.assign(urlMatch, merged);
+        upgraded++;
+        continue;
+      } catch (err: any) {
+        const status = err?.response?.status;
+        const detail = err?.response?.data?.error?.message || err.message;
+        console.warn(`[CC Archive] Gemini extraction failed for ${urlMatch.slug}: ${status ? `HTTP ${status} ` : ''}${detail}`);
+        if ([400, 401, 403, 404, 429].includes(status)) {
+          console.warn('[CC Archive] Stopping further Gemini calls for this run.');
+          geminiHalted = true;
+        }
+        skipped++;
+        continue;
+      }
+    }
+
+    // Small pacing delay avoids Constant Contact 429s when fetching multiple new campaigns
+    await new Promise(resolve => setTimeout(resolve, 400));
 
     let page: ParsedCampaignPage;
     try {

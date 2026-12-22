@@ -230,6 +230,7 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
 
   let res: any;
   let lastErr: any;
+  let parsed: RawGeminiExtraction | undefined;
   for (let i = 0; i < modelsToTry.length; i++) {
     const model = modelsToTry[i];
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
@@ -240,7 +241,7 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
           {
             contents: [{ role: 'user', parts }],
             generationConfig: {
-              temperature: 0.1,
+              temperature: attempt === 1 ? 0.1 : 0,
               responseMimeType: 'application/json'
             }
           },
@@ -249,35 +250,34 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
             headers: { 'Content-Type': 'application/json' }
           }
         );
+        const rawText = res.data?.candidates?.[0]?.content?.parts
+          ?.map((p: any) => p.text || '')
+          .join('')
+          .trim();
+        if (!rawText) {
+          throw new Error('Gemini returned an empty response');
+        }
+        const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+        parsed = JSON.parse(cleaned) as RawGeminiExtraction;
         lastErr = undefined;
         break;
       } catch (err: any) {
         lastErr = err;
         const status = err?.response?.status;
-        const retryable = status === 503 || status === 500 || status === 429 || err?.code === 'ECONNABORTED';
+        const isJsonError = err instanceof SyntaxError || /empty response/i.test(err?.message || '');
+        const retryable = isJsonError || status === 503 || status === 500 || status === 429 || err?.code === 'ECONNABORTED';
         if (!retryable) throw err;
-        const delayMs = attempt === 1 ? 4000 : 8000;
-        console.warn(`[Gemini Extractor] ${model} attempt ${attempt} failed (${status ? `HTTP ${status}` : err.message}); ${attempt < 2 ? `retrying in ${delayMs / 1000}s...` : 'trying fallback model...'}`);
+        const delayMs = isJsonError ? 1500 : attempt === 1 ? 4000 : 8000;
+        const reason = status ? `HTTP ${status}` : err.message;
+        console.warn(`[Gemini Extractor] ${model} attempt ${attempt} failed (${reason}); ${attempt < 2 ? `retrying in ${delayMs / 1000}s...` : 'trying fallback model...'}`);
         await new Promise(resolve => setTimeout(resolve, delayMs));
       }
     }
-    if (!lastErr) break;
+    if (!lastErr && parsed) break;
   }
-  if (lastErr || !res) {
+  if (lastErr || !parsed) {
     throw lastErr || new Error('All Gemini models failed');
   }
-
-  const rawText = res.data?.candidates?.[0]?.content?.parts
-    ?.map((p: any) => p.text || '')
-    .join('')
-    .trim();
-
-  if (!rawText) {
-    throw new Error('Gemini returned an empty response');
-  }
-
-  const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
-  const parsed = JSON.parse(cleaned) as RawGeminiExtraction;
 
   const issueNumber = page.issueNumber || Number(parsed.issueNumber) || 0;
   const usedIds = new Set<string>();

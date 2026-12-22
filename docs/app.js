@@ -1138,7 +1138,9 @@
       selector.innerHTML = state.editions
         .map(ed => {
           const active = ed.slug === state.activeEditionSlug ? 'active' : '';
-          return `<button class="pill ${active}" data-edition-slug="${escapeHtml(ed.slug)}">No. ${ed.number} · ${escapeHtml(ed.shortDateLabel || ed.dateRangeLabel)}</button>`;
+          const label = ed.number > 0 ? `No. ${ed.number}` : 'Special';
+          const dateLabel = ed.shortDateLabel && ed.shortDateLabel !== 'No. 0' ? ed.shortDateLabel : ed.dateRangeLabel;
+          return `<button class="pill ${active}" data-edition-slug="${escapeHtml(ed.slug)}">${label} · ${escapeHtml(dateLabel)}</button>`;
         })
         .join('');
     }
@@ -1178,7 +1180,7 @@
 
       reader.innerHTML = `
         <header class="edition-header">
-          <p class="edition-kicker">The Scenest · Issue No. ${edition.number} · ${escapeHtml(edition.dateRangeLabel)}</p>
+          <p class="edition-kicker">The Scenest · ${edition.number > 0 ? `Issue No. ${edition.number}` : 'Special Edition'} · ${escapeHtml(edition.dateRangeLabel)}</p>
           <h3 class="edition-subject">${escapeHtml(edition.subject)}</h3>
           <div class="archive-header-actions">${modeToggleHtml}${originalLinkHtml}</div>
         </header>
@@ -1236,7 +1238,7 @@
 
     reader.innerHTML = `
       <header class="edition-header">
-        <p class="edition-kicker">The Scenest · Issue No. ${edition.number} · ${escapeHtml(edition.dateRangeLabel)}</p>
+        <p class="edition-kicker">The Scenest · ${edition.number > 0 ? `Issue No. ${edition.number}` : 'Special Edition'} · ${escapeHtml(edition.dateRangeLabel)}</p>
         <h3 class="edition-subject">${escapeHtml(edition.subject)}</h3>
         ${
           edition.leadArtist
