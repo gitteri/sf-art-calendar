@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Repo guide for **THE SCENEST — Santa Fe Art & Gallery Calendar** (`https://gitteri.github.io/sf-art-calendar/`).
-Static site served from `docs/` (GitHub Pages on `main`), built by a deterministic TypeScript pipeline with **no LLM/AI dependency**.
+Static site served from `docs/` (GitHub Pages on `main`), built by a TypeScript pipeline. Calendar aggregation/deduplication is deterministic (no LLM); newsletter ingestion uses Constant Contact's public archive JSON + optional Gemini Vision (`GEMINI_API_KEY`) because *The Scenest* emails are exported from InDesign as stacked JPG panels.
 
 ## Common Commands
 
@@ -21,7 +21,9 @@ npm test                  # Run 27 Playwright E2E checks in tests/e2e.mjs (saves
 - **Santa Fe New Mexican**: CitySpark API (`portalSlug: 'SFNewMexican'`, `ppid: 7184`, `calendarBaseUrl: 'https://www.santafenewmexican.com/calendar/'`).
 - **Southwest Contemporary**: WordPress Tribe Events REST API (`southwestcontemporary.com/wp-json/tribe/events/v1/events`), filtered to Santa Fe metro.
 - **Chunking**: CitySpark caps results around ~1,000 rows per query. `src/services/cityspark.ts` queries 12 months in **3-month chunks** so later months aren't truncated.
-- **No AI/LLM pipeline**: All 3 calendars return structured JSON; deduplication is deterministic (`src/utils/dedup.ts`); newsletters parse via `cheerio` (`src/services/newsletterParser.ts`).
+- **Constant Contact archive**: `src/services/constantContactArchive.ts` polls `https://campaignlp.constantcontact.com/v1/archive/a07ejrqwynd0/activities?limit=100` (zero auth; opt-in per campaign so other Rose Media client emails stay private). Dedupe by `aid` / URL / normalized subject & date (subjects occasionally duplicate issue numbers).
+- **Gemini Vision extraction**: `src/services/geminiEditionExtractor.ts` runs only when `GEMINI_API_KEY` is set and only for new or `panels-only` editions (never re-bills already-extracted issues, never overwrites curated `no-55.json` / `no-56.json`). Without `GEMINI_API_KEY`, new issues still save as `panels-only` so the Archive renders the designer's exact JPG panels + clickable links.
+- **No AI for calendar feeds**: All 3 calendars return structured JSON; deduplication is deterministic (`src/utils/dedup.ts`); manual `.eml`/`.html` imports parse via `cheerio` (`src/services/newsletterParser.ts`).
 - **Visual Arts filtering**: Keep `tag 3` (Visual Arts) events unless they match `EXCLUDE_TITLE_REGEX` or are purely non-visual. Don't require the literal word `"gallery"` or `"exhibition"`.
 - **Never infer `isOngoing` from description text**: Matching `"through "` or `"on view"` in descriptions misclassifies single-day talks/openings as ongoing shows (previously dropped 431 real events down to 43). Only `collapseOngoingSeries()` sets `isOngoing: true`, and only for true multi-day exhibitions (`3+` days, excluding Openings, Talks/Tours, Workshops, Markets, and recurring dated programs).
 - **Distinct same-day events**: Do not merge e.g. `Opening Reception` with `Artist Talk` or `Workshop` at the same venue on the same day (`isDistinctEventType()` in `src/utils/dedup.ts`).
@@ -29,7 +31,8 @@ npm test                  # Run 27 Playwright E2E checks in tests/e2e.mjs (saves
   - `listingUrl` / `ticketUrl` = actual underlying gallery/organizer event page.
   - `sourceLinks` = actual source permalink (`sfreporter.com/calendar#!/details/<slug>/<PId>`, `santafenewmexican.com/calendar/#!/details/<slug>/<PId>`, `southwestcontemporary.com/event/...`, or `#archive/<slug>`).
 - **Venues & districts**: Consolidate aliases/casing via `canonicalizeVenueDisplay()`, map official sites via `getVenueWebsite()`, and classify Santa Fe districts via `src/utils/neighborhoods.ts`.
-- **Newsletter archives**: Stored in `data/editions/no-NN.json` (currently `no-55.json` and `no-56.json`). `linkScenestEditions()` enriches matching calendar events with Joshua's writeups and backfills live images/URLs/`onViewLabel` onto edition picks.
+- **Newsletter archives**: Stored in `data/editions/*.json` (curated `no-55.json` / `no-56.json` plus auto-synced Constant Contact archive issues). `linkScenestEditions()` enriches matching calendar events with Joshua's writeups and backfills live images/URLs/`onViewLabel` onto edition picks.
+- **Subscribe link**: `https://lp.constantcontactpages.com/sl/iRaTuGG/THESCENEST` (linked from header action bar and footer).
 - **No fake artwork**: Never AI-generate images for real artists/exhibitions; missing photos come from live calendar backfills or future `.eml`/`.html` imports.
 
 ## Frontend UX Invariants (`docs/`)
@@ -57,7 +60,8 @@ npm test                  # Run 27 Playwright E2E checks in tests/e2e.mjs (saves
 
 ## Known Follow-Ups
 
-- **Automated Gmail/IMAP ingestion**: Stubbed in `src/services/gmailIngest.ts` with config placeholders in `env.example`. Next step is connecting a dedicated Gmail inbox (`imapflow` + `mailparser`) to feed HTML bodies into `parseScenestHtml()`.
+- **Custom domain (`thescenest.com`)**: Do **not** commit `docs/CNAME` until after repo transfer & DNS records (`@` A records + `www` CNAME) are configured, otherwise the current `gitteri.github.io/sf-art-calendar/` URL redirects early.
+- **Add `GEMINI_API_KEY` secret**: After repo transfer, add `GEMINI_API_KEY` in GitHub Repository Secrets so the Action extracts structured Featured cards from archived InDesign panels (and upgrades any `panels-only` issues).
 - **Refining `Exhibition` default tag**: In `src/services/cityspark.ts`, recurring museum catch-alls like *MoCNA Free Fridays* and *Fine Art Friday* currently fall through to `Exhibition`; optionally tighten so they tag `Museum` only.
 - **Redesigning `Export Saved (.ics)`**: Decide on an intuitive UX before re-exposing the hidden button.
 - **Custom domain**: Optional `docs/CNAME` (mirroring `sf-playlist`).

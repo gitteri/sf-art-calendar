@@ -9,6 +9,7 @@
     meta: null,
     editions: [],
     activeEditionSlug: null,
+    archiveViewMode: 'readable', // 'readable' | 'panels'
     activeView: 'calendar',
     calendarMode: 'list', // 'list' | 'month'
     calendarScope: 'events', // 'events' | 'onview'
@@ -491,8 +492,12 @@
     applyHashRoute();
   }
 
+  function getLatestFeaturedEdition() {
+    return state.editions.find(ed => ed.featuredPicks && ed.featuredPicks.length > 0) || state.editions[0];
+  }
+
   function populateMasthead() {
-    const latest = state.editions[0];
+    const latest = getLatestFeaturedEdition();
     if (latest) {
       const issueEl = document.getElementById('masthead-issue');
       const dateEl = document.getElementById('masthead-date');
@@ -609,7 +614,7 @@
     const subtitle = document.getElementById('featured-edition-subtitle');
     if (!grid) return;
 
-    const latest = state.editions[0];
+    const latest = getLatestFeaturedEdition();
     if (!latest || !latest.featuredPicks?.length) {
       grid.innerHTML = `<div class="empty-state">No featured newsletter picks imported yet.</div>`;
       if (guidesWrap) guidesWrap.innerHTML = '';
@@ -1139,6 +1144,50 @@
     }
 
     const edition = state.editions.find(e => e.slug === state.activeEditionSlug) || state.editions[0];
+    const hasReadableContent = Boolean(
+      (edition.featuredPicks && edition.featuredPicks.length > 0) ||
+      (edition.introEssay && edition.introEssay.length > 0) ||
+      (edition.guides && edition.guides.length > 0)
+    );
+    const hasPanels = Boolean(edition.graphicPanels && edition.graphicPanels.length > 0);
+    const showingPanels = hasPanels && (!hasReadableContent || state.archiveViewMode === 'panels');
+
+    const modeToggleHtml =
+      hasReadableContent && hasPanels
+        ? `
+          <div class="archive-mode-toggle" role="group" aria-label="Issue display format">
+            <button class="pill ${!showingPanels ? 'active' : ''}" data-archive-mode="readable" type="button">Readable View</button>
+            <button class="pill ${showingPanels ? 'active' : ''}" data-archive-mode="panels" type="button">Original Issue</button>
+          </div>
+        `
+        : '';
+
+    const originalLinkHtml = edition.sourceCampaignUrl
+      ? `<a class="btn-outline" href="${escapeHtml(edition.sourceCampaignUrl)}" target="_blank" rel="noopener noreferrer">Open in Constant Contact &nearr;</a>`
+      : '';
+
+    if (showingPanels) {
+      const panelsHtml = edition.graphicPanels
+        .map((panel, i) => {
+          const imgTag = `<img src="${escapeHtml(panel.imageUrl)}" alt="${escapeHtml(panel.alt || `Issue No. ${edition.number} panel ${i + 1}`)}" loading="lazy">`;
+          return panel.linkUrl
+            ? `<a class="archive-panel-link" href="${escapeHtml(panel.linkUrl)}" target="_blank" rel="noopener noreferrer">${imgTag}</a>`
+            : imgTag;
+        })
+        .join('');
+
+      reader.innerHTML = `
+        <header class="edition-header">
+          <p class="edition-kicker">The Scenest · Issue No. ${edition.number} · ${escapeHtml(edition.dateRangeLabel)}</p>
+          <h3 class="edition-subject">${escapeHtml(edition.subject)}</h3>
+          <div class="archive-header-actions">${modeToggleHtml}${originalLinkHtml}</div>
+        </header>
+        <div class="archive-panels-stack">${panelsHtml}</div>
+        ${edition.publisherFooter ? `<p style="text-align:center; font-size:12px; color:var(--ink-muted); margin-top:32px; padding-top:16px; border-top:1px solid var(--border);">${escapeHtml(edition.publisherFooter)}</p>` : ''}
+      `;
+      return;
+    }
+
     const epigraphHtml = edition.epigraph
       ? `
         <blockquote class="edition-epigraph">
@@ -1194,6 +1243,7 @@
             ? `<p class="edition-dateline">Cover Artwork: ${escapeHtml(edition.leadArtist)}${edition.leadArtworkTitle ? ` — <em>${escapeHtml(edition.leadArtworkTitle)}</em>` : ''}</p>`
             : ''
         }
+        ${modeToggleHtml || originalLinkHtml ? `<div class="archive-header-actions">${modeToggleHtml}${originalLinkHtml}</div>` : ''}
       </header>
       ${epigraphHtml}
       <div class="edition-essay">${essayHtml}</div>
@@ -1541,7 +1591,7 @@
     });
 
     document.getElementById('btn-read-full-edition')?.addEventListener('click', () => {
-      switchView('archive', state.editions[0]?.slug);
+      switchView('archive', getLatestFeaturedEdition()?.slug);
     });
 
     // Jump bar "Today" link switches back to Events & Openings (List view) and scrolls to calendar
@@ -1724,7 +1774,7 @@
     });
 
     document.getElementById('btn-export-saved')?.addEventListener('click', () => {
-      const picks = (state.editions[0]?.featuredPicks || [])
+      const picks = (getLatestFeaturedEdition()?.featuredPicks || [])
         .filter(p => state.savedIds.has(p.id) && p.startDate)
         .map(p => ({ ...p, description: (p.writeup || []).join('\n\n') }));
       const events = state.events.filter(e => state.savedIds.has(e.id));
@@ -1761,6 +1811,13 @@
       if (!btn) return;
       state.activeEditionSlug = btn.dataset.editionSlug;
       window.location.hash = `#archive/${state.activeEditionSlug}`;
+      renderArchive();
+    });
+
+    document.getElementById('archive-reader')?.addEventListener('click', e => {
+      const modeBtn = e.target.closest('[data-archive-mode]');
+      if (!modeBtn) return;
+      state.archiveViewMode = modeBtn.dataset.archiveMode;
       renderArchive();
     });
 
@@ -1871,7 +1928,7 @@
       const featuredCard = e.target.closest('.featured-card');
       if (readPickBtn || (featuredCard && !e.target.closest('a, .cal-dropdown-wrap, .btn-save-item, .btn-share-item'))) {
         const pickId = readPickBtn?.dataset.pickId || featuredCard?.dataset.pickId;
-        const latest = state.editions[0];
+        const latest = getLatestFeaturedEdition();
         const idx = latest?.featuredPicks?.findIndex(p => p.id === pickId) ?? -1;
         if (idx >= 0) openFeaturedDrawer(latest.featuredPicks[idx], latest, idx, readPickBtn || featuredCard);
         return;

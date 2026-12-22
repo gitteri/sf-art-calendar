@@ -2,8 +2,8 @@ name: Update Santa Fe Art Calendar
 
 on:
   schedule:
-    # Runs daily at 13:00 UTC (6:00 AM MST / 7:00 AM MDT)
-    - cron: '0 13 * * *'
+    # Runs daily at 13:23 UTC (6:23 AM MST / 7:23 AM MDT; off :00 to avoid GitHub queue delays)
+    - cron: '23 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,16 +24,20 @@ jobs:
         run: npm ci
 
       - name: Build and refresh calendar data
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-latest' }}
+          CONSTANT_CONTACT_ARCHIVE_ID: ${{ vars.CONSTANT_CONTACT_ARCHIVE_ID || 'a07ejrqwynd0' }}
         run: npm run update:prod
 
       - name: Commit updated calendar JSON
         run: |
-          if git diff --quiet docs/events.json docs/editions.json; then
-            echo "No calendar changes detected."
+          if git diff --quiet docs/events.json docs/editions.json data/editions && [ -z "$(git ls-files --others --exclude-standard data/editions)" ]; then
+            echo "No calendar or edition changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/events.json docs/editions.json
+          git add docs/events.json docs/editions.json data/editions
           git commit -m "Auto-update Santa Fe art calendar"
           git push

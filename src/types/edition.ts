@@ -46,6 +46,12 @@ export interface ScenestGuideSection {
   items: ScenestGuideItem[];
 }
 
+export interface ScenestGraphicPanel {
+  imageUrl: string;
+  linkUrl?: string;
+  alt?: string;
+}
+
 export interface ScenestEdition {
   slug: string; // e.g., "no-55"
   number: number; // e.g., 55
@@ -62,5 +68,9 @@ export interface ScenestEdition {
   featuredPicks: ScenestFeaturedPick[];
   guides?: ScenestGuideSection[];
   publisherFooter?: string;
-  sourceType: 'pdf-import' | 'html-import' | 'eml-import' | 'gmail';
+  sourceType: 'pdf-import' | 'html-import' | 'eml-import' | 'gmail' | 'constant-contact-archive';
+  sourceCampaignUrl?: string;
+  constantContactAid?: string;
+  graphicPanels?: ScenestGraphicPanel[];
+  extractionStatus?: 'complete' | 'panels-only';
 }

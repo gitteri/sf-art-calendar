@@ -5,13 +5,17 @@ import { SfReporterService } from './services/sfReporter';
 import { SfNewMexicanService } from './services/sfNewMexican';
 import { SouthwestContemporaryService } from './services/southwestContemporary';
 import { loadArchivedEditions, syncNewEditionsFromGmail } from './services/gmailIngest';
+import { syncConstantContactArchive } from './services/constantContactArchive';
 import { collapseOngoingSeries, deduplicateEvents, linkScenestEditions } from './utils/dedup';
 
 async function main() {
   const monthsAhead = Number(process.env.MONTHS_AHEAD || 12);
   console.log(`Building THE SCENEST calendar (looking ${monthsAhead} months ahead)...`);
 
-  // 1. Check future Gmail ingest hook (no-ops gracefully when unconfigured)
+  // 1. Sync new/backfilled editions from Constant Contact public archive (+ optional Gemini Vision extraction)
+  await syncConstantContactArchive();
+
+  // 1b. Legacy Gmail ingest hook (no-ops gracefully when unconfigured)
   await syncNewEditionsFromGmail();
 
   // 2. Load archived newsletter editions from data/editions/*.json
