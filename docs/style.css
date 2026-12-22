@@ -419,6 +419,7 @@ a:hover {
 /* ==================== FEATURED IN THE SCENEST (2-COLUMN EDITORIAL GRID + LEAD CARD) ==================== */
 .featured-header-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
 }

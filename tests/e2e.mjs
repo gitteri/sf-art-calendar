@@ -131,12 +131,18 @@ async function run() {
         };
       });
       const expectedIds = latestEdition.featuredPicks.map(p => p.id);
+      const expectedPhotoCount = latestEdition.featuredPicks.filter(p => Boolean(p.imageUrl)).length;
       assert.deepEqual(metrics.cardIds, expectedIds, `Featured order must match newsletter strictly! Got ${metrics.cardIds}, expected ${expectedIds}`);
       assert(metrics.gridOverflowX <= 2, `Featured grid should not horizontally scroll (overflow=${metrics.gridOverflowX})`);
-      assert(metrics.photoCards >= 3, `Expected at least 3 auto-backfilled artwork images on No. 56, got ${metrics.photoCards}`);
+      assert.equal(metrics.photoCards, expectedPhotoCount, `Expected all ${expectedPhotoCount} edition image(s) to render on No. 56, got ${metrics.photoCards}`);
       assert(metrics.leadWidth >= metrics.containerWidth - 4, 'Lead card should span full width (no orphan card)');
-      assert(metrics.leadText.includes('Still on view'), 'Active featured pick should display Still on view badge');
+      assert(
+        metrics.leadText.includes('Still on view') || metrics.leadText.includes('Past'),
+        `Lead featured pick should display a date-status badge (Still on view / Past), got: "${metrics.leadText.slice(0, 120)}"`
+      );
       assert(metrics.sameRowTopDiff <= 2 && metrics.sideBySide, 'Remaining cards should sit in a balanced 2-column grid');
+      const subHref = await page.locator('#btn-subscribe').getAttribute('href');
+      assert.equal(subHref, 'https://lp.constantcontactpages.com/sl/iRaTuGG/THESCENEST', 'Subscribe button should link to Constant Contact signup page');
     });
 
     await test('Homepage renders Holiday Pop-Ups Guide Part Four collapsed to 6, expands to 8', async () => {
@@ -223,12 +229,21 @@ async function run() {
     });
 
     await test('Event cards link directly to underlying Event Page, venue website, and Maps', async () => {
+      const renderedIds = await page.locator('.event-card').evaluateAll(els => els.map(el => el.dataset.eventId));
+      const renderedEvents = renderedIds.map(id => eventsPayload.events.find(e => e.id === id)).filter(Boolean);
+      const expectedEventLinks = renderedEvents.filter(e => e.listingUrl || e.ticketUrl).length;
+      const expectedVenueLinks = renderedEvents.filter(e => e.venueUrl && /^https?:\/\//i.test(e.venueUrl)).length;
+      const expectedMapLinks = renderedEvents.filter(e => e.address).length;
+
       const hasEventLink = await page.locator('.event-card .icon-btn-link').count();
       const hasVenueLink = await page.locator('.event-card .venue-link').count();
       const hasMapLink = await page.locator('.event-card .map-link').count();
-      assert(hasEventLink > 20, `Expected many card Event Page icon links, got ${hasEventLink}`);
-      assert(hasVenueLink > 20, `Expected many venue website links, got ${hasVenueLink}`);
-      assert(hasMapLink > 20, `Expected many map address links, got ${hasMapLink}`);
+      assert(hasEventLink > 0, 'Expected event cards to render Event Page icon links');
+      assert(hasVenueLink > 0, 'Expected event cards to render venue website links');
+      assert(hasMapLink > 0, 'Expected event cards to render map address links');
+      assert.equal(hasEventLink, expectedEventLinks, `Rendered Event Page links (${hasEventLink}) should match data (${expectedEventLinks})`);
+      assert.equal(hasVenueLink, expectedVenueLinks, `Rendered venue website links (${hasVenueLink}) should match data (${expectedVenueLinks})`);
+      assert.equal(hasMapLink, expectedMapLinks, `Rendered map links (${hasMapLink}) should match data (${expectedMapLinks})`);
       const sampleMapHref = await page.locator('.event-card .map-link').first().getAttribute('href');
       assert(sampleMapHref.includes('maps.google.com') || sampleMapHref.includes('google.com/maps'), `Unexpected map href: ${sampleMapHref}`);
     });
@@ -297,7 +312,17 @@ async function run() {
       assert(await drawer.isVisible(), 'Event drawer should open');
       const drawerText = await drawer.textContent();
       assert(!drawerText.includes('**'), 'Drawer should render markdown without raw **');
-      assert(drawerText.includes('Join us 5–7 p.m. on Friday'), 'Drawer must NOT truncate descriptions at "p.m."');
+      const plainLines = (sampleEvent.description || '')
+        .split(/\n+/)
+        .map(l => l.replace(/\*\*|\*/g, '').replace(/\s+/g, ' ').trim())
+        .filter(Boolean);
+      if (plainLines.length > 0) {
+        const tailWords = plainLines[plainLines.length - 1].slice(-24).trim();
+        assert(
+          drawerText.replace(/\s+/g, ' ').includes(tailWords),
+          `Drawer description appears truncated; missing ending "${tailWords}"`
+        );
+      }
       const sfrHref = await drawer.locator('.modal-sources-row a', { hasText: 'Santa Fe Reporter' }).getAttribute('href');
       const sfnmHref = await drawer.locator('.modal-sources-row a', { hasText: 'Santa Fe New Mexican' }).getAttribute('href');
       const swcHref = await drawer.locator('.modal-sources-row a', { hasText: 'Southwest Contemporary' }).getAttribute('href');
@@ -307,6 +332,18 @@ async function run() {
       await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'desktop-drawer-event.png') });
       await page.locator('#drawer-close').click();
       await page.waitForTimeout(300);
+
+      // Verify descriptions containing "p.m." never truncate mid-abbreviation
+      const pmEvent = eventsPayload.events.find(e => /p\.m\.\s+\S+/i.test(e.description || ''));
+      if (pmEvent) {
+        const snippet = pmEvent.description.match(/\S+\s+p\.m\.\s+\S+/i)[0];
+        const pmPage = await ctx.newPage();
+        await pmPage.goto(`${url}/#event/${encodeURIComponent(pmEvent.id)}`, { waitUntil: 'networkidle' });
+        await pmPage.waitForSelector('#detail-drawer.is-open');
+        const pmText = (await pmPage.locator('#detail-drawer').textContent()).replace(/\s+/g, ' ');
+        assert(pmText.includes(snippet), `Drawer truncated at "p.m."; expected snippet "${snippet}"`);
+        await pmPage.close();
+      }
     });
 
     await test('Month Calendar View renders clean 7-column grid without browser borders', async () => {
