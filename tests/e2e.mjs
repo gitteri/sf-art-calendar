@@ -378,7 +378,8 @@ async function run() {
       await page.waitForTimeout(250);
       assert.equal(await page.locator('.nav-tab.active').count(), 1, 'Only one nav tab should be active');
       const pillsCount = await page.locator('#archive-selector .pill').count();
-      assert.equal(pillsCount, 2, 'Archive should list both No. 56 and No. 55');
+      assert(pillsCount >= 2, `Archive should list at least No. 56 and No. 55, got ${pillsCount}`);
+      assert.equal(pillsCount, editionsPayload.editions.length, `Archive selector count (${pillsCount}) should match editions.json (${editionsPayload.editions.length})`);
       const text56 = await page.locator('#archive-reader').textContent();
       assert(text56.includes('Sherwin Bitsui'), 'No. 56 archive should show Sherwin Bitsui epigraph');
       assert(text56.includes('La Fonda'), 'No. 56 archive should show La Fonda essay');
@@ -388,6 +389,17 @@ async function run() {
       const text55 = await page.locator('#archive-reader').textContent();
       assert(text55.includes('Arthur Sze'), 'No. 55 archive should show Arthur Sze epigraph');
       assert(text55.includes('Krampus Holiday Market'), 'No. 55 archive should show Holiday Pop-Ups Guide Part Three');
+      // Verify Readable View | Original Issue toggle on any Constant Contact edition with both
+      const dualEd = editionsPayload.editions.find(ed => ed.featuredPicks?.length > 0 && ed.graphicPanels?.length > 0);
+      if (dualEd) {
+        await page.locator(`#archive-selector .pill[data-edition-slug="${dualEd.slug}"]`).click();
+        await page.waitForSelector('.archive-mode-toggle');
+        await page.locator('[data-archive-mode="panels"]').click();
+        const imgCount = await page.locator('.archive-panels-stack img').count();
+        assert.equal(imgCount, dualEd.graphicPanels.length, `Original Issue view should render all ${dualEd.graphicPanels.length} panels`);
+        await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'desktop-archive-panels.png') });
+        await page.locator('[data-archive-mode="readable"]').click();
+      }
     });
 
     // -------------------- FRESH DEEP-LINK SHARING TESTS --------------------

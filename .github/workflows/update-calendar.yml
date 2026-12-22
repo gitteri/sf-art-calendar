@@ -28,6 +28,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
           CONSTANT_CONTACT_ARCHIVE_ID: ${{ vars.CONSTANT_CONTACT_ARCHIVE_ID || 'a07ejrqwynd0' }}
+          MAX_ARCHIVE_EXTRACTIONS_PER_RUN: ${{ vars.MAX_ARCHIVE_EXTRACTIONS_PER_RUN || '10' }}
         run: npm run update:prod
 
       - name: Commit updated calendar JSON
