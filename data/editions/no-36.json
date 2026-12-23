@@ -6,8 +6,418 @@
   "sentAt": "2026-06-30T15:00:00.000Z",
   "subject": "THE SCENEST: Aspen Days and Aspen Nights, How to Make Santa Fe the Dance Epicenter of the USA,  Bishop Lamy's Sacred Chapel and Rabbett Before Strickland",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Tanner Luke",
+  "leadArtworkTitle": "Red Cowgirl",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/12f04620-8b82-4d65-8df8-1aa833a2cfb0.jpg?rdr=true",
+  "epigraph": {
+    "lines": [
+      "I made you the gift of a small, brown stone,",
+      "And you described it with the tips of your fingers",
+      "And knew at once that it was beautiful—",
+      "At once, accordingly you knew,",
+      "As you knew the forms of the earth at Abiquiu:",
+      "The time involves them and they bear away,",
+      "Beautiful, various, remote.",
+      "In failing light, and the coming of cold."
+    ],
+    "attribution": "Forms of the Earth at Abiquiu, N. Scott Momaday, for Georgia O'Keeffe"
+  },
+  "introEssay": [
+    "WHAT I DID ON MY SUMMER VACATION WAS TRAVEL UP THE 285, ACROSS INDEPENDENCE PASS AND OVER THE CONTINENTAL DIVIDE TO ATTEND THE TWO ART FAIRS THAT HAVE BECOME A STAPLE IN THE ART SCENE OF THE WEST. Aspen Art Fair is the bougier of the two and includes blue chip New York galleries such as Marianne Boesky and Sean Kelly and happens at the Hotel Jerome right in downtown Aspen. Casterline Goodman is a mainstay in the Aspen art scene– the owners Robert Casterline and Jordan Goodman also maintain a gallery in Santa Fe on Canyon Road that goes by the name of the Blue Gate Gallery (424 Canyon). Well, at the Aspen Art Fair and in their gallery they are exhibiting a show of contemporary indigenous artists, made up mainly of our Santa Fe heroes such as Tony Abeyta, George Alexander, Jaque Fragua Cara Romero, Linda Lomahaftewa and Emmi Whitehorse. I'm currently sitting in Saint Ambroeus, yes the one with roots in New York's Upper East Side and the Hamptons in downtown Aspen breaking their rule of having no laptops at the table and typing away furiously to get this newsletter to Tara, the best designer on the planet and then she makes it beautiful so I can send it all out to you. Tonight is the opening at the gallery for all these artists and as of yesterday Jaque sold a painting out of the booth yesterday, George's is on hold, Cara has been selling like wildfire and Tony always sells. We need to head back early Friday because George has curated Thunderbird Rising, a group exhibition featuring students from the Institute of American Indian arts which opens at El Zaguan on Friday from 5 to 7PM.",
+    "Speaking of Cara, some more accolades coming her way in what has been a year of wonderful such accolades. Her work Julia, part of her First American Girl Series is currently hanging in the Guggenheim Museum in New York City as part of their Guggenheim Pop:1960 to Now exhibition. The photograph from 2018 is part of their permanent collection. Romero's photograph Evolvers is also hanging in the Huntington Museum and Library as part of their This Land Is... exhibition, curated in dialogue with the 250th anniversary of the Declaration of Independence. For Indian Market, which is only two weeks away, BTW, Cara's gallery is collaborating with the Bockley Gallery out of Minneapolis to present Infinite We: An Exhibition of Contemporary Indigenous Art, which will include work by Leah Mata-Fragua, Tom Jones, Matthew Kird, Diego Romero, Mateo Romero, Dyani White Hawk and of course Romero herself. Cara will also debut a new print for the exhibition."
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-36-pick-lensic-performing-arts-center-an-eve",
+      "ribbonLeft": "LENSIC PERFORMING ARTS CENTER",
+      "venue": "Lensic Performing Arts Center",
+      "title": "An Evening of Contemporary Dance with Zeitgeist Dance Theatre",
+      "displayDate": "Saturday August 1st 7:30P",
+      "startDate": "2026-08-01T19:30:00.000Z",
+      "endDate": "2026-08-01T21:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception"
+      ],
+      "writeup": [
+        "I have been keeping you updated on the summer of dance that has hit Santa Fe courtesy of the hard working and wonderful members of the zeitgeist Dance Company. Well their summer-long efforts culminate this Saturday in a performance at the Lensic. This is their fifth summer season which was highlighted by an ambitious three-week residency rooted in creation, collaboration and artistic exchange. The company includes 75 artists and every one is determined to make Santa Fe one of the epicenters for contemporary dance in America.",
+        "We spoke with the company's artistic director, Francisco Gella, and here is what he told us: \"An Evening of Contemporary Dance invites audiences into six distinct worlds, created by five exceptional choreographers and brought to life by an extraordinary cast of artists from New Mexico and around the world. Together, these works offer a rich and varied emotional journey– blending technical brilliance, raw human expression, bold theatricality, and evocative imagery to create an immersive experience that speaks to audiences of all backgrounds and reminds us of our shared humanity.\"",
+        "According to Gella, Saturday's concert also reflects a larger vision of the zeitgeist group and that is to build a world-class contemporary dance company in Santa Fe that celebrates all the exceptional artists already creating in New Mexico while also bringing them into meaningful exchange with artists from across the country and around the globe. \"WE WANT AUDIENCES TO LEAVE NOT ONLY MOVED BY WHAT THEY HAVE EXPERIENCED ONSTAGE, BUT ALSO EXCITED BY WHAT IS POSSIBLE WHEN SANTA FE BECOMES A TRUE HOME AND GATHERING PLACE FOR CONTEMPORARY DANCE.\" I can't wait to see this performance. I hope you will join me at The Lensic on Saturday!"
+      ],
+      "pullQuote": "WE WANT AUDIENCES TO LEAVE NOT ONLY MOVED BY WHAT THEY HAVE EXPERIENCED ONSTAGE, BUT ALSO EXCITED BY WHAT IS POSSIBLE WHEN SANTA FE BECOMES A TRUE HOME AND GATHERING PLACE FOR CONTEMPORARY DANCE.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/aa33a493-eedb-497f-a5d2-c584940835f3.jpg?rdr=true",
+      "listingUrl": "https://zeitgeistdancetheatre.org/"
+    },
+    {
+      "id": "no-36-pick-the-chapel-at-bishop-s-lodge-sacred-",
+      "ribbonLeft": "THE CHAPEL",
+      "ribbonRight": "AT BISHOP'S LODGE",
+      "venue": "The Chapel at Bishop's Lodge",
+      "title": "Sacred Forms: New Work by Holly Hasson and Christophe Eagleton",
+      "displayDate": "Friday July 31st 4 - 7P",
+      "startDate": "2026-07-31T16:00:00.000Z",
+      "endDate": "2026-07-31T19:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "I have a special place in my heart for one-night only art events. They are more than events, they are happenings, in the purest sense of the word, with so much hard work and creative energy focused on a few hours in the evening. This evening event I am writing about now takes place at the Chapel behind Bishop's Lodge. This is the chapel that Bishop Lamy built in 1874 at what was his private retreat at the time. Lamy referred to his retreat as Villa Pintoresca, or Scenic Villa, and he personally built the adobe chapel and also planted a sprawling fruit orchard on the property himself while also tending to an exotic flower garden on the property as well.",
+        "The exotic flowers on this evening come from the artistry of Holly Hasson and Christophe. Holly has lived in Santa Fe for the past fifteen years raising her son while also making a name for herself in the jewelry world with her iconic brand Catori Life. Catori Life centers on adornment as a personal and symbolic language– intimate, handcrafted pieces composed of natural stones, metals and found elements. For this current exhibition, Holly has created several one-of-a-kind jewelry pieces that highlight the intimate beauty of her popular line.",
+        "Eagleton is a sculptor who works in both ceramic and bronze. His work \"spans a range of forms and sizes the occupy a more grounded physical presence– vessels, figures, and monolithic compositions stand with a quiet autonomy while also interacting with one another through light, shadow and spatial relationship.\"",
+        "Bishop's Lodge is one of the most beautiful venues we have here in Santa Fe. After making the rounds of the art openings around town, I suggest heading up to Bishop's Lamy chapel and personal retreat, visiting Christophe and Holly and their beautiful creations, and then head to the lovely patio for a nightcap."
+      ],
+      "pullQuote": "MY WORK DRAWS FROM THE ANCIENT AND THE ELEMENTAL, SAYS HOLLY. DESERT BONE AND THE WAVES OF THE SEA, PETROGLYPHS AND RELICS, THE ERODED GEOMETRIES OF THE NATURAL WORLD. LIVING IN NEW MEXICO, I AM SURROUNDED BY A LANDSCAPE THAT HOLDS DEEP TIME IN ITS VERY SURFACE, AND THAT SENSE OF ACCUMULATED BEAUTY MOVES THROUGH EVERYTHING I MAKE.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/07b35235-c55b-41bd-89fc-0aef08f26d63.jpg?rdr=true"
+    },
+    {
+      "id": "no-36-pick-evoke-contemporary-summer-salon-exhi",
+      "ribbonLeft": "EVOKE",
+      "ribbonRight": "CONTEMPORARY",
+      "venue": "Evoke Contemporary",
+      "title": "Summer Salon Exhibition Featuring the Work of Rabbett Before Strickland",
+      "displayDate": "Friday July 31st 5 - 7P",
+      "startDate": "2026-07-31T17:00:00.000Z",
+      "endDate": "2026-07-31T19:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition"
+      ],
+      "writeup": [
+        "Evoke Contemporary is one of my all-time favorite galleries in Santa Fe and they have such a beautiful cache of artists they represent, including my personal favorite, Kent Williams. They are now also getting into the contemporary Indigenous art circle with a new exhibition featuring the work of Rabbett Before Horses Strickland. Strickland is self taught and has no formal art training. In his work, he retells the stories of Nanabozhoo, an Ojibwe trickster and co-creator figure.",
+        "According to the gallery, Strickland was also inspired by the paintings of Peter Paul Rubens and Botticelli, mainly through their depictions of Greek and Roman mythological figures. He uses those classical influences to feature the origin stories of the Anishinaabe and his work includes depictions of spirits such as Glchi Manidoo, Nokomis, Winona and Nanabozhoo, all of whom appear to the artist in his dreams."
+      ],
+      "pullQuote": "STRICKLAND REINTERPRETS NANABOZHOO'S STORIES ACROSS LARGE-SCALE CANVASES, TREATING THEM ALMOST AS HISTORY RATHER THAN FOLKLORE. FORMER TWEED MUSEUM OF ART DIRECTOR KEN BLOOM HAS OBSERVED THAT STRICKLAND IDENTIFIES WITH NANABOZHO AND FILTERS THE MYTHS THROUGH HIS OWN POLITICS, PERCEPTIONS AND SENSE OF SPIRITUALITY.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/3322216b-c78e-4a16-b874-4e9ba0e2b72d.jpg?rdr=true"
+    },
+    {
+      "id": "no-36-pick-blue-rain-gallery-dennis-ziemienski-",
+      "ribbonLeft": "BLUE RAIN",
+      "ribbonRight": "GALLERY",
+      "venue": "Blue Rain Gallery",
+      "title": "Dennis Ziemienski: 100 Years of Route 66",
+      "displayDate": "Friday July 31st 5 - 7P",
+      "startDate": "2026-07-31T17:00:00.000Z",
+      "endDate": "2026-07-31T19:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition"
+      ],
+      "writeup": [
+        "Blue Rain Gallery presents a solo exhibition from noted Western narrative painter Dennis Ziemienski. This exhibition celebrates the centennial of America's most iconic highway through his richly detailed narrative oil paintings. Ziemienski's work includes his love of vintage automobiles, neon signs, roadside attractions and of course iconic Southwestern landscapes."
+      ],
+      "pullQuote": "DURING THE EXHIBITION, GUESTS WILL ALSO HAVE THE OPPORTUNITY TO MEET THE ARTIST AT A SPECIAL BOOK SINGING FOR THE ART OF DENNIS ZIEMIENSKI. PUBLISHED IN A LIMITED EDITION OF JUST 500 COPIES, THE BOOK CELEBRATES ZIEMIENSKI'S REMARKABLE 50-YEAR CAREER, OFFERING PERSONAL INSIGHTS INTO HIS ARTISTIC JOURNEY, HIS ENDURING LOVE OF THE AMERICAN WEST AND THE LANDSCAPES AND CULTURES OF THE SOUTHWEST AND CALIFORNIA THAT CONTINUE TO INSPIRE HIS WORK.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/f0ca627c-087d-472d-974b-5d390ef34085.jpg?rdr=true"
+    },
+    {
+      "id": "no-36-pick-agape-gallery-agape-gallery-grand-op",
+      "ribbonLeft": "AGAPE",
+      "ribbonRight": "GALLERY",
+      "venue": "Agape Gallery",
+      "title": "Agape Gallery: Grand Opening Gala",
+      "displayDate": "Saturday August 1st 6 - 8P",
+      "startDate": "2026-08-01T18:00:00.000Z",
+      "endDate": "2026-08-01T20:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception"
+      ],
+      "writeup": [
+        "We are always looking and listening for new gallery openings and we have found one on Canyon Road happening this weekend. It is Agape Gallery and it's the brainchild of model and artist Alexandra Elliott.",
+        "We keep hearing of new galleries opening on the street and this, along with the Canyon Road Summer Walk, is bringing so much new life and energy to the street. The next Canyon Road Summer Walk, by the way, is set to happen next Wednesday, August 5 from 5 to 8PM. There will be lots of new events and entertainment on the August walk, including Glorieta Pines performing at El Zaguan, food by Sunday at Grams at Susan Eddings Gallery, and puppeteer Susie Goerge along the walk as well."
+      ],
+      "pullQuote": "THE GALLERY OFFERS CONTEMPORARY ART FROM AROUND THE WORLD AND WE ARE EXCITED TO SEE WHAT ALEXANDRA BRINGS TO THE STREET.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/f6998a79-e8ae-4a29-bf41-3f9abbfcd458.jpg?rdr=true"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "ALSO",
+      "items": [
+        {
+          "id": "no-36-guide-southwest-annex-midtown-campus-erosi",
+          "title": "Erosion by Shoebox Nmemonics, Photography Video and Sculpture",
+          "description": "Exhibition events",
+          "venue": "Southwest Annex Midtown Campus",
+          "address": "1600 St. Michaels Drive",
+          "displayDate": "Friday July 31st all day",
+          "startDate": "2026-07-31T00:00:00.000Z",
+          "endDate": "2026-07-31T23:59:59.000Z",
+          "categories": [
+            "Exhibition",
+            "Photography",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-36-guide-blue-rain-gallery-dennis-ziemienski-",
+          "title": "Dennis Ziemienski: 100 Years of Route 66 and Book Signing",
+          "description": "Solo exhibition and book signing",
+          "venue": "Blue Rain Gallery",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-victory-contemporary-kathleen-piccio",
+          "title": "Kathleen Piccione: The Alchemy of Color",
+          "description": "Exhibition",
+          "venue": "Victory Contemporary",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-zane-bennett-contemporary-fritz-scho",
+          "title": "Fritz Scholder: The Raw Immediacy and Chromatic Vibrations of Scholder's Prints",
+          "description": "Print exhibition",
+          "venue": "Zane Bennett Contemporary",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-zane-bennett-contemporary-print-focu",
+          "title": "Print Focus: Tamarind Institute",
+          "description": "Exhibition",
+          "venue": "Zane Bennett Contemporary",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-zane-bennett-contemporary-sunrise-an",
+          "title": "Sunrise and Fline: Contemporary Native American Art",
+          "description": "Exhibition",
+          "venue": "Zane Bennett Contemporary",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-historic-santa-fe-foundation-thunder",
+          "title": "Thunderbird Rising: Group Exhibition of IAIA Students Curated by George Alexander",
+          "description": "Group exhibition",
+          "venue": "Historic Santa Fe Foundation",
+          "displayDate": "Friday July 31st 5 - 7P",
+          "startDate": "2026-07-31T17:00:00.000Z",
+          "endDate": "2026-07-31T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-36-guide-crow-s-nest-the-importance-of-being-",
+          "title": "The Importance of Being Earnest",
+          "description": "Performance",
+          "venue": "Crow's Nest",
+          "address": "7 Caliente Rd",
+          "displayDate": "Friday July 31st 6:30P",
+          "startDate": "2026-07-31T18:30:00.000Z",
+          "endDate": "2026-07-31T20:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-new-mexico-actors-lab-hamlet",
+          "title": "Hamlet",
+          "description": "Theatre performance",
+          "venue": "New Mexico Actors Lab",
+          "displayDate": "Friday July 31st 7:30 - 10P",
+          "startDate": "2026-07-31T19:30:00.000Z",
+          "endDate": "2026-07-31T22:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-ohori-s-coffee-roasters-meet-your-pr",
+          "title": "Meet Your Prairie Dog Neighbors",
+          "description": "Community event",
+          "venue": "Ohori's Coffee Roasters",
+          "displayDate": "Saturday August 1st 10 - 11A",
+          "startDate": "2026-08-01T10:00:00.000Z",
+          "endDate": "2026-08-01T11:00:00.000Z",
+          "categories": [
+            "Talk / Tour"
+          ]
+        },
+        {
+          "id": "no-36-guide-san-miguel-chapel-chamber-music-at-s",
+          "title": "Chamber Music at San Miguel Chapel: Music of a Changing Earth",
+          "description": "Musical performance",
+          "venue": "San Miguel Chapel",
+          "displayDate": "Saturday August 1st 3P",
+          "startDate": "2026-08-01T15:00:00.000Z",
+          "endDate": "2026-08-01T17:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-wheelwright-museum-of-the-american-i",
+          "title": "Felt Painting Workshop with Madeline Brown",
+          "description": "Art workshop",
+          "venue": "Wheelwright Museum of the American Indian",
+          "displayDate": "Saturday August 1st 1 - 3P",
+          "startDate": "2026-08-01T13:00:00.000Z",
+          "endDate": "2026-08-01T15:00:00.000Z",
+          "categories": [
+            "Workshop"
+          ]
+        },
+        {
+          "id": "no-36-guide-la-boca-taberna-location-nacha-mende",
+          "title": "Nacha Mendez",
+          "description": "Musical performance",
+          "venue": "La Boca Taberna Location",
+          "displayDate": "Saturday August 1st 6 - 8P",
+          "startDate": "2026-08-01T18:00:00.000Z",
+          "endDate": "2026-08-01T20:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-the-hut-pegasus-a-solo-performance-p",
+          "title": "Pegasus: A Solo Performance Piece for a Rogue Pony",
+          "description": "Performance piece",
+          "venue": "The Hut",
+          "address": "1285 Clark Road",
+          "displayDate": "Saturday August 1st 8P",
+          "startDate": "2026-08-01T20:00:00.000Z",
+          "endDate": "2026-08-01T21:30:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-center-for-contemporary-arts-the-noi",
+          "title": "The Noise of Being Seen: Performance Art of James Luna",
+          "description": "Performance art",
+          "venue": "Center for Contemporary Arts",
+          "displayDate": "Saturday August 1st 6 - 8:30P",
+          "startDate": "2026-08-01T18:00:00.000Z",
+          "endDate": "2026-08-01T20:30:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-the-lensic-performing-arts-center-an",
+          "title": "An Evening of Contemporary Dance: Zeitgeist Dance Theatre's 2026 Premiere Concert",
+          "description": "Dance performance",
+          "venue": "The Lensic Performing Arts Center",
+          "displayDate": "Saturday August 1st 7:30P",
+          "startDate": "2026-08-01T19:30:00.000Z",
+          "endDate": "2026-08-01T21:30:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-coronado-historic-site-hopi-katsina-",
+          "title": "Hopi Katsina Carving Demonstration with Randy Brokeshoulder",
+          "description": "Carving demonstration",
+          "venue": "Coronado Historic Site",
+          "address": "485 Kuaua Rd., Bernalillo",
+          "displayDate": "Sunday August 2nd 10A - 4P",
+          "startDate": "2026-08-02T10:00:00.000Z",
+          "endDate": "2026-08-02T16:00:00.000Z",
+          "categories": [
+            "Workshop"
+          ]
+        },
+        {
+          "id": "no-36-guide-new-mexico-history-museum-author-tal",
+          "title": "Author Talk and Book Signing with David R. Farmer, Jack Rittenhouse, A Western Literary Life",
+          "description": "Author talk and book signing",
+          "venue": "New Mexico History Museum",
+          "displayDate": "Sunday August 2nd 1 - 3P",
+          "startDate": "2026-08-02T13:00:00.000Z",
+          "endDate": "2026-08-02T15:00:00.000Z",
+          "categories": [
+            "Talk / Tour"
+          ]
+        },
+        {
+          "id": "no-36-guide-tumbleroot-brewery-route-66-tumblero",
+          "title": "Route 66 Tumbleroot First Sunday Market",
+          "description": "Market event",
+          "venue": "Tumbleroot Brewery",
+          "displayDate": "Sunday August 2nd 2 - 3P",
+          "startDate": "2026-08-02T14:00:00.000Z",
+          "endDate": "2026-08-02T15:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-36-guide-museum-of-international-folk-art-moi",
+          "title": "Moifa Summer Research Fellowship Presentation by Carla Gilfillan: Tinwork",
+          "description": "Research presentation",
+          "venue": "Museum of International Folk Art",
+          "displayDate": "Sunday August 2nd 2 - 4P",
+          "startDate": "2026-08-02T14:00:00.000Z",
+          "endDate": "2026-08-02T16:00:00.000Z",
+          "categories": [
+            "Talk / Tour",
+            "Museum"
+          ]
+        },
+        {
+          "id": "no-36-guide-el-rey-court-todd-and-the-fox",
+          "title": "Todd and the Fox",
+          "description": "Musical performance",
+          "venue": "El Rey Court",
+          "displayDate": "Sunday August 2nd 8 - 10P",
+          "startDate": "2026-08-02T20:00:00.000Z",
+          "endDate": "2026-08-02T22:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-36-guide-canyon-road-canyon-road-summer-walk",
+          "title": "Canyon Road Summer Walk",
+          "description": "Summer gallery walk",
+          "venue": "Canyon Road",
+          "displayDate": "Wednesday August 5th 5 - 8P",
+          "startDate": "2026-08-05T17:00:00.000Z",
+          "endDate": "2026-08-05T20:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "Rose Media / THE SCENEST",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/4DygSoL",
   "constantContactAid": "fvS130daaec",
@@ -83,5 +493,5 @@
       "imageUrl": "https://files.constantcontact.com/96dc6557901/4c228b54-722f-4189-8bc7-b16304b09424.jpg?rdr=true"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }
