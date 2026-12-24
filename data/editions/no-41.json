@@ -6,8 +6,240 @@
   "sentAt": "2026-09-03T15:00:00.000Z",
   "subject": "THE SCENEST: Daisy Chains Forever, Returning to the Land, What secrets are buried under the Santa Fe Dog Park, A Panel of Geniuses and Healing with Dirt",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Hilma af Klint",
+  "leadArtworkTitle": "The Swan 23",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/0596bac0-2ba5-4d05-81af-d204cab0ac31.jpg?rdr=true",
+  "epigraph": {
+    "lines": [
+      "I step onto the gravel path of swans paved across lake scent,",
+      "Wrap this blank page around the exclamation point slammed between us.",
+      "The storm lying outside its fetal shell",
+      "Folds back its antelope ears",
+      "And hearts its heart pounding through powdery earth",
+      "Underneath dancers flecking dust from their ankles to thunder into rain"
+    ],
+    "attribution": "Sherwin Bitusi, Flood Song"
+  },
+  "introEssay": [
+    "From time to time, I like to tell you about artists who live in Santa Fe and are achieving great success in the larger contemporary art world. Well, today, I WOULD LIKE TO TELL YOU ABOUT JORDAN CRAIG. JORDAN IS NORTHERN CHEYENNE, GREW UP IN THE BAY AREA, AND RECEIVED HER BFA FROM DARTMOUTH COLLEGE. IN 2017, SHE RECEIVED THE ERIC AND BARBARA DOBKIN FELLOWSHIP AT SANTA FE'S SCHOOL FOR ADVANCED RESEARCH. SHE ENDED UP STAYING IN SANTA FE AND NOW LIVES AND WORKS IN THE POJOAQUE VALLEY. Several years ago, she was picked up by global powerhouse Hales Gallery, which maintains spaces in both New York City and London. Well, this past weekend, pop megastar Olivia Rodrigo hosted her inaugural Daisy Chain Fields Festival. All participating musicians played for free, and the entire proceeds went to a handful of nonprofits dedicated to advancing and advocating for women and girls. Initial reports show the festival raising a total of $20 million and succeeding in Rodrigo's goal to prove that “joy, community, and creativity can inspire meaningful change.”",
+    "Festivalgoers were treated to art installations throughout the weekend, and one was a printed mural by Craig titled “To Daisy, My Girl.” According to Craig, the work was inspired by a Cheyenne beaded bag and named in tribute to Craig's late dog, Daisy. The piece “interweaves horizontal pink stripes with a yellow Cheyenne motif, creating a rhythmic pattern that evokes the brightness of blooming daisies. Incorporating vivid colors, recurring patterns, and interwoven forms situated in grids, Craig's work explores and celebrates her Native ancestry” as well as the language of modern abstract painting. Jordan does not currently show in Santa Fe, but she has. She has work in the permanent collection of the La Fonda hotel, and one piece that I can think of is hanging in the lobby, or at least it was before the lobby received that strange makeover. Hales gallery will take her to the Armory Show in New York City next month and she will be debuting a hand painted mural at the Memphis Art Museum in early December.",
+    "I spent some time this weekend going through my contacts, scrolling socials, and finding out everything that is happening this fall. LET ME TELLYOU, THEREARE SOMETRULYWONDERFULEXHIBITIONS, BOTH OF THE MUSEUM AND GALLERY VARIETY, EVENTS, POP-UPS, CONCERTS, AND EVERYTHING ELSE HAPPENING THIS MONTH. IT IS DEFINITELY AN EMBARRASSMENT OF RICHES FOR US HERE IN SANTA FE, WITH NO SLOWDOWN IN SIGHT. Tune in to The Scenest to read the inside stories behind these events, and let us help you plan your weekly social calendar. Also, just letting you know now—The Scenest is turning one later this fall, and I have some wonderful surprises in store for you! Be ready."
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-41-pick-turner-carroll-gallery-returning-to-",
+      "ribbonLeft": "TURNER CARROLL",
+      "ribbonRight": "GALLERY",
+      "venue": "Turner Carroll Gallery",
+      "address": "725 Canyon Road",
+      "title": "Returning to the Land: Trinity Art Project: Eri Imamura",
+      "displayDate": "Friday September 4th 4 - 6 P",
+      "startDate": "2026-09-04T16:00:00.000Z",
+      "endDate": "2026-09-04T18:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Mixed Media & Fiber"
+      ],
+      "writeup": [
+        "Turner Carroll has been turning out some of the best programming happening on Canyon Road right now. Yes, they had a brief stint over at the container in the Baca Railyard, but they always kept their same Canyon Road space, and that has been the site of a number of successful exhibitions in the past few months. First came Shepard Fairey, which was, without a doubt, the art opening of the summer, with crowds upon crowds spilling into the streets—much to the chagrin of the Geronimo dining set—well into the evening. Then came prints from Christo and Jeanne-Claude, and now they roll up with the Trinity Project. Apparently, all of this is celebrating the gallery's thirty-fifth year in existence.",
+        "The Trinity Project represents new beadwork by Japanese contemporary artist Eri Imamura. Imamura's work blends traditional Japanese design with pop culture, as well as Native American beading, which she studied nearly twenty years ago during a residency with beadwork master Teri Greeves at Santa Fe's Institute of American Indian Arts. According to Turner Carroll, \"IMAMURA'S ARTWORK DELVES INTO THE HUMAN PSYCHE AND HOW WE ADAPT TO SOCIAL ISSUES USING THE SYMBOLIC LANGUAGE OF ANCIENT AND CONTEMPORARY JAPANESE CULTURE... HER SUBJECT MATTER STEMS FROM JAPANESE TRADITIONAL MYTHS, WHICH SHE BLENDS WITH CONTEMPORARY MANGA IMAGERY TO CREATE HEROIC WORKS OF SKILL, POWER, AND TRANSFORMATION.\"",
+        "Imamura received a degree in Indigenous Studies from IAIA in 2007 and was also awarded a Merit Award Scholarship for academic excellence. Her work creates a dialogue between Japanese wartime histories and Indigenous experiences. One of her works, Breathe, was acquired by the Dallas Museum of Art in 2025."
+      ],
+      "pullQuote": "IMAMURA'S ARTWORK DELVES INTO THE HUMAN PSYCHE AND HOW WE ADAPT TO SOCIAL ISSUES USING THE SYMBOLIC LANGUAGE OF ANCIENT AND CONTEMPORARY JAPANESE CULTURE... HER SUBJECT MATTER STEMS FROM JAPANESE TRADITIONAL MYTHS, WHICH SHE BLENDS WITH CONTEMPORARY MANGA IMAGERY TO CREATE HEROIC WORKS OF SKILL, POWER, AND TRANSFORMATION.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/a5037aad-53dc-4653-b37f-d66103efb12c.jpg?rdr=true"
+    },
+    {
+      "id": "no-41-pick-new-mexico-museum-of-art-vladem-cont",
+      "ribbonLeft": "NEW MEXICO MUSEUM OF ART",
+      "ribbonRight": "VLADEM CONTEMPORARY",
+      "venue": "New Mexico Museum of Art Vladem Contemporary",
+      "address": "408 Montezuma Ave",
+      "title": "Reclaiming the Future: The Legacy of Japanese American Incarceration",
+      "displayDate": "Saturday September 5th 5:30 - 7:30 P",
+      "startDate": "2026-09-05T17:30:00.000Z",
+      "endDate": "2026-09-05T19:30:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Museum",
+        "Mixed Media & Fiber"
+      ],
+      "writeup": [
+        "Sometimes, people do reach out to me and let me know about exhibitions happening in Santa Fe. When several people tell me about the same exhibition, I know it is something not to miss, as is the case with Reclaiming the Future: The Legacy of Japanese American Incarceration, a major exhibition that brings together ten Japanese and Japanese American artists whose work \"engages the enduring legacies of wartime incarceration, migration, memory, and space.\" Inspired by the museum's proximity to the former Santa Fe Internment Camp, the exhibition asks us to think about history and place, \"a living terrain shaped by remembrance, erasure, resilience, and return.\"",
+        "Reclaiming the Future has been curated by Santa Fe-based curator, writer, and cultural mediator Machiko Harada. Artists in this exhibition include Ruth Asawa, Aisuke Kondo, David Horvitz, Lehuauakea, Patrick Nagatani, Ken Okiishi, Roger Shimomura, TT Takemoto, Gaku Tsutaja, and Carrie Yamaoka.",
+        "This exhibition does not see the incarceration of Japanese Americans between 1942 and 1946 as a singular historical event. Instead, Harada would have you view it as an ongoing condition that \"echoes across generations.\" According to the museum, \"THE ARTISTS EXCAVATE HISTORIES OF FORCED DISPLACEMENT, RACIALIZED EXCLUSION, LABOR, AND CULTURAL SURVIVAL.\"",
+        "One artist in the exhibition is Santa Fe-based textile artist Lehuauakea. I have written about Lehuauakea several times and recently mentioned a work of hers titled Still Finding My Way Back Home, 2025, that was purchased earlier this year by Crystal Bridges Museum of American Art. Well, this same work of art, made of reclaimed Japanese fabrics, root dyes, ceramic beads, bells, and earth pigments, has been included in this exhibition. This piece is part of a larger body of mixed-media textile works that the artist has created to celebrate both her Native Hawaiian and Japanese heritages."
+      ],
+      "pullQuote": "THE ARTISTS EXCAVATE HISTORIES OF FORCED DISPLACEMENT, RACIALIZED EXCLUSION, LABOR, AND CULTURAL SURVIVAL.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/465d2d62-c95b-4bc3-bd18-994863fecd06.jpg?rdr=true"
+    },
+    {
+      "id": "no-41-pick-vital-spaces-homework-observations-a",
+      "ribbonLeft": "VITAL",
+      "ribbonRight": "SPACES",
+      "venue": "Vital Spaces",
+      "address": "3140 Cerrillos Road",
+      "title": "Homework: Observations Amid Research & Daydreams: New Work by Erin Haldane",
+      "displayDate": "Friday September 4th 6 - 8 P",
+      "startDate": "2026-09-04T18:00:00.000Z",
+      "endDate": "2026-09-04T20:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Erin Haldane (Tsimshian) is a longtime Vital Spaces artist and sometime employee who grew up in Anchorage, Alaska, moved to New Mexico in 2000, and received her BFA from the Santa Fe University of Art and Design in 2014. Recently, she returned to school and is in the process of receiving her MFA in Studio Arts from the Institute of American Indian Arts sometime next year.",
+        "HALDANE WILL BE PRESENTING A MIX OF PAINTING, COLLAGE, AND PRINTMAKING, MOST OF WHICH SHE HAS CREATED OVER THE PAST YEAR AS A GRADUATE STUDENT AT IAIA. HER WORK IS INSPIRED BY HER FAMILY HERITAGE, AS WELL AS HER INTEREST IN BOTH THE NATURAL AND SPIRITUAL REALMS. HER WORK FOCUSES ON HER DESIRE TO \"EXPRESS THE SUBTLE MAGIC OF THE EVERYDAY.\"",
+        "Haldane is self-taught in Formline, the Indigenous art style of the Pacific Northwest Coast, and she incorporates it into her studio practice \"as a way to honor her family and maintain her culture.\""
+      ],
+      "pullQuote": "EXPRESS THE SUBTLE MAGIC OF THE EVERYDAY.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/08011eb7-c3dd-4cca-8fef-6eb450b4b81d.jpg?rdr=true"
+    },
+    {
+      "id": "no-41-pick-site-santa-fe-a-panel-of-geniuses-ma",
+      "ribbonLeft": "SITE",
+      "ribbonRight": "SANTA FE",
+      "venue": "SITE Santa Fe",
+      "address": "1606 Paseo De Peralta",
+      "title": "A Panel of Geniuses: MacArthur Fellows Panel Featuring Sterlin Harjo, Dyani White Hawk and Sky Hopinka",
+      "displayDate": "Saturday September 5th 2 - 3:30 P",
+      "startDate": "2026-09-05T14:00:00.000Z",
+      "endDate": "2026-09-05T15:30:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Talk / Tour",
+        "Museum"
+      ],
+      "writeup": [
+        "As ongoing programming for Indian Theater: Native Performance, Art, and Self-Determination since 1969, Site Santa Fe presents a panel featuring three MacArthur Fellows—Sterlin Harjo, Dyani White Hawk, and Sky Hopinka—and sponsored by Defying Boundaries: MacArthur Fellows at 45. These three artists and thinkers create work across a variety of artistic mediums that \"resists easy categories and challenges assumptions about time, authorship, community, and whose ways of knowing shape contemporary culture.\"",
+        "The panel will be moderated by Danyelle Means, executive director of the Museum of Indian Arts and Culture, and will consider what artists working today can carry forward from the self-determination era, \"WHAT THEY HAVE CHOSEN TO LEAVE BEHIND, AND WHAT BECOMES POSSIBLE WHEN INDIGENOUS ARTISTS NO LONGER MEASURE THEIR WORK AGAINST SOMEONE ELSE'S EXPECTATIONS.\""
+      ],
+      "pullQuote": "WHAT THEY HAVE CHOSEN TO LEAVE BEHIND, AND WHAT BECOMES POSSIBLE WHEN INDIGENOUS ARTISTS NO LONGER MEASURE THEIR WORK AGAINST SOMEONE ELSE'S EXPECTATIONS.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/372b8b3c-08d5-49da-81e0-bb9a9efd9a0c.jpg?rdr=true"
+    },
+    {
+      "id": "no-41-pick-center-for-contemporary-arts-santa-f",
+      "ribbonLeft": "CENTER FOR CONTEMPORARY ARTS",
+      "ribbonRight": "SANTA FE",
+      "venue": "Center for Contemporary Arts Santa Fe",
+      "address": "1050 Old Pecos Trail",
+      "title": "Memory of Princess Mumbi, A Q&A Event with Director Damien Hauser",
+      "displayDate": "Friday September 4th 6 P",
+      "startDate": "2026-09-04T18:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Talk / Tour"
+      ],
+      "writeup": [
+        "Memory of Princess Mumbi is a sci-fi romance that has been called one of the most original and striking films to emerge from the African continent. The film is based around a filmmaker named Kuve who travels to Umata in 2093 to document the aftermath of a war that revived ancient kingdoms. He meets Mumbi, who challenges him to make his film with the use of AI.",
+        "Damien Hauser is a Swiss-Kenyan filmmaker, writer, and director who was born in Zurich in 2001 and is a rising bright star of the international film community. Recently, he has completed three films that have screened at major international festivals, including Tallinn Black Nights, IFFR Rotterdam, and BFI London.",
+        "\"WHEN I WAS YOUNGER, I ALWAYS CARRIED A CAMERA WITH ME, CAPTURING EVERYDAY MOMENTS WITH FRIENDS, FAMILY, AND MY SURROUNDINGS. AFTER LOSING MY LITTLE BROTHER, I REVISITED THE FOOTAGE I HAD RECORDED AND REALIZED THAT, AMIDST THE LOSS, THERE WERE ALSO COUNTLESS BEAUTIFUL MOMENTS WORTH CHERISHING. IN MEMORY OF PRINCESS MUMBI, I WANTED TO PRESERVE THESE KINDS OF MOMENTS, ONES THAT MIGHT SEEM SMALL BUT SHAPE HOW WE REMEMBER AND UNDERSTAND LIFE... MEMORY OF PRINCESS MUMBI EXPLORES THE IDEA THAT LIFE IS NOT SOLELY DEFINED BY CONFLICT.\""
+      ],
+      "pullQuote": "WHEN I WAS YOUNGER, I ALWAYS CARRIED A CAMERA WITH ME, CAPTURING EVERYDAY MOMENTS WITH FRIENDS, FAMILY, AND MY SURROUNDINGS. AFTER LOSING MY LITTLE BROTHER, I REVISITED THE FOOTAGE I HAD RECORDED AND REALIZED THAT, AMIDST THE LOSS, THERE WERE ALSO COUNTLESS BEAUTIFUL MOMENTS WORTH CHERISHING.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/9240e24b-f63e-47c1-97ba-a63f09b6ad23.jpg?rdr=true"
+    },
+    {
+      "id": "no-41-pick-hotel-chimayo-book-signing-with-eric",
+      "ribbonLeft": "HOTEL",
+      "ribbonRight": "CHIMAYO",
+      "venue": "Hotel Chimayo",
+      "address": "304 Rio Grande Del Norte St, Chimayo, NM",
+      "title": "Book Signing with Erica Vigil-Flores, Healing with Dirt",
+      "displayDate": "Saturday September 5th 11 A - 3 P",
+      "startDate": "2026-09-05T11:00:00.000Z",
+      "endDate": "2026-09-05T15:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Talk / Tour",
+        "Market / Pop-Up"
+      ],
+      "writeup": [
+        "Erica Vigil-Flores grew up in Chimayo, so the idea of healing with dirt is in her blood. She has been studying and practicing Curanderismo for several years, including two years of study at the University of New Mexico. Healing with Dirt is a book on how to heal the mind, body, and spirit with the traditional medicine of Northern New Mexico. In her book, Erica shares ancestral spiritual rituals and ceremonies that have been used for healing by her Indigenous ancestors."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/0da56202-3248-4b0a-8ec0-318e3f66e0c1.jpg?rdr=true"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "POTTERY THROW DOWN",
+      "ribbonRight": "NEXT FIVE",
+      "items": [
+        {
+          "id": "no-41-guide-paseo-pottery-paseo-pottery-throw-do",
+          "title": "PASEO POTTERY THROW DOWN",
+          "description": "featuring pottery demonstrations, refreshments, and live music. Attendees are also welcome to try their hand at making pottery with the help of studio volunteers. All proceeds from this event will benefit one of my favorite places, The New Mexico Wildlife Center.",
+          "venue": "Paseo Pottery",
+          "address": "1273 Calle de Comercio",
+          "displayDate": "Friday September 4TH 5 - 8 P",
+          "startDate": "2026-09-04T17:00:00.000Z",
+          "endDate": "2026-09-04T20:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Sculpture & Ceramics",
+            "Workshop"
+          ]
+        },
+        {
+          "id": "no-41-guide-hecho-a-mano-gallery-borrowed-stardu",
+          "title": "BORROWED STARDUST",
+          "description": "new ceramic works by B. Brown. B. Brown's practice lives in the charged tension between paired opposites: discipline and rule-breaking, methodology and abandon, refinement and elaboration.",
+          "venue": "Hecho A Mano Gallery",
+          "displayDate": "Saturday, September 5TH 5 - 7 P",
+          "startDate": "2026-09-05T17:00:00.000Z",
+          "endDate": "2026-09-05T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-41-guide-tumbleroot-brewery-los-cuervos",
+          "title": "LOS CUERVOS",
+          "description": "with Troy Browne and Marianna Marchenko",
+          "venue": "Tumbleroot Brewery",
+          "displayDate": "Saturday, September 5TH 7P",
+          "startDate": "2026-09-05T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-41-guide-railyard-market-remedios-market",
+          "title": "REMEDIOS MARKET",
+          "description": "featuring Santa Fe herbalists, medicine folk, curanderas, and apothecaries",
+          "venue": "Railyard Market",
+          "displayDate": "Saturday, September 5TH 8 A - 3 P",
+          "startDate": "2026-09-05T08:00:00.000Z",
+          "endDate": "2026-09-05T15:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-41-guide-pie-projects-a-delicate-balance",
+          "title": "A DELICATE BALANCE",
+          "description": "new works by Jane Lackey and Ben Dallas, whose practices find a balance between order and chance through precise geometry.",
+          "venue": "Pie Projects",
+          "address": "924 Shoofly Street",
+          "displayDate": "Saturday, September 5TH 4 - 6 P",
+          "startDate": "2026-09-05T16:00:00.000Z",
+          "endDate": "2026-09-05T18:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ]
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "THE SCENEST is a weekly Santa Fe art & gallery newsletter by Joshua Rose / Rose Media. Copyright © 2026 Rose Media.",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/4ksHWwX",
   "constantContactAid": "0XY_USmyzc4",
@@ -86,5 +318,5 @@
       "imageUrl": "https://files.constantcontact.com/96dc6557901/3e9bc4d3-6eb1-4301-a896-ca980adbb081.jpg?rdr=true"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }

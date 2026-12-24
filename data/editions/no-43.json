@@ -6,8 +6,204 @@
   "sentAt": "2026-09-17T15:00:00.000Z",
   "subject": "THE SCENEST: Where in the World is Tony Abeyta, Down and Out in New York and Paris, The Pueblo Elvis and Folk Art and Flowers",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Henry Inman",
+  "leadArtworkTitle": "No-Tin (Wind) an Ojibwe Leader",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/6e6b0894-1a81-4bdc-9411-3171a0285097.jpg?rdr=true",
+  "epigraph": {
+    "lines": [
+      "In the Malpais, the boy sees a double rainbow very close in the east. It is more brilliant than any rainbow he has ever seen. And at Lukachukai he steps outside a hogan at night and beholds a sky full of stars. It is a sight that he will never be able to describe in words, but he will keep the vision as long as he lives. It is simply a signature of God, the universe drawn with light, wholly gratuitous and unexpected. In the presence of such things, there is only a still stance of the spirit; a quiet like creation. The boy is here, here in the world, in the embrace of eternity. He leads me to old revelations; those that I knew once upon a time."
+    ],
+    "attribution": "N. Scott Momaday, The Threads of Odyssey"
+  },
+  "introEssay": [
+    "I told you a few weeks back about the new exhibition at the Phoenix Art Museum titled The Way We Came: A Century of Indigenous Art from the William P. Healey Collection and all the Santa Fe ties to this show. It’s been open now for about three weeks and apparently the attendance has been brisk. The exhibition, which was co-curated by our own Tony Abeyta, was featured in a number of national publications, including ArtForum, The Art Newspaper and Hyperallergic, among others. AND NOW, FOR OUR CURRENT EDITION OF WHERE IN THE WORLD IS TONY ABEYTA, I’LL CATCH YOU UP ON A FEW MORE PROJECTS TONY SEEMS TO HAVE IN THE WORKS. Tony created his first mural in 2000 and you can see it at the Museum of Indian Arts and Culture on Museum Hill. To prepare for this rather large and important project, Tony studied the works of the Mexican muralists of the 30s and 40s as well as those of the artists who worked with the Works Progress Administration during the same time frame. In 2008, Abeyta created a mural for the Heard Museum in Phoenix titled A Place Where We Emerge and, after a five-year hiatus, the mural is back on view. At nearly twenty feet high by fifteen feet across, the mainly monochromatic mural has a commanding presence in the museum and is filled with Abeyta’s signature elements from nature and the organic world. When it was unveiled nearly twenty years ago, Abeyta said, \"Artists can communicate our ideas with greater liberation and make an impact due to just the very scale of a work.\"",
+    "Next up for curator Tony is an exhibition at the Agua Caliente Cultural Museum near Palm Springs, California, titled A Beauty that Endures: Native Painting, Ritual and Resilience in the 20th Century. The new exhibition features work by Tony’s father Narciso Abeyta, Oscar Howe, Jack Hokeah and many others. Then, opening November 7 at the Booth Museum in Cartersville, Georgia, Tony has curated 30@30: 30 Native Artists, 30 Artworks, Made in Their 30s. This exhibition features work by Fritz Scholder, Juane Quick-to-See-Smith, T.C. Cannon, and Earl Biss and others, well twenty-six others. Tony also now travels the country as a Native and Western Appraiser for the PBS hit Antiques Roadshow so you can see him on television as well as in museums across the country.",
+    "Also, more great news for Santa Fe painter George Alexander whose work is still hanging at Gerald Peters Contemporary as part of their Indian Market group exhibition. Alexander’s painting Lollygagging Around was recently purchased by the Gilcrease Museum in George’s hometown of Tulsa, Oklahoma. The Gilcrease has been closed for the last five years as they literally tore down their existing museum and built an incredible, state-of-the-art new one. The museum opens to the public in March of 2027."
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-43-pick-lapis-room-folk-art-flower-altar-sho",
+      "ribbonLeft": "Lapis Room",
+      "venue": "Lapis Room",
+      "address": "303 Romero St NW S107, Old Town Albuquerque",
+      "title": "Folk Art & Flower Altar Show",
+      "displayDate": "Opens September 17 – Oct 11",
+      "startDate": "2026-09-17T00:00:00.000Z",
+      "endDate": "2026-10-11T00:00:00.000Z",
+      "hasTime": false,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Mixed Media & Fiber",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "The Scenest rarely sends you south on the 25 searching for culture but this exhibition is a can’t miss and it’s curated by by our wonderful friend Laura Houghton, who owns Lapis Room in Albuquerque. I worked with Laura when I was the Editor of all those art magazines in Scottsdale and she has done such an incredible job in making the Lapis Room a center for culture and art in the ABQ. If one were to ask me what type of art Lapis Room exhibits, I would say it is a lovely mix of folk traditions and street art culture, a hybrid experience one can only find in New Mexico.",
+        "The Folk Art and Flower Altar Show brings together 22 contemporary artists working in both those traditions, and includes many of my favorites, such as Brandon Maldonado, Cornet Sinclair, Eliana Barela, Jake Trujillo, Ophelia Cornet and Frank Gonzales. This will be a vibrant celebration of folk art and devotional traditions viewed through a floral lens."
+      ],
+      "pullQuote": "THIS COLLECTION FEATURES A STUNNING ARRAY OF FOLK AND FLORAL-INSPIRED WORKS, HIGHLIGHTING THE HANDMADE TRADITIONS THAT CROSS CULTURAL BOUNDARIES TO CREATE BEAUTY, HONOR MEMORY AND FOSTER DEEP COMMUNAL BONDS",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/a3d0cf2a-63cf-45f3-9d17-fe5222f170ba.jpg?rdr=true",
+      "listingUrl": "https://www.lapisroom.com/event-details/folk-art-flower-altar-show"
+    },
+    {
+      "id": "no-43-pick-daniel-cooney-fine-art-the-world-of-",
+      "ribbonLeft": "Daniel Cooney Fine Art",
+      "venue": "Daniel Cooney Fine Art",
+      "title": "The World of Charles Henri Ford and Pavel Tchelitchew",
+      "displayDate": "Friday September 18th 5 - 7P",
+      "startDate": "2026-09-18T00:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting",
+        "Photography"
+      ],
+      "writeup": [
+        "I have written many times about Daniel Cooney Fine Art and the impact his eponymous gallery has quietly had on the Santa Fe Art Scene. Well, Daniel is stepping it up even more with his current exhibition, The World of Charles Henri Ford and Pavel Tchelitchew curated by Allen Frame and opening at the gallery this Friday. Charles Henri Ford was quite the figure in Bohemian New York City as well as Paris and Rome in the 1930s and 40s. Ford was a writer, artist and photographer and started the influential art magazine, View, in 1940. During his lifetime, Ford published 17 books of poetry and exhibited drawings, paintings, collages and sculpture but his photography has only recently been seen in a larger context. Tchelitchew was a Russian painter and influential figure in the European and American Avant Garde circles in the early parts of the 20th century. He fled the Russian Revolution in 1918 and studied art in Kiev and then traveled to Berlin and finally Paris in the 1920s where he worked as a set and costume designer for Diahhilev’s Ballet Ruse. Tchelitchew was given a retrospective at MOMA in 1942 and his painting Hide and Seek became part of the museum’s permanent collection the same year.",
+        "FORD AND TCHELITCHEW MET IN 1933 AND WERE TOGETHER UNTIL THE PAINTER PASSED AWAY IN 1957. THE TWO WERE EACH OTHER’S MUSES AND WERE THE POWER COUPLE OF THEIR DAY. THEY WERE PHOTOGRAPHED BY SUCH TWENTIETH CENTURY ICONS AS GEROGE PLATT-LYNES, CECIL BEATON AND CAROL VAN VECHTHEN.",
+        "This exhibition marries drawings by Tchelitchew with photographs by Ford, including portraits of Djuana Barnes, Paul Bowles, Salvador Dali, William S. Burroughs, Henri Cartier Bresson, Andre Breton and Leanor Fini. Also included are portraits of Ford by Cecil Beaton and a portrait of Dame Edith Sitwell also by Beaton."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/faae9628-1ef4-43a8-935d-870a7093a8a0.jpg?rdr=true"
+    },
+    {
+      "id": "no-43-pick-norman-dudley-fine-art-a-two-person-",
+      "ribbonLeft": "Norman Dudley Fine Art",
+      "venue": "Norman Dudley Fine Art",
+      "address": "826 Canyon Road",
+      "title": "A Two-Person Exhibition for Josh Vogel and Madu Vicassiau",
+      "displayDate": "Friday September 18th 5 - 7PM",
+      "startDate": "2026-09-18T00:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Sculpture & Ceramics",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Several weeks ago, I wrote about the wonderful work that Cole Campbell and his wife Brittani are doing with the Teahouse on Canyon Road and their work has without a doubt made that space a thriving art, music and food powerhouse at the top of Canyon Road. But on Friday, the couple is opening Norman Dudley Fine Art at 826 Canyon Road, directly across the street from the Teahouse. I’ve been speaking to the couple and Norman Dudley Fine Art was “founded to represent emerging and established artists whose work embodies restraint, material integrity, and enduring emotional resonance.” The two have also brought into existence something titled Nocturna, an independent cultural series that is an immersive mix of art and music. Nocturna was launched in August and featured work by Los Angeles-based artist Meredith Brown Kephart. And now, this Friday, the couple will launch Norman Dudley Fine Art. As you know, nothing gets me more excited than a new art space opening on Canyon Road so I am definitely looking forward to attending this event.",
+        "The inaugural show at Norman Dudley Fine Art features paintings by Mada Vicassiau and sculptures by Josh Vogel. Vogel creates stylized geometric sculptures out of linden wood, and others are made of oak and stone. The work has a clean mid-century feel, especially with its focus on organic materials and clean, geometric design. Vogel is also a furniture designer and is the co-founder of Black Creek Mercantile and Trading Co in Kingston, New York, although he was raised in New Mexico.",
+        "Vogel’s work explores “form, balance, and the quiet poetry of materials.” His book The Artful Wooden Spoon was published by Chronicle Books in 2015.",
+        "Mada Vicassiau is a French artist currently based in East London. Her work is driven by “the exploration of visual elements: color, form and space.” Vicassiau spent nine years working with Ralph Lauren and her work mirrors that experience in fashion through her emphasis on color and shape.",
+        "Influenced by the modernist tradition with a minimal aesthetic, her approach is a subtle investigation into the effect of light on perception and plays with the contrast between the organic versus the abstract geometric."
+      ],
+      "pullQuote": "IN MY STUDIO, I APPROACH EACH PIECE WITH A DEEP RESPECT FOR THE MATERIALS AND A COMMITMENT TO CRAFTSMANSHIP. LIVING IN THE HUDSON VALLEY, SURROUNDED BY FORESTS AND RIVERS, I FIND INSPIRATION IN THE CHANGING SEASON AND THE NATURAL BEAUTY THAT DEFINES THE REGION.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/f0038ab1-846e-47ab-a519-ff6056ec2581.jpg?rdr=true"
+    },
+    {
+      "id": "no-43-pick-museum-hill-route-66-community-day",
+      "ribbonLeft": "Museum Hill",
+      "venue": "Museum Hill",
+      "title": "Route 66 Community Day",
+      "displayDate": "Sunday September 20th 11A - 5P",
+      "startDate": "2026-09-20T00:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Museum",
+        "Market / Pop-Up",
+        "Talk / Tour"
+      ],
+      "writeup": [
+        "I have somewhat avoided writing about the Route 66 celebrations, not for any real reason I guess, but mainly because there are so many other things to highlight. But, Museum of International Folk Art, you had us at Jacob Shijie. Jacob is a great musician and wonderful entertainer who I have hired for many of the events I do. Besides being a wonderful person as well, he is the son of another wonderful person, Santa Clara ceramic artist and print maker Jason Garcia. JACOB CALLS HIMSELF AN INDIGENOUS ROCK AND ROLLER BUT WHEN PEOPLE ASK ME TO DESCRIBE HIM I JUST SAY, WELL, HE’S KINDA THE PUEBLO ELVIS AND THEN NOTHING ELSE HAS TO BE SAID.",
+        "The more I read about this community day, the more excited I get for it. It’s actually put on by not just the Folk Art Museum but also the Museum of Indian Arts and Culture (btw, hats off to the amazing Danyelle Means running the show up there and making a difference), New Mexico Arts, New Mexico History Museum and the New Mexico Museum of Art. This day of celebration actually is set to start at 10am in the PERA lot on Old Santa Fe Trail across from the Roundhouse with a Car Show and then at noon the cars will cruise up to Museum Hill for a second car show as well as demonstrations and discussions on the meaning and impact of Route 66 on New Mexico and contemporary culture. The day will also feature performances by the Dineh Tah’ Navajo Dancers, music by Jacob, and Los Domingueros, who describe their music as “Borderland Indigenous Ska Punk Mexicano / Ciudad Juarez sound in Tewa Land.”",
+        "Food you ask? Well, how about Food Truck offerings including Freshies Juices, Laguna Burger (yes, I said that Laguna Burger right here in Santa Fe), Cochiti-pueblo owned Over the Moon, Paleteria Oasis with homemade Mexican ice cream and churros, Snow Cloud Shaved Ice and Gracias Madre Food Truck. Not a bad assemblage, I would say. Let’s hope Laguna Burger makes available their Green Chile Vanilla Milkshake! We will see."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/4542baa8-6166-4c8b-89af-e4719139adab.jpg?rdr=true"
+    },
+    {
+      "id": "no-43-pick-relay-santa-fe-enigma-the-works-of-g",
+      "ribbonLeft": "Relay Santa Fe",
+      "venue": "Relay Santa Fe",
+      "address": "2873 All Trades Road, Unit B",
+      "title": "Enigma: The Works of George \"Skipper\" Captain Curator Talk",
+      "displayDate": "Saturday September 19th 3 - 5PM",
+      "startDate": "2026-09-19T00:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Talk / Tour",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "We missed writing about the opening of this which happened last week so we are excited for this curator talk and another chance to write about the exhibition. This Curator’s Talk features Sun and Dust Gallery owner Emily Spykman with special guest Michael Donlan, moderated by the busiest curator in Santa Fe, Moss (and also our personal favorite, by the way). The talk is titled Sharing Stories of Enigma: the work of George “Skipper” Captain.",
+        "The talk will be based on this first Santa Fe exhibition for Captain, a painter who was born in New York City and passed away in Santa Fe last year. ENIGMA features more than 150 works across two locations, most of which have never been shown.",
+        "According to the gallery, “SKIPPER BUILT A PRACTICE IN UNBOUND DRY PIGMENT ON PAPER, ALONGSIDE CHARCOAL DRAWING, OIL PAINTING, AND MATERIAL WORK INCORPORATING GROUND SOIL, DRIED GRASS, AND SALVAGED METAL.”"
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/77901a2d-0883-413d-8b4e-578b8a377e83.jpg?rdr=true"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "Next Five",
+      "items": [
+        {
+          "id": "no-43-guide-manitou-galleries-a-weekend-with-tra",
+          "title": "A Weekend with Tracy and Sushe Felix",
+          "description": "Featuring the vibrant landscapes and clever and whimsical wildlife from this husband and wife painting duo.",
+          "venue": "Manitou Galleries",
+          "displayDate": "Friday September 18th and Saturday September 19th 11- 4P daily",
+          "startDate": "2026-09-18T00:00:00.000Z",
+          "endDate": "2026-09-19T00:00:00.000Z",
+          "categories": [
+            "Exhibition",
+            "Drawing & Painting"
+          ]
+        },
+        {
+          "id": "no-43-guide-gf-contemporary-weighing-of-the-hear",
+          "title": "Weighing of the Heart: New Paintings by Gigi Mills",
+          "description": "New paintings by Gigi Mills.",
+          "venue": "GF Contemporary",
+          "address": "707 Canyon Road Santa Fe NM",
+          "displayDate": "Friday, September 18th 5 - 7P",
+          "startDate": "2026-09-18T00:00:00.000Z",
+          "endDate": "2026-10-04T00:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ],
+          "listingUrl": "https://gfcontemporary.com/show/gf-contemporary-weighing-of-the-heart"
+        },
+        {
+          "id": "no-43-guide-milk-of-the-poppy-bar-korean-bbq-tik",
+          "title": "Korean BBQ Tiki Night",
+          "description": "With everyone’s favorite DJ, Christina Swilley and Korean BBQ Pop-Up and delicious cocktails for their Second Tiki Night.",
+          "venue": "Milk of the Poppy Bar",
+          "displayDate": "Friday September 18th 6P - Midnight",
+          "startDate": "2026-09-18T00:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-43-guide-house-of-flowers-house-of-flowers-pr",
+          "title": "House of Flowers Presents Party at the Farm",
+          "description": "Take the High Road to Truchas, featuring seasonal Apothecary by Slow Botanical, Wax beauty from Beekeeping with Felly, and Vintage clothing and accessories with Gabardine Vintage.",
+          "venue": "House of Flowers",
+          "address": "74 Country Road 75 Truchas, New Mexico",
+          "displayDate": "Sunday September 20TH NOON to 5PM",
+          "startDate": "2026-09-20T00:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-43-guide-center-for-contemporary-art-santa-fe",
+          "title": "Michael Serwich: Box of Ages and Marionette Vignettes",
+          "description": "Puppeteer, magician and fabricator Michael Serwich comes to CCA for one night only. Opening the evening is Devon Hawkes Ludlow of The Human Beast Box, followed by Serwich’s Box of Ages, performed in collaboration with New Mexican Musician Jameson Xavier Ray.",
+          "venue": "Center for Contemporary Art, Santa Fe",
+          "displayDate": "Friday September 18TH 7:30P",
+          "startDate": "2026-09-18T00:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "THE SCENEST is a weekly newsletter by Joshua Rose / Rose Media.",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/3W4Pkq2",
   "constantContactAid": "WuzGeeD3smc",
@@ -87,5 +283,5 @@
       "imageUrl": "https://files.constantcontact.com/96dc6557901/687ff6cf-eef4-4f77-b290-0b2a8c8c7903.jpg?rdr=true"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }

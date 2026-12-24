@@ -6,8 +6,281 @@
   "sentAt": "2026-10-08T15:00:00.000Z",
   "subject": "THE SCENEST: Elevate the Ordinary, Auspicious Times, Meditations, Unblocked Block Party on Rufina and Celebrating Our Inner Child",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Fernando Laposse",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/06a21516-316d-487d-8446-37aaf4871fe2.jpg?rdr=true",
+  "epigraph": {
+    "lines": [
+      "The Storm lying outside its fetal shell",
+      "Folds back its antelope ears",
+      "And hears its heart pounding through powdery earth",
+      "Underneath dancers flecking dust from their ankles to thunder into rain."
+    ],
+    "attribution": "Sherwin Bitsui, Flood Song"
+  },
+  "introEssay": [
+    "Based in Santa Fe, New Mexico, THE TIA COLLECTION IS QUIETLY GLOBAL IN BOTH ITS REACH AND AMBITION. RARELY SEEKING THE SPOTLIGHT ITSELF, THE COLLECTION HAS HAD AN OUTSIZED IMPACT ON CONTEMPORARY ART AROUND THE WORLD, FROM SUPPORTING ARTISTS AND EXHIBITIONS TO STRENGTHENING INSTITUTIONS, WITH AN ESPECIALLY IMPORTANT ROLE IN THE GROWING INTERNATIONAL RECOGNITION OF INDIGENOUS ART. IT WAS FOUNDED IN 2007 AND THE COLLECTION NOW FEATURES MORE THAN 1500 ARTISTS AND FACILITATES AROUND 100 LOANS A YEAR TO MUSEUMS WORLDWIDE– notable recent loans include those to museums such as the Barbican Centre in London, the Crystal Bridges Museum in Bentonville, Arkansas, the Cleveland Museum of Art, The Denver Art Museum and the Musee D'Art Moderne in Paris. So, you may see an exhibition of Northwest Himalayan paintings in Cleveland or works by Dyani White Hawk at the Walker Art Center in Minneapolis and not know that both include work owned and then loaned by the Tia Collection right here in Santa Fe, New Mexico. Yes, they do have a local warehouse/office space for staff and it is somewhat hidden on the southside but if you’re lucky enough or at the right place at the right time, you could get an invitation to see elements of the collection.",
+    "For many, many years, the Tia Collection was run by Laura Findlay Smith. Local legend has it that Smith was working for Nedra Matteucci when the founder of the Tia Foundation called to purchase works from the gallery. He was so impressed by her kindness and professionalism that he hired her to run his newly founded collection. That was in 2012, when Smith became the director of the collection. She then spent the next twelve-plus years flying across the country, purchasing art for the collection, overseeing the collection’s loans to institutions around the world, and continuing its focus on contemporary Indigenous art. Smith eventually left, I believe, last year to pursue personal projects, including writing a book about the legendary painter, architect, furniture designer, teacher, and restless creative spirit William Penlow Henderson. So, everyone has been wondering what those personal projects would be, and now we know: one is titled Portal Projects, and it involves rotating exhibitions in the side room at Henry and the Fish restaurant in downtown Santa Fe. If you go, you will see Laura there in the corner working away on her studies with a little placard across her table that says \"Art Help Desk. Questions? Curiosity? Just ask.\"",
+    "SMITH CREATED PORTAL PROJECTS AS A WAY TO BRING CONTEMPORARY ART INTO EVERYDAY LIFE, ALLOWING PEOPLE TO EXPERIENCE ART WHEN THEY LEAST EXPECT IT. PART OF THE JOY THIS NEW PROJECT BRINGS HER IS SITTING IN THE CAFE AND WATCHING PEOPLE ENGAGE WITH THE EXHIBITIONS SHE CURATES FOR THE SPACE. Portal Projects kicked off during Indian Market with an exhibition of work by Cherokee mixed-media artist Hattie Lee Mendoza, and now, opening this Friday, is Elevate the Ordinary by Julia Tait Dickerson.",
+    "Before we begin, though, let me warn you of something and that is this– there are sooo many wonderful exhibitions happening this weekend all over town so you will have many choices to make about which ones to attend in your two-hour time window. I will probably end up highlighting more than my usual five this week because honestly they are all soo good and all need the shine. But start planning now because I think all of these exceptional events are attendance worthy. Writing now, I’m returning to this thought and adding somewhat of a possible plan to consider. Start around the plaza, attend Portal Projects and Faust Gallery, Patina Gallery and Blue Rain (Railyard) and then head to Canyon Road for Jacob Pfeiffer, Mark Mulhern, Gregory Frank Harris and Smoke the Moon. Also, Smoke the Moon typically stays open until 8PM so this gives you time for the others before ending your night there. Well ending as far as gallery receptions go and plans we can help you with. After this, though, the rest of your evening is up to you!"
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-46-pick-henry-and-the-fish-elevate-the-ordin",
+      "ribbonLeft": "HENRY AND",
+      "ribbonRight": "THE FISH",
+      "venue": "Henry and the Fish",
+      "address": "217 West San Francisco Street",
+      "title": "Elevate the Ordinary",
+      "displayDate": "Friday, October 9, 5 – 7 PM",
+      "startDate": "2026-10-09T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Mixed Media & Fiber"
+      ],
+      "writeup": [
+        "Julia Tait Dickerson makes brooms. More specifically, she takes everyday objects and transforms them into brooms.",
+        "After reading the mission of Laura Findlay Smith and the Portal Projects, you can see why an exhibition titled Elevate the Ordinary would be so compelling to her. Elevate the Ordinary showcases \"pieces that are both recognizable in their original form and strikingly transformed into something entirely new...Dickerson scours yard sales and thrift stores for items to repurpose.\"",
+        "This current exhibition includes everything from handheld whisks to full-sized sweepers. But one thing is for sure– they are all completely and entirely unique and unlike anything you have seen before. \"Once a designer always a designer,\" says Dickerson. \"The forms, colors and lines are all the same to me; only the medium has shifted.\""
+      ],
+      "pullQuote": "THROUGHOUT HISTORY, EVERY CULTURE HAS GATHERED FIBER TOGETHER AND SWEPT, SHE TELLS US. BROOMS, BRUSHES AND SWEEPING ARE AN INTIMATE PART OF OUR COLLECTIVE DOMESTIC HISTORY.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/0ca15dfe-5c26-4d96-b326-3901e3363970.jpg?rdr=true",
+      "listingUrl": "https://www.instagram.com/portalartproject/"
+    },
+    {
+      "id": "no-46-pick-gf-contemporary-mark-mulhern-auspici",
+      "ribbonLeft": "GF",
+      "ribbonRight": "CONTEMPORARY",
+      "venue": "GF Contemporary",
+      "address": "707 Canyon Road",
+      "title": "Mark Mulhern: Auspicious Times",
+      "displayDate": "Friday, October 9, 5 – 7 PM",
+      "startDate": "2026-10-09T17:00:00.000Z",
+      "endDate": "2026-10-26T00:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Several weeks ago, I visited GF Contemporary at 707 Canyon Road and I was instantly reminded of how beautiful of a gallery space it truly is. I went for the Gigi Mills opening but I also saw a painting on the wall by Mark Mulhern and was intrigued and then happily found out that an entire exhibition of his work would be hanging this week, opening October 9. Mark is known for his figurative work that depicts groups of people all relating to one another through body language, gestures and brief interactions.",
+        "In Auspicious Times this theme translates into \"the pleasures and peculiarities of being together. His paintings depict gatherings populated by elegantly dressed figures, shared meals, gardens, trees and moments of quiet interaction.\"",
+        "Mulhern spent the 70s studying in Paris with S.W. Hayter after graduating from the Layton School of Art in Milwaukee. He returned to Wisconsin later in the decade and then started teaching at the Milwaukee Institute of Art and Design in 1980."
+      ],
+      "pullQuote": "THE FIGURES IN MY WORK ARE CAUGHT IN SUBTLE GESTURES THAT SUGGEST INTROSPECTION AND STATES OF BEING, SAYS MULHERN. I WANT THE VIEWER TO IDENTIFY WITH THE FIGURE THROUGH AN EMPATHETIC RELATIONSHIP WITH THE GESTURE...I WANT THE VIEWER'S SENSITIVITY TO BODY LANGUAGE TO HEIGHTEN FOR THE SAKE OF CONNECTION.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/57955e82-e5ae-4497-a0db-db1310ce440e.jpg?rdr=true",
+      "listingUrl": "https://gfcontemporary.com/show/gf-contemporary-upcoming-mark-mulhern"
+    },
+    {
+      "id": "no-46-pick-faust-gallery-meditations-new-painti",
+      "ribbonLeft": "FAUST",
+      "ribbonRight": "GALLERY",
+      "venue": "Faust Gallery",
+      "address": "142 Lincoln Avenue",
+      "title": "Meditations: New Paintings by Janel Garza",
+      "displayDate": "Friday, October 9, 5 – 7 PM",
+      "startDate": "2026-10-09T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Faust Gallery has been a fixture in the Contemporary Indigenous Jewelry scene for over fifty years, maintaining galleries in both Santa Fe and Scottsdale. Bill Faust owns the gallery and his aunt was the legendary figure Lovena Ohl, who was the first manager of the Heard Museum Shop and later opened her own gallery in Scottsdale and was one of the first to represent Hopi jeweler Charles Loloma. Bill now works with his son Michael who mainly runs the Santa Fe gallery and has added a diverse and compelling roster of contemporary regional painters to the mix. One is Arizona-based abstract painter Janel Garza and Faust will introduce her work to Santa Fe with a showcase of her abstract paintings.",
+        "Meditations is a continuing series for Garza featuring abstract, geometric paintings that explore harmony, balance, interconnectedness, and patterns that shape both the natural world and our internal lives."
+      ],
+      "pullQuote": "THE MEDITATIONS ARE A SERIES OF PAINTINGS THAT ORIGINATE FROM AN AUTOMATIC SKETCHING PRACTICE I HAVE DEVELOPED OVER THE YEARS, SAYS GARZA. WITH THE USE OF GRAPH PAPER AS A FORM OF SCAFFOLDING AND STRUCTURE, I SINK INTO AN AIMLESS AND MEDITATIVE STATE AND ALLOW THE LINES OF THE GRAPH PAPER TO GUIDE MY PENCIL. THE PAINTINGS ARE A REFINEMENT AND ELEVATED RESULT OF THOSE SKETCHES.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/80fb7772-9eb3-4123-859e-f49b3a946ce2.jpg?rdr=true"
+    },
+    {
+      "id": "no-46-pick-acosta-strong-fine-art-gregory-frank",
+      "ribbonLeft": "ACOSTA STRONG",
+      "ribbonRight": "FINE ART",
+      "venue": "Acosta Strong Fine Art",
+      "address": "Canyon Road",
+      "title": "Gregory Frank Harris: A Passion for Painting Since 1977",
+      "displayDate": "Friday, October 9, 5 – 7 PM",
+      "startDate": "2026-10-09T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "GREGORY FRANK HARRIS HAS SPENT HIS FIFTY-YEAR CAREER CREATING IMPRESSIONISTIC PAINTINGS OF HIS TRAVELS AROUND THE WORLD AND THAT WILL BE CELEBRATED IN THIS NEW EXHIBITION OPENING AT ACOSTA STRONG THIS FRIDAY WITH A RECEPTION FROM 5 TO 7PM. Harris was a fairly traditional impressionist painter for most of his career until about twenty-five years ago when he became aware of the works of German modernist Gerhard Richter. This led him to start experimenting with squeegees and other unconventional methods to apply paint to canvas. And from that point he went back to the land, but this time through an abstract lens.",
+        "Harris maintains a studio right here in Santa Fe so he is intimately connected to the rich fall colors that we are seeing around us right at this moment. New paintings such as Autumn Cottonwood and Rio Otono #4 will show this influence. Acosta Strong always hosts great openings and their position, located right at the entrance to Canyon Road, adds to the adventure."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/993f0877-f1de-4c49-b9dc-b576df5931a6.jpg?rdr=true"
+    },
+    {
+      "id": "no-46-pick-meyer-gallery-inner-child-new-painti",
+      "ribbonLeft": "MEYER",
+      "ribbonRight": "GALLERY",
+      "venue": "Meyer Gallery",
+      "address": "214 W Canyon Road",
+      "title": "Inner Child: New Paintings by Jacob A. Pfeiffer",
+      "displayDate": "Friday, October 9, 4 – 6 PM",
+      "startDate": "2026-10-09T16:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "I was the Editor of American Art Collector magazine from 2005 to 2020. It was a magazine that focused on what many call contemporary realism or classical painting and one of the first artists I interviewed way back then was Jacob Pfeiffer. Pfeiffer is very well known in those circles for his highly realistic still lifes that typically revolve around visual puns and a love for the often-overlooked details of objects.",
+        "Pfeiffer uses objects from his childhood to construct still lifes that are anything but still. \"They exist in a space where gravity loosens its grip and logic gives way to intuition. These compositions mirror the way a child experiences the world...,\" says Pfeiffer."
+      ],
+      "pullQuote": "THIS BODY OF WORK EXPLORES THE IDEA OF THE 'INNER CHILD' AS A WAY OF SEEING RATHER THAN A PHASE WE LEAVE BEHIND, SAYS PFEIFFER. THESE PAINTINGS ARE NOT ABOUT NOSTALGIA AS MUCH AS THEY ARE ABOUT PERCEPTION AND RETURNING TO A STATE WHERE THE ORDINARY BECOMES CHARGED WITH POSSIBILITY, HUMOR AND QUIET WONDER.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/175287c7-c624-46c2-91a2-eca89aeb2f31.jpg?rdr=true"
+    },
+    {
+      "id": "no-46-pick-blue-rain-gallery-new-paintings-by-d",
+      "ribbonLeft": "BLUE RAIN",
+      "ribbonRight": "GALLERY",
+      "venue": "Blue Rain Gallery",
+      "address": "544 S Guadalupe Street",
+      "title": "New Paintings by Doug West",
+      "displayDate": "Friday, October 9, 5 – 7 PM",
+      "startDate": "2026-10-09T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Contrasting the impressionist styled paintings by Gregory Frank Harris, Blue Rain Gallery will present the almost surrealistic realism of master landscape painter Doug West. West is based in Todos Santos, Mexico, but he is one of the best-known interpreters of the geography of New Mexico working today. West creates luminous oil paintings that reflect this passion and understanding of the subtleties of the region.",
+        "The progression of West’s career has led him to create works that are more and more influenced by modernism and now focus on the geometrical shapes and patterns found in the area’s canyons, skies and flora."
+      ],
+      "pullQuote": "THE SOUTHWEST IS MY RICH PALLET FOR CREATIVE INSPIRATION, SAYS WEST. TIME SPENT OUT ON THE LAND IS WHERE I FEEL MOST GROUNDED. WATCHING THE SKY'S CHANGING LIGHT, WITH HEROIC CLOUD FORMS OVERHEAD ... THESE FEED MY ARTIST'S EYE. I LOVE THAT THE LAND HERE IS EXPOSED AND WIDE OPEN TO LONG DISTANT HORIZONS.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/4c0f4bcd-644e-4c12-bee4-e02a3ee37b0f.jpg?rdr=true"
+    },
+    {
+      "id": "no-46-pick-studios-at-parkway-unblocked-party",
+      "ribbonLeft": "SILER RUFINA",
+      "ribbonRight": "DISTRICT",
+      "venue": "Studios at Parkway",
+      "address": "1189 Parkway Dr",
+      "title": "Unblocked Party",
+      "displayDate": "Saturday, October 10, 1 – 5 PM",
+      "startDate": "2026-10-10T13:00:00.000Z",
+      "endDate": "2026-10-10T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Market / Pop-Up",
+        "Talk / Tour"
+      ],
+      "writeup": [
+        "There are even more openings happening on Friday night, which I will gladly list below, but I also wanted to shed some light on what looks to be a really splendid event happening Saturday afternoon at the Siler Rufina District. From what I can see, this weekend will provide an absolutely glorious succession of autumnal days so what is better than spending an afternoon outdoors at a neighborhood art and culture festival. And, of course, food.",
+        "SILER RUFINA IS NOT JUST HOME TO THE BEST BAKERY IN THE UNIVERSE, BREAD SHOP, BUT IT IS ALSO NOW OVERFLOWING WITH ARTIST STUDIOS, RESTAURANTS, COFFEE SPOTS AND RETAIL SHOPS. THIS SATURDAY, THE BURGEONING ARTS DISTRICT HAS PUT TOGETHER LIVE MUSIC, DELICIOUS FOOD VENDORS AND PLENTY OF ACTIVITIES FOR THE ENTIRE FAMILY.",
+        "There are so many elements to this street festival that I don’t know where to start. But as The Scenest focuses on arts and cultural events, let’s start there. Also, be sure to check out the culinary lineup because there will be some tasty things available all day as well. The live music is curated by Mama Manana Records and includes Desert Prose, The Pancake Haus, Gold Tides and Lady Laura. The day will also include performances by Santa Fe Improv and New Mexico Actors Lab. Other creative happenings will come from Kicks Dance Studio, Paseo Pottery, Oeeffe Museum's Art to G.O. truck, Kouri + Corrao, Wilson West, 5 Gallery and Martinez Design. There will also be a roller-dance afterparty from 5 to 8PM at the Rockin' Rollers Event Arena, as well as music and DJs at Tumbleroot. It literally goes on and on. There are so many wonderful happenings as part of this inaugural event, so pay a visit to its Instagram page and see what else the organizers have in store for you."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/7a5ec6cd-7f48-4ecb-8a37-6bbee0f77a44.jpg?rdr=true",
+      "listingUrl": "https://silerrufinadistrict.com"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "NEXT",
+      "ribbonRight": "SIX",
+      "items": [
+        {
+          "id": "no-46-guide-materiality-a-tray-of-holy-objects",
+          "title": "A Tray of Holy Objects",
+          "description": "New paintings by Blair Vaugh Gruler, inspired by pottery shards at the P'osi Ouinge Pueblo.",
+          "venue": "Materiality",
+          "address": "241 Delgado Street, at the intersection of Delgado and Canyon Road",
+          "displayDate": "Friday, October 9, 5 – 7 PM, artist talk at 4:30P",
+          "startDate": "2026-10-09T17:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting",
+            "Talk / Tour"
+          ]
+        },
+        {
+          "id": "no-46-guide-smoke-the-moon-javi-ramirez-presents",
+          "title": "Javi Ramirez Presents And 1 Mixtape Vol 1.",
+          "description": "A group show curated by LA artist Javi Ramirez featuring 15 all-star artists working in painting, sculpture and ceramics, including Daniel Gibson, Carley Emitro, Jean Negai, Mia Scarpa, Marley White and Haniko Zahra.",
+          "venue": "Smoke The Moon",
+          "address": "616 1/2 Canyon Road",
+          "displayDate": "Friday, October 9, 6 – 8 PM",
+          "startDate": "2026-10-09T18:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-46-guide-patina-gallery-where-the-land-meets-",
+          "title": "Where the Land Meets the Sky",
+          "description": "A new collection of jewelry shaped by a lifelong relationship with landscape, material, pattern and the rhythms of the natural world from Brooke Marks-Swanson.",
+          "venue": "Patina Gallery",
+          "address": "131 W. Palace Avenue",
+          "displayDate": "Friday, October 9, 5 – 7 PM",
+          "startDate": "2026-10-09T17:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-46-guide-the-valley-live-wood",
+          "title": "Live Wood",
+          "description": "An exhibition of new works by Sam Boyd, Madeline Coven, and Tim Johnson. These artists consider the animacy of wood, looking beyond its utilitarian function and honoring its aliveness.",
+          "venue": "The Valley",
+          "address": "616 1/2 Canyon Road next door to Smoke The Moon",
+          "displayDate": "Friday, October 9, 5 – 8 PM",
+          "startDate": "2026-10-09T17:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-46-guide-santa-fe-plaza-4th-annual-honoring-n",
+          "title": "4th Annual Honoring Native Nations Pow Wow",
+          "description": "Presented by the Santa Fe Indigenous Center with Hoop Dancers, Mountain Eagle Dancers from Jemez and a Grand Entry and Parade of Nations. Also, booths with native artists across the plaza.",
+          "venue": "Santa Fe Plaza",
+          "address": "Santa Fe Plaza",
+          "displayDate": "Monday, October 10, 9 AM – 4:30 PM",
+          "startDate": "2026-10-10T09:00:00.000Z",
+          "endDate": "2026-10-10T16:30:00.000Z",
+          "categories": [
+            "Exhibition",
+            "Market / Pop-Up",
+            "Talk / Tour"
+          ]
+        },
+        {
+          "id": "no-46-guide-santa-fe-community-college-main-entr",
+          "title": "Devotion",
+          "description": "A pop-up exhibition featuring artwork by Moss.",
+          "venue": "Santa Fe Community College main entrance hallway",
+          "address": "6501 Richards Avenue",
+          "displayDate": "Thursday, October 8, 4 – 6 PM",
+          "startDate": "2026-10-08T16:00:00.000Z",
+          "endDate": "2026-10-08T18:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Museum"
+          ]
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "Rose Media",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/4jTBArj",
   "constantContactAid": "60MaEYTXlmM",
@@ -106,5 +379,5 @@
       "imageUrl": "https://files.constantcontact.com/96dc6557901/e1248e8f-3d5b-4e08-a1ca-57c67fb05dde.jpg?rdr=true"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }

@@ -6,8 +6,234 @@
   "sentAt": "2026-08-20T15:00:00.000Z",
   "subject": "THE SCENEST: Indian Market 2026 Was A Smashing Success, Pet the Furry Wall, The Vortex Remembers and Bob Ross ain't got nothing on Tony and Cara and",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Brad Kahlhamer",
+  "leadArtworkTitle": "American Horse II",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/72bdd8b1-bec5-4fde-9dd8-bdc863d5cd4e.jpg?rdr=true",
+  "epigraph": {
+    "lines": [
+      "The wind blows lilacs out of the east. And it isn’t lilac season. And I am walk-",
+      "ing the street in front of St. Francis Cathedral in Santa Fe. Oh, and it’s a few",
+      "years earlier and more. That’s how you tell real time. It is here, it is there. The",
+      "lilacs have taken over everything: the sky, the narrow streets, my shoulders,",
+      "my lips. I talk lilac. And there is nothing else until a woman the size of a fox",
+      "breaks through the bushes, breaks the purple web."
+    ],
+    "attribution": "Santa Fe, By Joy Harjo"
+  },
+  "introEssay": [
+    "I have been talking to people throughout the weekend– stopping by booths, talking to artists, going to galleries and speaking with the directors, spotting curators on the street and asking what they bought etc, etc, – and the results are in. Officially, this Indian Market, 2026, was one for the ages. I don’t know if any of you know Mona Perea, but she is an incredible woman. Mona is the artists services director for SWAIA and is the glue that holds that entire organization together. When artists have trouble at their booths, or trouble getting to Santa Fe or difficulty finding a place or finding lunch or a babysitter or anything else they call Mona. And Mona is the one who effortlessly and graciously handles it all. She is from the San Ildefonso Pueblo (also, her niece is Than Povi Martinez who, according to all the New Mexico True Commercials I see late night, is the newest fire spirit for zozobra either this year or next year) and has been working in this capacity for quite some time, I think at least five years but probably more. Well, I SAW MONA ON SUNDAY AFTERNOON DURING INDIAN MARKET AND SHE SAID THAT ON SATURDAY, THE FIRST DAY OF MARKET, OVER FORTY ARTISTS HAD SOLD OUT THEIR BOOTHS COMPLETELY. SHE SAID THAT IS THE HIGHEST NUMBER SHE HAS EVER SEEN AND PROBABLY TWICE THE AMOUNT AS LAST YEAR. And that was just Saturday! Someone else told me that they had friends who had been participating in the market for over twenty years and this past weekend was the best they ever had. As far as the galleries go, I went to about seven hundred and eighty seven openings between Thursday and Sunday and all were filled with people and I saw lots of red dots everywhere. But let us not forget that the summer art season does not end with Indian Market. I have been checking the calendars and social media happenings and, lucky for us, there are events throughout the fall. And you can read all about them right here.",
+    "So on to this week"
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-39-pick-lena-street-lofts-intersection-art-f",
+      "ribbonLeft": "Lena Street Lofts",
+      "venue": "Lena Street Lofts",
+      "address": "1600 Lena Street Suite B4",
+      "title": "Intersection: Art & Fashion",
+      "displayDate": "Saturday, August 22nd, Noon to 4PM",
+      "startDate": "2026-08-22T12:00:00.000Z",
+      "endDate": "2026-08-22T16:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Mixed Media & Fiber",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "Natasha Nargis ran a boutique on Guadalupe Street where Esquina Pizza is now up until COVID when she closed and started putting together private events at the Lena Street Lofts. Her Next event is happening this weekend and is titled Intersection: Art & Fashion. This iteration features clothing by Dawn Bacon, Karim J and Natasha in Dawn’s Studio, which is B4 and Gina Telcocci’s Studio, which is E1.",
+        "Gina makes sculpture, primarily from wire, wood and found materials. Telcocci showed her sculptural works in the de Young Open which happened at the de Young Museum in San Francisco in 2020. She also has been awarded a Pollock Krasner Grant for her work."
+      ],
+      "pullQuote": "ROOTS, WILLOW, WIRE, WOOD AND RUSTY DISCARDED JUNK– THESE ARE WHAT COMMONLY INSPIRED ME.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/a7d47c77-31ee-40ba-b509-a1216fca9480.jpg?rdr=true"
+    },
+    {
+      "id": "no-39-pick-willison-west-saws-wire-glass-a-pres",
+      "ribbonLeft": "Willison West",
+      "venue": "Willison West",
+      "address": "1189 Parkway Dr #E4",
+      "title": "Saws: Wire: Glass, A Presentation of How to See Things Differently",
+      "displayDate": "Friday, August 21st, 5 – 8PM",
+      "startDate": "2026-08-21T17:00:00.000Z",
+      "endDate": "2026-08-21T20:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Sculpture & Ceramics",
+        "Mixed Media & Fiber"
+      ],
+      "writeup": [
+        "As you know, I always try to find new spaces to cover to show you all the depth of the Santa Fe art scene and I am proud to say that the first two you see here this week have not been covered in any previous issues of The Scenest. So, yes, in effect, brand new. The creative force behind Willison West is Daryl Willison, an artist whose imagery includes cowboys, vintage Americana and desert scenes.",
+        "This current exhibition includes works by Willison, Holly Goldstein and Marlene Levitt. According to Willison, THIS EXHIBITION “AIN’T ALL ABOUT MAKING MONEY, IT’S ALSO SPREADING JOY.” Goldstein creates out of recycled wire while Levitt works in glass and creates functional items as well. Willison works in a variety of media, such as colored pencil and acrylics, but it is his work in recycled metal that gets his creative energies flowing the most."
+      ],
+      "pullQuote": "AIN'T ALL ABOUT MAKING MONEY, IT'S ALSO SPREADING JOY.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/629272b9-4b05-417f-aad8-187e7b40b85c.jpg?rdr=true"
+    },
+    {
+      "id": "no-39-pick-little-bites-gallery-curious-maximal",
+      "ribbonLeft": "Little Bites Gallery",
+      "venue": "Little Bites Gallery",
+      "address": "Early Street",
+      "title": "Curious Maximalist: Fiber Art and Assemblage by Andrea Dupree",
+      "displayDate": "Friday, August 21st, 6 – 8PM",
+      "startDate": "2026-08-21T18:00:00.000Z",
+      "endDate": "2026-08-21T20:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Mixed Media & Fiber",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "Little Bites has very quickly become one of the more popular gallery spots in town, mainly because their receptions attract a younger crowd and Sarah Bolen of El Rey and Hotel Glorieta fame handles the programming and curates each exhibition. Little Bites is directly next door to Mottainai Vintage on Early Street which has also built a wonderful reputation selling unique vintage clothing, vinyl, jewelry and other stuffs. This new exhibition by Andrea Dupree is supported in part by her 2026 New Mexico Creative Industries Business Expansion Grant.",
+        "Curious Maximalist is a solo exhibition of new sculptural felt wall pieces from Dupree’s Nigredo series. Yes, pet the furry wall. Dupree grew up in South Louisiana and her works speak to the visual traditions found in catholicism and Mardi Gras, especially how “handmade adornments and altars were woven into everyday life.”",
+        "Andrea was kind enough to chat about the exhibition and send some information. “I’ve always been curious about transformation; especially how people, materials and objects change over time. The felt sculptures in my Nigredo series explore inner landscapes shaped by life experiences and shadow work.”",
+        "The opening is this Friday, August 21 from 6 to 8PM. The evening will include invitations to make, collect and experience art together."
+      ],
+      "pullQuote": "THINK 1980S SCHOOL BAZAAR WITH MYSTERY GRAB BAGS, CRAFT STATIONS AND A GIANT P.E. PARACHUTE",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/3cae1e16-9198-4689-8399-9c8a1f036386.jpg?rdr=true"
+    },
+    {
+      "id": "no-39-pick-meyer-gallery-into-the-quiet-new-pai",
+      "ribbonLeft": "Meyer Gallery",
+      "venue": "Meyer Gallery",
+      "address": "225 Canyon Road",
+      "title": "Into the Quiet: New Paintings by Francis Livingston",
+      "displayDate": "Friday, August 21st, 4 – 6PM",
+      "startDate": "2026-08-21T16:00:00.000Z",
+      "endDate": "2026-08-21T18:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Exhibition",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Before he launched his fine art career, Francis Livingston was one of the finest illustrators of our day and his work appeared in books and on magazine covers from coast to coast including The New Yorker. Livingston studied at the Rocky Mountain School of Art before moving to San Francisco where he studied work of members of the Bay Art Figurative Movement, including Richard Diebenkorn and Wayne Thiebaud.",
+        "His Southwestern work is inspired by the more Modernist members of the Taos Society of Artists such as Ernest Blumenschein and Walter Ufer. Into the Quiet draws upon this style but also includes some more abstract work as well as some still lifes featuring Katsinas."
+      ],
+      "pullQuote": "LIVINGSTON WORKS THE TERRAIN REPEATEDLY BECAUSE THE LOOKING IS THE POINT. OPEN DISTANCES AND AFTERNOON SHADOWS REACH ACROSS DRIED EARTH. HE KEEPS THE IMAGERY UNATTACHED TO ANY FIXED HISTORICAL MOMENT, GIVING THE PAINTINGS A QUALITY OF BENIGN SINGULAR MOMENTS.",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/86e16db2-dc9d-4b3a-b536-d92f62eb2710.jpg?rdr=true"
+    },
+    {
+      "id": "no-39-pick-vital-spaces-artist-education-progra",
+      "ribbonLeft": "Vital Spaces",
+      "venue": "Vital Spaces",
+      "address": "3140 Cerrillos Road",
+      "title": "Artist Education Program, The Artist's Toolkit, Session I Featuring Cara Romero and Tony Abeyta",
+      "displayDate": "Thursday, August 20th, 5:30 – 7:30PM",
+      "startDate": "2026-08-20T17:30:00.000Z",
+      "endDate": "2026-08-20T19:30:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Talk / Tour",
+        "Workshop"
+      ],
+      "writeup": [
+        "Now that Vital Spaces has been firmly planted in Joann’s Fabrics down Cerrillos for about seven months now, it’s been impressive to see the quality as well as quantity of programming happening out of the space almost daily. I mean not a day goes by without seeing some sort of programming happening which means they are outpacing their expectations and providing a wonderful arts hub for artists and creatives living and working in this community. They have a billion events happening starting Thursday which I will get into in a moment but first off on Friday, August 21 from 5 to 8PM they are throwing a We Live Here Now party to celebrate the fact that they have signed their lease for 3140 for two more years. On Sunday, August 23 from beginning at 6pm, they are throwing an event, Potluck with the Poets featuring readings by Daniel Elias Galicia, dg, Nanouk okpik and Jake Skeets.",
+        "But the event I’ve highlighted here is happening Thursday, August 20th from 5:30 to 7:30PM and will feature native art stars Cara Romero and Tony Abeyta offering a workshop titled The Artist’s Toolkit, A professional Practice Workshop in Session I of their Artist Education Program, “AKA the artist’s school of hard knocks AKA let me put you up on game AKA how to do this!",
+        "Romero and Abeyta will “share the practical tools, professional insights, and lessons that have helped shape their careers. This workshop will help you build the materials and confidence to present your work professionally whether you are applying for exhibitions, grants, residencies” or whatever else you may be trying to do. The event will feature a discussion and then Q & A."
+      ],
+      "pullQuote": "AKA THE ARTIST'S SCHOOL OF HARD KNOCKS AKA LET ME PUT YOU UP ON GAME AKA HOW TO DO THIS!",
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/abe1b8da-d944-479c-883e-a5e797989f6e.jpg?rdr=true"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "Next Five",
+      "items": [
+        {
+          "id": "no-39-guide-aurelia-gallery-the-vortex-remembers",
+          "title": "The Vortex Remembers Everything: A Guillermo Galindo Exhibition, Presenting a Utopian Version of Earth",
+          "description": "Exhibition presenting a utopian version of earth by Guillermo Galindo.",
+          "venue": "Aurelia Gallery",
+          "address": "414 Canyon Road",
+          "displayDate": "Friday, August 21st, 11AM – 5PM",
+          "startDate": "2026-08-21T11:00:00.000Z",
+          "endDate": "2026-08-21T17:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-39-guide-foma-gallery-year-of-the-horse",
+          "title": "Year of the Horse",
+          "description": "Equine-themed works by Mel Auberty, Yvonne Denman and Cressandra Thibodeaux.",
+          "venue": "Foma Gallery",
+          "address": "333 Montezuma Ave Suite B",
+          "displayDate": "Friday, August 21st, 4 – 7PM",
+          "startDate": "2026-08-21T16:00:00.000Z",
+          "endDate": "2026-08-21T19:00:00.000Z",
+          "categories": [
+            "Exhibition",
+            "Drawing & Painting"
+          ]
+        },
+        {
+          "id": "no-39-guide-gallery-dreaming-between-worlds-teth",
+          "title": "Dreaming Between Worlds / Tethering the Untethered",
+          "description": "Dismantled-reworked serapes by Kelly Tapia-Chuning.",
+          "venue": "Gallery",
+          "displayDate": "Friday, August 21st, 5 – 7PM",
+          "startDate": "2026-08-21T17:00:00.000Z",
+          "endDate": "2026-08-21T19:00:00.000Z",
+          "categories": [
+            "Exhibition",
+            "Mixed Media & Fiber"
+          ]
+        },
+        {
+          "id": "no-39-guide-sky-railway-lensic-after-dark-presen",
+          "title": "Lensic After Dark Presents Free Dance Part on Sky Railway",
+          "description": "Featuring JD Nash, Edgar Wonder and DJ Punky Brewster's Bastard Kid. 21+",
+          "venue": "Sky Railway",
+          "displayDate": "Friday, August 21st, 10PM – Midnight",
+          "startDate": "2026-08-21T22:00:00.000Z",
+          "endDate": "2026-08-22T00:00:00.000Z",
+          "categories": [
+            "Opening / Reception"
+          ]
+        },
+        {
+          "id": "no-39-guide-historic-santa-fe-foundation-thunder",
+          "title": "Thunderbird Rising, Artist Talk and Panel Discussion",
+          "description": "Featuring painter George Alexander and undergraduate students from the Institute of American Indian Arts.",
+          "venue": "Historic Santa Fe Foundation",
+          "displayDate": "Saturday, August 22nd, 2 – 3PM",
+          "startDate": "2026-08-22T14:00:00.000Z",
+          "endDate": "2026-08-22T15:00:00.000Z",
+          "categories": [
+            "Talk / Tour"
+          ]
+        }
+      ]
+    },
+    {
+      "ribbonLeft": "El Rito Arts Festival",
+      "ribbonRight": "September 12 & 13, 2026",
+      "items": [
+        {
+          "id": "no-39-guide-el-rito-el-rito-arts-festival-2026",
+          "title": "El Rito Arts Festival 2026",
+          "description": "Studio tour featuring 20+ artists working in every medium (weaving, jewelry, pottery, books, fine art, sculpture), mercado with 30+ crafts people and artisans, food, music by Ryan Dominguez, open studios in ceramics & printmaking, the tiny sofa museum, and the Santa Fe Raptor Center.",
+          "venue": "El Rito",
+          "displayDate": "Saturday & Sunday, September 12 & 13, 10:00 AM – 5:00 PM",
+          "startDate": "2026-09-12T10:00:00.000Z",
+          "endDate": "2026-09-13T17:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up",
+            "Exhibition",
+            "Sculpture & Ceramics"
+          ],
+          "listingUrl": "https://www.elritoartassociation.org/studio-tour"
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "THE SCENEST is a weekly newsletter by Joshua Rose / Rose Media. Copyright © 2026.",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/4AHYdnA",
   "constantContactAid": "nUR3PGGR4Ms",
@@ -81,5 +307,5 @@
       "linkUrl": "https://joshuarosecreative.com/scenest-adspecs"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }
