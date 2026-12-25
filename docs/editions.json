@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:39:01.741Z",
+  "updatedAt": "2026-12-25T19:29:35.601Z",
   "editions": [
     {
       "slug": "no-56",
@@ -678,8 +678,175 @@
       "sentAt": "2026-11-26T15:00:00.000Z",
       "subject": "THE SCENEST: Our Second Annual Guide to Black Friday Pop Up Markets In and Around Santa Fe, Part 1 and Holiday Small Works Shows",
       "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-      "introEssay": [],
-      "featuredPicks": [],
+      "leadArtist": "Jordan Ann Craig",
+      "leadImageUrl": "https://files.constantcontact.com/96dc6557901/b6f774c1-310c-4d3e-8976-6c87dceed11c.jpg?rdr=true",
+      "introEssay": [
+        "When I was the editor of American Fine Art magazine, a publication dedicated to American art from 1750-1950, I met Tylee Abbott, who was about twenty five at the time, while he was working for a historic Western art gallery in Bozeman, Montana. We became fast friends. Tylee is from Philadelphia but is steeped in Western Art history as his three time great grandfather is William Tylee Ranney, a 19th century American painter known for his depictions of Western frontier life, sporting and hunting scenes, historical subjects and portraiture. Ranney is also considered one of the most important pre-Civil War American painters. Tylee had a love for the auction world and, soon, he started writing about the American paintings auctions at Christie's, Sotheby's Bonhams and Heritage for the magazine. That was about ten years ago. Well, fast forward to now and Tylee is the Head of the American Paintings Department at Christie's and he was also the main person behind bringing the newly discovered Georgia O'Keeffe painting to market, which sold in the auction house's 21st Century Evening sale this past Wednesday for $4.9 Million.",
+        "I asked Tylee how this happened and here is what he told me. First of all, the painting is titled Near Abiquiu, New Mexico (10 x 24\") and it is dated from 1930, when O'Keeffe visited New Mexico for the very first time and stayed in Taos at the home of Mabel Dodge Lujan with Paul Strand, Rebecca James and John Marin. It's also an important painting as it's the first iteration in a series of three works depicting Lobo Peak near Taos between the Rio Hondo and Red River. The second iteration of this scene is in the permanent collection of the Metropolitan Museum of Art and the third was formerly in the collection of David and Peggy Rockefeller.",
+        "Apparently, Tylee received an inquiry from the niece of the owner of the painting, who had gone to help the owner get her affairs in order as she was in her early 90s. At one point, the woman said to the niece, \"oh, by the way, there's a Georgia O'Keeffe in the closet.\" The story goes that the woman, whose family describes her as intensely private, worldly and sophisticated, completed graduate school in 1963 and as a graduation gift her mother gave her the painting. Her mother purchased the painting for $3,800 on April 15, 1963, at the Downtown Gallery on 51st Street, O'Keeffe's dealer in Manhattan.",
+        "At first, the woman hung the painting in her East Village apartment where it stayed for approximately twenty years. Then, in the mid-1980s, the owner had friends over to play bridge and noticed them \"eyeing\" the painting a bit too closely. Embarrassed by the importance of the painting and fame of the artist, the owner decided to place it back in its original box and store it safely in her closet, where it sat, in its original packing from the gallery, until she told her niece about it earlier this year. The woman passed away shortly afterwards and it was then when the niece sent photos of the work to Tylee and the American Paintings Department.",
+        "The Focus of The Scenest this week will be Holiday Small Work shows, somewhat a Santa Fe Black Friday tradition and Black Friday Pop-Up markets. I have scoured the world wide webs to bring you the best and brightest of the above categories. In exchange for not going into detail for each event, I will provide the most extensive list of such festivities happening in Santa Fe ever assembled in one place with essential details- location, dates, times and whatever exhibiting artists I can find. I will provide Part II and Part III of our Second Annual Guide to Holiday Market Pop-Ups December 3 and then December 10.",
+        "Also, don't forget one of my favorite events, The Holiday Plaza Lighting on the Santa Fe Plaza, taking place Friday, November 27th, at 4PM, with festive family fun, live music, food vendors and Santa Claus!"
+      ],
+      "featuredPicks": [
+        {
+          "id": "no-52-2-pick-manitou-galleries-holiday-small-work",
+          "ribbonLeft": "MANITOU GALLERIES",
+          "venue": "Manitou Galleries",
+          "title": "Holiday Small Works Show",
+          "displayDate": "Friday, November 27th, 5–7 PM",
+          "startDate": "2026-11-27T17:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Exhibition",
+            "Opening / Reception",
+            "Drawing & Painting",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Painting and sculptural works by leading southwestern artists. Participating artists include Douglas Aagard, Stuart Sampson, Charles Cashwell, Elizabeth Kinahan, Derek Harrison, Steven Curry, Jacob Lovett, Bill Rhea, Charles Muench, Lorenzo Chavez, Frank Serrano, Michael Baum, Andrew Bolam, Don Brackett, Nocona Burgess, Arturo Chavez, Maia Chavez Larkin, Jeff Cochran, Taylor Crisp, Jim Eppler, Ethelinda, Sushe Felix, Tracy Felix, PJ Garoutte, Alvin Gil-Tapia, Martha Goetz, Hannah Harper, Bryan Haynes, Aaron Hazel, Lou Heiser, Harper Henry, Dyana Hesson, Chris Hunt, Colt Idol, David Jonason, Sue Krzyston, Arlene Ladell Hayes, Dave Lamure, Jr., Fran Larsen, Robin Laws, Amy Lay, John Maisano, Sharon Markwardt, Miguel Martinez, John Meister, Ed Natiya, BC Nowlin, Tom Perkinson, Dakota Pitts, Tim Prythero, James Randle, Paul Rhymer, Nealy Riley, Ray Roberts, Mateo Romero, Roseta Santiago, Trevor Swanson, Chase Tafoya, Brad Teare, Dale Terbush, Silas Thompson, and Liz Wolf."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/f74bb4f8-cb53-4802-899b-253113e7e684.jpg?rdr=true",
+          "listingUrl": "https://legacygallery.com/event/manitou-galleries-holiday-small-works-show/"
+        },
+        {
+          "id": "no-52-2-pick-blue-rain-galleries-annual-miniature",
+          "ribbonLeft": "BLUE RAIN GALLERIES",
+          "venue": "Blue Rain Galleries",
+          "title": "Annual Miniature Show & Preston Singletary and Jody Naranjo: A Collaboration in Glass V",
+          "displayDate": "Friday, November 27th, 5–7 PM",
+          "startDate": "2026-11-27T17:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Exhibition",
+            "Opening / Reception",
+            "Mixed Media & Fiber",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Annual Miniature Show, with glass, painting, sculptural works and pottery from important Native and Regional artists, including Deladier Almeida, Martin Bundell, Lew Brennan, Karen Clarkson, Erin Currier, Jesse Littlebird, Tony De Luz, Sheridan MacKnight, Chris Pappan, Paige Pierson, Mark Pugh, Dolores Purdy, Eunika Rogers, Eric Romero, Kathryn Stedham, Ray Tigerman, Helen K. Tindel, Rimi Yang and Dennis Ziemiensky.",
+            "Blue Rain is also hosting Preston Singletary and Jody Naranjo, A Collaboration in Glass V. See two great traditions come together in a collaborative exhibit of three dimensional art, celebrating the brilliance of handblown glass through the work of Tinglit artist Preston Singletary and traditional pueblo pottery through the work of Santa Clara artist Jody Naranjo."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/1b203237-54bc-46ce-b39f-80dcb0885508.jpg?rdr=true"
+        },
+        {
+          "id": "no-52-2-pick-pie-projects-bite-sized",
+          "ribbonLeft": "PIE PROJECTS",
+          "venue": "Pie Projects",
+          "title": "Bite-Sized",
+          "displayDate": "Saturday, November 28th, 4–6 PM",
+          "startDate": "2026-11-28T16:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Exhibition",
+            "Opening / Reception",
+            "Drawing & Painting",
+            "Mixed Media & Fiber"
+          ],
+          "writeup": [
+            "Featuring small works by gallery artists Ben Dallas, Sam Scott, Judy Tuwaistiwa, Jugnet + Clairet, Brian McPartion, Jane Lackey, Dana Newman, Jil O'Bryan, Danila Rumold, Eugene Newman, Janet Russek, Catherine Eaton Skinner and Cedra Wood."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/c73ef731-d3b7-4def-a93d-da1fec986a7e.jpg?rdr=true",
+          "listingUrl": "https://pieprojects.org/exhibitions/72-bite-sized/",
+          "onViewUntil": "2027-01-01T00:00:00.000Z",
+          "onViewLabel": "Still on view · Through Dec 31"
+        }
+      ],
+      "guides": [
+        {
+          "ribbonLeft": "SHOP LOCAL",
+          "ribbonRight": "SPECIAL EDITION HOLIDAY MARKET FRIDAY + SATURDAY",
+          "items": [
+            {
+              "id": "no-52-2-guide-tumbleroot-distillery-shop-local-spe",
+              "title": "Shop Local Special Edition Holiday Market",
+              "description": "Free Hot Cider, Free Ornament decorating, Hot Toddies, Hot Cocoa. Featuring Paseo Pottery, Sienna Van Slooten, PetalsbyPatsy, String Theory Ceramics, Carla Arimes, Stitched by Sarakor, Shirley Lynn Fine Art, B&V Links, Ave Azul Designs, Muy Chingon Creations, Herbs, Amor and many many more! Over 90 Vendors!",
+              "venue": "Tumbleroot Distillery",
+              "displayDate": "Saturday Nov 28th, Noon – 5 PM",
+              "startDate": "2026-11-28T12:00:00.000Z",
+              "endDate": "2026-11-28T17:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-wheelwright-museum-case-trading-post",
+              "title": "7th Annual Holiday Art Market",
+              "description": "Featuring Felicia Fragua, Daniel Jim, Janice Black Elk-Jim, Kevin Honyouti, Ronald Honyouti, Norbert Peshlakai, Angie Reano Owen +Family, Robert Weahkee and more!!",
+              "venue": "Wheelwright Museum (Case Trading Posts Presents)",
+              "displayDate": "Saturday Nov 28th, 9 AM – 4 PM",
+              "startDate": "2026-11-28T09:00:00.000Z",
+              "endDate": "2026-11-28T16:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-santa-fe-community-convention-center",
+              "title": "SWAIA Annual Winter Market",
+              "description": "This annual tradition brings together more than 160 acclaimed Native artists from the summer Santa Fe Indian Market. Alongside the artists booths, enjoy live music, dance performance, Native food vendors and a silent auction. $15 per day or $25 weekend pass.",
+              "venue": "Santa Fe Community Convention Center",
+              "displayDate": "Saturday Nov 28th 10A - 5P & Sunday Nov 29th 9A - 4P",
+              "startDate": "2026-11-28T10:00:00.000Z",
+              "endDate": "2026-11-29T16:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-midtown-campus-next-gen-holiday-mark",
+              "title": "Next Gen Holiday Market",
+              "description": "Organized by Indigenous Futures 4Ever & Farahnheight Gallery - 4Kinship, Midtown Campus 1600 St. Michaels Drive #31. Hosting students from Dine College, alongside incredible young artists, designers and makers from across the New Mexico community. Farahnheight Gallery will be curating a special exhibition of contemporary Indigenous art as well.",
+              "venue": "Midtown Campus",
+              "address": "1600 St. Michaels Drive #31",
+              "displayDate": "Friday 11A - 5P, Afterhours 6P - 9P",
+              "categories": [
+                "Market / Pop-Up",
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-the-velvet-cactus-at-st-john-s-unite",
+              "title": "3rd Annual Christmas Market",
+              "description": "40 local artisan vendors, pictures with Santa Claus, Delicious Christmas Sweets and Treats, Holiday Festive Cheer, local artisans.",
+              "venue": "The Velvet Cactus at St. John's United Methodist Church",
+              "address": "1200 Old Pecos Trail",
+              "displayDate": "Saturday Nov 28th, 10 AM – 3 PM",
+              "startDate": "2026-11-28T10:00:00.000Z",
+              "endDate": "2026-11-28T15:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-santa-fe-woman-s-club-thanksgiving-h",
+              "title": "Thanksgiving Holiday Annual Arts and Crafts Show",
+              "description": "Arts and Crafts with handmade goods, a candy shop and hourly raffles.",
+              "venue": "Santa Fe Woman's Club",
+              "address": "1616 Old Pecos Trail",
+              "displayDate": "Friday Nov 27th – Sunday Nov 29th, 10 AM – 5 PM",
+              "startDate": "2026-11-27T10:00:00.000Z",
+              "endDate": "2026-11-29T17:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            },
+            {
+              "id": "no-52-2-guide-cerrillos-hills-state-park-visitors-",
+              "title": "Los Cerrillos Holiday Market",
+              "description": "A holiday market in a historic setting, with handcrafted gifts from local vendors, treats and a visit from Santa Claus.",
+              "venue": "Cerrillos Hills State Park Visitors Center",
+              "displayDate": "Saturday Nov 28th, Noon – 5 PM",
+              "startDate": "2026-11-28T12:00:00.000Z",
+              "endDate": "2026-11-28T17:00:00.000Z",
+              "categories": [
+                "Market / Pop-Up"
+              ]
+            }
+          ]
+        }
+      ],
+      "publisherFooter": "Rose Media · Santa Fe, NM",
       "sourceType": "constant-contact-archive",
       "sourceCampaignUrl": "https://conta.cc/4BTunO9",
       "constantContactAid": "AAK1umBkKJI",
@@ -738,7 +905,7 @@
           "imageUrl": "https://files.constantcontact.com/96dc6557901/768193ac-9ad0-4adb-bb08-ce93c6bc71e9.jpg?rdr=true"
         }
       ],
-      "extractionStatus": "panels-only"
+      "extractionStatus": "complete"
     },
     {
       "slug": "no-52",
@@ -856,8 +1023,234 @@
       "sentAt": "2026-11-12T15:00:00.000Z",
       "subject": "THE SCENEST: Enchanted Life Goods Meets Big Cowgirl, Devotional Art in the Age of Artificial Intelligence, Silent Creatures and Hey Come Listen to Larry Bell",
       "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-      "introEssay": [],
-      "featuredPicks": [],
+      "leadArtist": "Tara Logsdon",
+      "leadImageUrl": "https://files.constantcontact.com/96dc6557901/101cf21f-975c-40c9-929f-2ce7b9353860.jpg?rdr=true",
+      "epigraph": {
+        "lines": [
+          "Climbing out of an arroyo, I reach my hand",
+          "Into a small cactus and see the taro",
+          "Plant in the background unfurl a new leaf.",
+          "A great horned owl perched on a ledge",
+          "Twitches its ears when we approach along",
+          "The bottom of a ravine. I spot a hummingbird",
+          "At the hollyhock, pear blossoms swirling",
+          "On gravel near the gate. When you light",
+          "A candle, the flickering shadow on the wall",
+          "Has the shape of an eagle feather"
+        ],
+        "attribution": "Apache plume, Arthur Sze"
+      },
+      "introEssay": [
+        "Last week, I wrote at length about what I was hearing from galleries around town concerning the successes they were having with sales and walk in traffic, both of which, according to the galleries I spoke to, were unusually high for this late in the fall. Well, I saw all of that first hand as The Scenest sponsored our first ever event which happened this past Friday at Faust Galleries, tiitled Out of the Fire, New Works in Ceramics by Jayden Starr. At literally 4:58PM, an interior designer from a neighboring state showed up and bought a third of the show. Then, with a gallery packed to the brim with artists, collectors, friends, colleagues and supporters, the gallery saw each of the remaining 26 pieces sell before 7PM. So, yes, it was a white glove sale, a complete sell out for Jayden, despite being the first gallery exhibition in her young and promising career. For me, this just exemplifies what I have said since I started The Scenest nearly one year ago– if you build it they will come; we lucky few are part of the largest art market in the Southwest and this town is having a moment that I would love for everyone to be able to enjoy and participate in.",
+        "One of the benefits of writing this weekly newsletter is meeting so many talented, creative and beautiful people. Last week, I had the good fortune of meeting Phoenix Savage. Phoenix offers a free guided meditation class every Thursday at the Santa Fe Art Institute through her company WeAllBreathe. I plan on attending the class this week and hopefully every week thereafter as I love what Phoenix does and her approach to not just the class but life in general. Prior to relocating to Santa Fe in 2022, Phoenix was an Associate Professor of Art at Tougaloo College, an HBCU in Mississippi. She also has a Master of Fine Arts in Sculpture from Georgia State University, a master's degree in medical Anthropology from the University of Mississippi and a master's degree in art history/Studio Arts from Northwestern State University. In 2022, she received an Artist-in-Residence opportunity at SFAI, came to town, fell in love with Santa Fe and the artist community she was exposed to here and decided never to leave.",
+        "Soon, she joined the board of the Santa Fe Community Yoga Center and then secured funding from the New Mexico Department of Corrections for the Yoga in Prison Project. She ran this program for three years until its funding was cut and now Phoenix has redirected that energy into her one-woman company, We All Breathe and the contracts she has with SFAI as well as the City of Santa Fe. She also teaches a printmaking and meditation class to youth at the Teen Center. She also makes art and writes art criticism."
+      ],
+      "featuredPicks": [
+        {
+          "id": "no-51-pick-smoke-the-moon-big-cowgirl-new-work-",
+          "ribbonLeft": "SMOKE THE MOON",
+          "venue": "Smoke the Moon",
+          "title": "Big Cowgirl: New Work by Heather Benjamin and Ceramics by Enchanted Life Goods",
+          "displayDate": "Friday November 13th 6 - 8p",
+          "startDate": "2026-11-13T18:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Fresh off their successes at New York City's Armory Show, Smoke the Moon brings us a doubleheader of goodness with new drawings and paintings by Heather Benjamin and Enchanted Life Goods in the Casita gallery. Erin Jane Nelson and Jason Benson are the Santa Fe-based artist couple who create functional ceramics under the moniker Enchanted Life Goods. \"This project basks in a playful, haunted reverie present in both artist's works. Nelson's work was recently included in the 2026 Whitney Biennial,\" the gallery tells us.",
+            "Enchanted Life Goods includes mugs, vases, bowls and jars that Erin and Jason refer to as Southern Gothic Pottery. There's a Biblically Accurate Butterfly Platter, a Transfloral Angel mug and a Skull Kitty Mug. Or how about the Annihilate the Moment Coffee Cup? For Jason and Erin, \"each piece in this show feels pulled from a trickster enchanted forest universe\" that the two artists share. \"Creatures and trickster figures appear on ceramic vessels, becoming a menagerie of minor goods. Secrets to a language spoken between these creatures are also scrawled on certain vessels.\" Animals become angels, and all inspired to re-enchant our daily lives.",
+            "Big Cowgirl, new work by Heather Benjamin, is a debut of a series of new works that are particularly interested in an intricate relationship to material and questions of scale. The major thrust of the exhibition comes through six prints filled with Benjamin's \"characteristic hyper-focused line work rendered anew through a laborious process of hand painting over screen printed liquid graphite.\"",
+            "\"Benjamin's inspired universe is both the fantasy of a girl alone in her room and the mystic lunacy of a desert turned on a neon edge,\" says the gallery. I'll tell you right here, Smoke the Moon openings never disappoint and, thankfully, they also stay open late! Head over to the most beautiful art destination in America and stroll through the dark to experience a late autumnal evening and some cutting-edge art and Canyon Road style revelry."
+          ],
+          "pullQuote": "AT ITS HEART, KINFOLK IS ABOUT CREATING A SENSE OF BELONGING THROUGH CREATIVITY AND MAKING SPACE FOR PEOPLE TO COME TOGETHER, LEARN FROM ONE ANOTHER, AND DISCOVER WHAT BECOMES POSSIBLE WHEN WE CREATE IN A COMMUNITY",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/7201564a-e95c-4dd8-af70-ae128b91a156.jpg?rdr=true"
+        },
+        {
+          "id": "no-51-pick-evoke-contemporary-patrick-mcgrath-m",
+          "ribbonLeft": "EVOKE CONTEMPORARY",
+          "venue": "Evoke Contemporary",
+          "title": "Patrick McGrath Muniz: Otros Dios, Devotional Art in the Age of Artificial Intelligence in conjunction with Nuevos Dioses, an exhibition at the Nuevo Mexicano Heritage Arts Museum",
+          "displayDate": "Saturday November 14th Artist's Presentation and Reception 1P",
+          "startDate": "2026-11-14T13:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Museum",
+            "Drawing & Painting",
+            "Talk / Tour"
+          ],
+          "writeup": [
+            "Set to coincide with an exhibition titled Nuevos Dioses: Devotional Art in the Age of A.I. at the Nuevo Mexicano Heritage Arts Museum (that is what the museum of Spanish Colonial Art is called these days) which features work by Patrick McGrath Muniz, Arthur Lopez, Emily Trujillo, Marion Martinez and Marth Varoz Ewing, Evoke Contemporary is opening their own McGrath Show, set to happen this Saturday, November 14 from 1 to 3PM, with a special presentation by Muniz at 1PM. The Museum Show opens Friday with a reception at the museum up on Museum Hill from 4:30-7PM. This reception is free but you must register to get tickets on the museum website, nmheritagearts.org.",
+            "Now, back to the exhibition at Evoke Contemporary. Muniz has spent his career offering critical commentary on the intersection of faith with consumer cultural, historical narratives, environmental depredation, sustainability and the ongoing effects of colonialism. His works involve painting canvases in a classical style meant to invoke Renaissance and Baroque art. But, once you examine them closely, you see the elements of the contemporary world poking through the visual narratives of the paintings.",
+            "For this new exhibition, McGrath asks many important questions about the role of faith in contemporary life, \"Can we still choose what we worship? And, to what and to whom do we give our allegiance? Also, how does technology influence these beliefs and actions?\"",
+            "One of the major paintings in the Evoke exhibition is an oil & metal leaf on panel (21 ½ x 17 ½\") titled Ecce Anthropos. In the painting, McGrath has removed INRI, which is traditionally placed above Christ on the cross and replaced it with ANTHROPOS, symbolizing the \"human being, all of us.\" \"He is crucified on a dead tree growing out of a small boat,\" McGrath tells us, \"his wrists and feet bound with USB cables.\" Christ is depicted on a tree which rests in a boat surrounded by \"what we have thrown into it, an oil drum, bottles, cans and a tire...\"",
+            "For McGrath, the scene symbolizes where technology and contemporary culture have positioned themselves. \"We built the vessel, named it after our own cleverness, and then bound ourselves to the last tree we brought aboard, already dead. Nature bears witness to it all,\" says McGrath."
+          ],
+          "pullQuote": "IN THIS NEWEST BODY OF WORK, SYMBOLIST PAINTER PATRICK MCGRATH MUNIZ RE-IMAGINES OLD VESSELS, NEW GODS, COLONIAL SAINTS, AND CONSUMER ICONS TO CONJURE THE DEITIES OF OUR TECHNOLOGY DRIVEN AGE. THE RELICS OF EMPIRE, RELIGIOUS ICONS AND THE LOGOS OF THE MARKET PLACE BECOME LAYERED ALLEGORIES AND MEDITATIONS ON POWER AND FAITH, PAINTED IN THE BAROQUE LANGUAGE OF SPANISH COLONIAL ART",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/a8756dea-94ce-44ee-92a2-622acae7ea9d.jpg?rdr=true",
+          "listingUrl": "https://evokecontemporary.com/exhibitions/"
+        },
+        {
+          "id": "no-51-pick-lew-allen-galleries-in-a-silent-way-",
+          "ribbonLeft": "LEW ALLEN GALLERIES",
+          "venue": "Lew Allen Galleries",
+          "title": "In A Silent Way, a solo exhibition of new works by Ron Kingswood",
+          "displayDate": "Friday November 13th 5 - 7P",
+          "startDate": "2026-11-13T17:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ],
+          "writeup": [
+            "I love a good wildlife painting. And one of the best and most prolific wildlife artists working today is Canadian-born Ron Kingswood, whose newest exhibition In A Silent Way, opens this Friday at Lew Allen Galleries in the Railyard. Kingswood has been at it for forty years and is known for his paintings which place animals in their natural habitats. Kingswood brings a lifelong obsession with the natural world to these paintings, which transcend mere representation and fall more in lines with Modernism and abstraction.. This is partially due to an eight-year period in his career, when Kingswood delved into pure abstraction. But, it also comes from his careful and thoughtful observation of the natural world and his focus on the feelings that come from spending time closely observing the habits and movements of birds and mammals.",
+            "Kingswood holds degrees in bird ecology and ornithology from the University of Western Ontario. However, he has evolved from this scientific approach to the genre and now favors a more personal and contemporary approach.",
+            "\"Through these delicate spatial relations and partial disclosures of habitat, In A Silent Way establishes a deeply meditative space for viewers,\" says the gallery. \"The paintings quietly address contemporary questions of ecological change and human encroachment, reflecting what anthropologist Anna Tsing calls an 'art of noticing.' Kingwood himself writes \"One can paint it truthfully without replicating it.\""
+          ],
+          "pullQuote": "I WANT TO SORT OF INSTILL THAT BEAUTY OF NATURE, THAT BEAUTY OF COLOR, THAT BEAUTY OF THE NATURAL WORLD,\" SAYS KINGSWOOD. \"THERE IS ONE CONSTANT THREAD THAT HAS PERSISTED THROUGHOUT MY WORK AND THAT IS NATURE ITSELF. THESE VISIONS OF THE LANDSCAPE HAVE ONLY TO BE UNEARTHED BY WANDERING AND ROAMING FAMILIAR REFUGES.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/69429af5-f3f4-4799-aca9-913afecbd725.jpg?rdr=true",
+          "listingUrl": "https://lewallengalleries.com/ron-kingswood---in-a-silent-way",
+          "onViewUntil": "2027-01-10T01:00:00.000Z",
+          "onViewLabel": "Still on view · Through Jan 9"
+        },
+        {
+          "id": "no-51-pick-site-santa-fe-innovative-thinker-lar",
+          "ribbonLeft": "SITE SANTA FE",
+          "venue": "Site Santa Fe",
+          "title": "Innovative Thinker: Larry Bell",
+          "displayDate": "Marlene Nathan Meyerson Auditorium Saturday November 14th 2 - 3:30 P",
+          "startDate": "2026-11-14T14:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Talk / Tour",
+            "Museum",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Hopefully by now you have seen the Larry Bell exhibition, Improvisations, now open at Site Santa Fe. There has been a lot of discussion about this exhibition as well as some interesting reviews about it as well, which we will address next week. But this weekend, head over to Site to hear it straight from Larry, as the artist will discuss his latest exhibition with writer and curator Randy Kenn and James Merle Thomas, Deputy Director of the Frankenthaler Foundation. The talk will be moderated by the exhibition's curator, Rachel Zebro. The speakers will discuss \"Bell's six-decade career, his experimentation with glass, light, material, and space, and the ways Improvisations relates to the broader history of American abstraction and sculpture.\""
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/22b2990f-0fd6-42cd-9b44-3676a8fc0343.jpg?rdr=true",
+          "onViewUntil": "2027-01-12T00:00:00.000Z",
+          "onViewLabel": "Still on view · Through Jan 11"
+        },
+        {
+          "id": "no-51-pick-kinfolk-kinfolk-pop-up-market",
+          "ribbonLeft": "KINFOLK POP UP MARKET",
+          "venue": "Kinfolk",
+          "address": "901 W San Mateo Rd D1",
+          "title": "Kinfolk Pop Up Market",
+          "displayDate": "Saturday November 14th 11A - 3P",
+          "startDate": "2026-11-14T11:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Market / Pop-Up"
+          ],
+          "writeup": [
+            "Avid readers of The Scenest know that I am a complete sucker for pop-up markets and in just a few weeks I will be unveiling my complete and one might say exhaustive annual guide to Black Friday and Holiday pop-ups happening in Santa Fe between now and the end of the year as we know it.",
+            "However, I came across a pop-up happening this weekend in a space I wasn't familiar with so I thought I would reach out and find out a little more. Kinfolk is a creative and collaborative space run by four women, Molly Trudeau, Melissa Jenski, Isabel Washburn, and Jessica Reeves. The four are artists and mothers and also work in the educational/health profession. Kinfolk serves as their studios as well as a space for workshops, pop-ups, clothing swaps or anything else they set their minds to. It has been the four artists vision from the beginning to \"create a place where art, creativity, and community could intersect.\"",
+            "Participating in the market this weekend will be Tarot from Angela Del Mar, Nekisa Davis, ceramics by Stone Flower/Julie Travis, Cool Poppy Press, Rose Apothecary, Jessica Reeves, Melissa Jenski, A Good Mess, Isabel Washburn, Amy Herrera, and jewelry, remedios and curanderismo by Sophia."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/aad509fb-a81e-4f6a-a229-9b144b4a8988.jpg?rdr=true"
+        },
+        {
+          "id": "no-51-pick-collect-sf-celebrate-native-american",
+          "ribbonLeft": "COLLECT SF",
+          "venue": "Collect SF",
+          "address": "343 W. Manhattan Ave",
+          "title": "Celebrate Native American Heritage Month with Collect SF and 4KINSHP",
+          "displayDate": "Thursday November 12th 6 - 9P",
+          "startDate": "2026-11-12T18:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Market / Pop-Up",
+            "Mixed Media & Fiber"
+          ],
+          "writeup": [
+            "I love to see friends come together and collaborate on events and this week it is Amy Denet Deal with 4Kinship and Christina Swilley and Scott Horn at Collect SF. Christina and Scott have created one of the cooler retail spots in town, and the front of the gallery serves as a gallery while the back is the studio for Scott's work in leather.",
+            "This one night only pop up features art, fashion and jewelry from several Santa Fe-based creatives. Gabriel Rose will be debuting a new line of fashion items, including clothing, t-shirts, and tote bags. Gabriel lived in New York City before covid, worked for Ralph Lauren, as well as a few other spots in the city before moving to Santa Fe in 2022. He seeks, he embroiders and for the past year has been taking knitting classes with Miriam Leth-Espensen of Miriam's Well in Santa Fe.",
+            "Also participating in the evening will be an up-cycled collection of fashion items by Amy Denet Deal, beadwork by Tiana Japp and Charlene Holybear, and Native jewelry by Gabriel Garcia and Matt Miranda. Also, we hear Christina will spend some time during the evening playing vinyl records, the first time she has DJ'd in her own space."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/8e5d2380-4ac5-45b6-ae22-f2375933487c.jpg?rdr=true"
+        }
+      ],
+      "guides": [
+        {
+          "ribbonLeft": "NEXT FIVE",
+          "items": [
+            {
+              "id": "no-51-guide-big-happy-gallery-baker-s-dozen-a-gr",
+              "title": "BAKER'S DOZEN a Group Show",
+              "description": "Featuring the work of Lea Marta Andersson, Brandon Behning, Elizabeth Cook Romero, Colby Currie, Catherine Czacki, Donald Krieger, Gabrielle Le Cocq, Hilary Nelson, Timothy Nolan, Rocio Rodriguez, Julia Schwartz, Polina Smutko and Peter Walsh",
+              "venue": "Big Happy Gallery",
+              "address": "1300 Luisa Street 3A",
+              "displayDate": "Friday November 13TH 5 - 7P",
+              "startDate": "2026-11-13T17:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-51-guide-phil-space-gallery-cut-n-paste-colla",
+              "title": "CUT N PASTE COLLAGE ART LE FEMINIQUE",
+              "description": "Including work of Rebecca Aubin, Meredith Britt Ann Fulayter, Meg Jarrett, Anika Murray, Holly Roberts, Brooke Steiger and Pam Wesolek",
+              "venue": "Phil Space Gallery",
+              "address": "1410 2nd Street",
+              "displayDate": "Saturday November 14TH 5 - 8P",
+              "startDate": "2026-11-14T17:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Exhibition",
+                "Mixed Media & Fiber"
+              ]
+            },
+            {
+              "id": "no-51-guide-sky-cinema-midtown-an-evening-with-t",
+              "title": "AN EVENING WITH THE EMSHWILLERS",
+              "description": "Including a curated selection of material by Susan Emshwiller, pulp art by Ed Emshwiller and short stories by Carol Emshwiller",
+              "venue": "Sky Cinema Midtown",
+              "displayDate": "Saturday November 14TH 6:30P",
+              "startDate": "2026-11-14T18:30:00.000Z",
+              "categories": [
+                "Talk / Tour",
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-51-guide-collected-works-bookstore-the-coyote",
+              "title": "THE COYOTE AND THE THUNDERBIRD",
+              "description": "A reimagined story of Coyote, the comic healer, holy troublemaker, lover and fool",
+              "venue": "Collected Works Bookstore",
+              "displayDate": "Sunday November 15TH 4:30P",
+              "startDate": "2026-11-15T16:30:00.000Z",
+              "categories": [
+                "Talk / Tour"
+              ]
+            },
+            {
+              "id": "no-51-guide-salt-eyes-studio-grand-opening-salt-",
+              "title": "GRAND OPENING: SALT EYES STUDIO",
+              "description": "The new home of Salt Grass Jewelry, Sky Eyes Fine Jewelry, and Ritual Eyes Jewelry and Talismans, with special guests Soy Poke and Aeon Astrology",
+              "venue": "Salt Eyes Studio",
+              "address": "1701 Lena Street, located thru the Bread Shop Parking Lot",
+              "displayDate": "Saturday November 14TH 2 - 7P",
+              "startDate": "2026-11-14T14:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Market / Pop-Up"
+              ]
+            }
+          ]
+        }
+      ],
+      "publisherFooter": "Rose Media · Santa Fe, NM",
       "sourceType": "constant-contact-archive",
       "sourceCampaignUrl": "https://conta.cc/4fOqFg7",
       "constantContactAid": "BDzYItSuGxY",
@@ -951,7 +1344,7 @@
           "imageUrl": "https://files.constantcontact.com/96dc6557901/e8958a46-b49b-4bcf-acb6-a153921a705a.jpg?rdr=true"
         }
       ],
-      "extractionStatus": "panels-only"
+      "extractionStatus": "complete"
     },
     {
       "slug": "no-50",
@@ -961,8 +1354,228 @@
       "sentAt": "2026-11-05T15:00:00.000Z",
       "subject": "THE SCENEST: More New Spaces on Canyon Road, Out of the Fire; A Dynamic Inaugural Show by Jayden Starr at Faust, Two Photographers and With Out With In",
       "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-      "introEssay": [],
-      "featuredPicks": [],
+      "leadArtist": "Jim Denomie",
+      "leadImageUrl": "https://files.constantcontact.com/96dc6557901/c4b02883-ed61-4309-a408-fa1403848b1e.jpg?rdr=true",
+      "epigraph": {
+        "lines": [
+          "A flock of wild geese wheeled",
+          "In shifting formation over the mesa,",
+          "Then flew south climbing higher and higher",
+          "And disappearing in clear sunlight.",
+          "The ceremony was simple: a blessing",
+          "Of rings by \"water which knows no",
+          "Boundaries\" and then a sprinkling of baskets",
+          "With blue cornmeal."
+        ],
+        "attribution": "Tsankawi, Arthur Sze"
+      },
+      "introEssay": [
+        "\"It's like Balloon Fiesta never ended.\" That is what one of my friends who runs a gallery on Canyon Road recently told me when I asked how business has been this fall in Santa Fe. It was good to hear such sentiment so I took some time this past weekend and asked other friends and clients and I heard the same thing. It is now the first week of November, and not only have gallery traffic, business and sales not slowed down at all this fall, but they are actually booming. Yes, booming. And this isn't just for Canyon Road. It also includes the Railyard, the plaza and anywhere in-between. One friend told me it might have to do with the fact that the weather in Santa Fe has been absolutely beautiful while cities in Texas such as Austin and Houston remain very hot. Others just shrug their shoulders, knock on wood and hope the optimism carries over until after the elections. Whatever it may be, it is a wonderful sign and benefits all of us as it also means more programming in galleries, more opening receptions to attend and also the added truth that we get to share our city with many very happy artists who are selling work and creating more.",
+        "Jacob Martinez has worked on Canyon Road for well over twenty-five years. He started at Meyer Galleries and then went to Ventana where he was a director of sorts. About four years ago he opened Tierra Mar Gallery, at 225 Canyon Road with a couple of partners. And just this past weekend he opened Martinez Fine Art in the space that used to house Greenberg Fine Art and more recently Interfusion Art, at 205 Canyon Road, literally right next door to Tierra Mar. Jacob is also married to Nancy Ouimet, who owns Canyon Road Contemporary and who has also been a force on the street for years. I just gave Jacob a call to get the details of the new space.",
+        "\"I have been thinking about it for a while now,\" says Martinez. \"There are so many artists I have wanted to show at Tierra Mar but I just ran out of space. But we will be representing artists like Carol Coats, Cathy Duvall, Hailey Marmolejo, Gino Miles, Pam Ingalls, and many others. Pam hasn't shown on Canyon for a decade but this project excited her so she signed up. It will be a little of everything, from figurative to kinetic sculpture to ceramics. And I am so excited for people to come in and see what we have created.\"",
+        "Martinez Fine Art will be located in the gallery space that one time belonged to Mark Greenberg of Greenberg Fine Arts, who was a friend and mentor to Jacob throughout his career. Greenberg passed away this past July so the new space has taken on extra importance for Martinez.",
+        "\"He helped me a lot, helped me early on in my career,\" says Martinez. \"We worked together at Ventana for a little while, he mentored me and really pushed me to set up my own gallery. So, I also opened this new space as a way to honor him. I'll have his photo in the gallery as well. And I really feel like now is the time for me to do this. I just turned fifty and I feel like I will be in this line of work for at least the next twenty-five years. Also, I believe Canyon Road is having a moment and I want to be a part of that renewed energy and vitality I feel on the street.\"",
+        "Martinez opened with a soft launch for friends and family this past Sunday. Look for a grand opening celebration at sometime early in 2027. Jacob and a friend also purchased the website visitcanyonroad.com and have spent a lot of time and energy recently giving it a refresh. They are also working on several new events for the street.",
+        "I have been talking about all the new spaces that have opened on Canyon Road over the last six months and it is refreshing to see a sort of revitalization or renewal happening on what is easily the most beautiful arts district in America. And, and it all signs points it to continuing even more. And, what luck, we get to be here to enjoy it all."
+      ],
+      "featuredPicks": [
+        {
+          "id": "no-50-pick-faust-gallery-out-of-the-fire-new-wo",
+          "ribbonLeft": "FAUST",
+          "ribbonRight": "GALLERIES",
+          "venue": "Faust Gallery",
+          "title": "Out of the Fire: New Works in Ceramics by Jayden Amber Starr",
+          "displayDate": "Friday November 6th 5 - 7P",
+          "startDate": "2026-11-06T17:00:00.000Z",
+          "endDate": "2026-11-06T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "I met Jayden Starr at the end of the summer through some mutual artist friends in Scottsdale. We were sitting across from each other at dinner and told me she was a ceramic artist. I asked if I could see her work and she showed me and I was immediately blown away by what I saw. So blown away in fact that I called my friends Bill and Michael Faust who own Faust Galleries and put this show together immediately. Up until now, Jayden has sold her work via monthly online drops and, every time her work sells out in thirty minutes or less. So, this is the first time she will meet her collectors in person and sell directly to them. It is a one-night only event and after the opening, at 7pm, the work will become available online on the Faust Gallery website, www.faustgallery.com.",
+            "Jayden creates work under the name Lonesome Moon Ceramics and what she makes in her studio is functional pieces that are inspired by the lure and wonder of the American West. Her work is wheel thrown or hand-coiled forms that she treats as a canvas and paints historical figures, working cowboys, wildlife and desert flora on them. And, for this exhibition, she has painted some New Mexico-inspired pieces with pueblo churches, and designs and historical figures from New Mexico.",
+            "Jayden has been featured in Cowboys & Indians magazine as well as the current issue of Western Art Collector. She has singlehandedly provided a breath of fresh air to the market for functional ceramics, and her work focuses on the narratives of the West and the characters who bring such a rich history to the region. Starr finds that it is important for her work to be seen as fine art objects while also maintaining their original function as pitchers, plates, butter dishes, vases or whatever else comes out of her studio.",
+            "Alexis Castillo who by day is a pastry chef at Mille in Santa Fe has also created a special cake for the event inspired by Jayden's work and imagery. Cake and cake maker will also be set up at Faust on Friday evening! This is going to be such a beautiful fall event and The Scenest is proud to be one of the sponsors for the evening. Our first event! So come on by and say hello, dust off your grandmother's china cabinet and get it ready for some new acquisitions from Lonesome Moon ceramics."
+          ],
+          "pullQuote": "I love the idea of creating something that might eventually become part of someone's family history, says Starr. A painting can be passed down through generations, but so can a plate or a pitcher. Over time, the object carries not only the artwork, but the memories attached to it.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/beef611e-3419-4f1d-b818-d1033616af2c.jpg?rdr=true",
+          "listingUrl": "https://www.faustgallery.com/product-category/current-exhibition/"
+        },
+        {
+          "id": "no-50-pick-daniel-cooney-fine-art-duo-jason-byr",
+          "ribbonLeft": "DANIEL COONEY",
+          "ribbonRight": "FINE ART",
+          "venue": "Daniel Cooney Fine Art",
+          "address": "1600 Lena Street #F5",
+          "title": "Duo: Jason Byron Gavann & Jack Pierson",
+          "displayDate": "Friday November 6th 5 - 7P",
+          "startDate": "2026-11-06T17:00:00.000Z",
+          "endDate": "2026-11-06T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Photography"
+          ],
+          "writeup": [
+            "I find myself writing quite often about the events at Daniel Cooney Fine Art because I find the programming to be fresh, innovative, sophisticated and unlike anything else happening in Santa Fe right now, and this comes directly from Cooney's twenty plus year experience running a gallery in the competitive New York art world.",
+            "On Friday, November 6th, from 5 to 7PM, the Daniel Cooney Fine Art opens a new exhibition, Duo, featuring the work of Jason Byron Gavann and Jack Pierson. This show brings together two artists who have been friends for nearly fifty years and showcases how this friendship and these two different artist practices have affected and influenced one another over the past five decades.",
+            "Duo is a photography exhibition, more specifically, a portrait photography exhibition, and it will focus on not only the friendship of these two artists but also their distinctive styles and approaches to their medium. Gavann's work is vintage black and white photographs and also some color photography and he uses his own creative talents to explore elements of each of these formats. Pierson's portraits are quite contemporary and combine both color and black and white imagery, all within the same image."
+          ],
+          "pullQuote": "More than a presentation of two distinctive artistic practices, the exhibition offers an opportunity to consider the relationship between friendship, artistic influence and the cultural communities that shape an artist's vision, says Cooney. Through a selection or portrait photographs, Duo reveals the connections, contrasts and shared experiences that have informed the work of these two artists.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/846ea672-d4c9-44a3-a8e2-6b553215798f.jpg?rdr=true"
+        },
+        {
+          "id": "no-50-pick-turner-carroll-gallery-with-out-with",
+          "ribbonLeft": "TURNER CARROLL",
+          "ribbonRight": "GALLERY",
+          "venue": "Turner Carroll Gallery",
+          "address": "725 Canyon Road",
+          "title": "With Out, With In: Sharon Brush and Marietta Patricia Leis",
+          "displayDate": "Friday November 6th 4 - 6P",
+          "startDate": "2026-11-06T16:00:00.000Z",
+          "endDate": "2026-11-06T18:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Turner Carroll delivered the summer's art highlight with their Shepherd Fairy opening in early July. Now they present Sharon Brush and Marietta Patricia Leis, two contemporary artists pushing sculpture's boundaries through innovative uses of largely traditional media.",
+            "Brush creates works in clay but sees each of her sculptures as vessels which can create rhythm, flow, reverberation and quiet within each piece. \"Intrigued by contrasts, she moves from slow, sweeping curves to staccato points and ridges; from enclosed space to open passage,\" says the gallery.",
+            "Marietta Patricia Leis creates abstract sculpture out of a variety of materials, including flashe, copper leaf, acrylic, Styrofoam, graphite, birch, Habotai silk and anything else she can get her hands on. Much of this show is dedicated to her geometrical, sculptural pieces from her Eclipse Series, meant to hang on the wall much like a painting and made of flashe and copper leaf on panel. In case you were wondering, as was I, flashe is an opaque, vinyl-based paint known for its velvet-like texture.\" Leis is now eighty-eight years old, has exhibited her work around the world and is also a celebrated poet."
+          ],
+          "pullQuote": "This series came about from my infatuation with the idea of a black surface that would not reflect at all— an echoless environment, says Leis. I then began to think of light trying to creep over the edges— like that of an eclipse when the light of the sun limns from the obscurity of darkness. The play of light and dark, what was dominant and what was subsumed, bifurcated and partial, became the intention of the work.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/897d0503-77b4-45f1-a785-b4dcd5883cf2.jpg?rdr=true"
+        },
+        {
+          "id": "no-50-pick-hecho-a-mano-matthew-mullins-penti-m",
+          "ribbonLeft": "HECHO A",
+          "ribbonRight": "MANO",
+          "venue": "Hecho A Mano",
+          "address": "129 Palace Avenue",
+          "title": "Matthew Mullins: Penti Menti",
+          "displayDate": "Friday November 6th 5 - 7P",
+          "startDate": "2026-11-06T17:00:00.000Z",
+          "endDate": "2026-11-06T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Drawing & Painting"
+          ],
+          "writeup": [
+            "Friday is going to be tough to navigate. We have openings in all parts of the city and I believe they are all can't miss exhibitions. So, here is what I would do: start out at Canyon Road as Turner Carroll opens at 4 then drive down the plaza and go to Faust Gallery for Jayden Starr's dynamic debut and then to Hecho A Mano as their openings are always on point and well-attended and then to Alla' for their night of art and poetry. To end the evening, I would then head over to Lena Street for the Daniel Cooney Fine Art exhibition. Yes, it's a lot but rest is for the dull and uninitiated. This is Friday night in Santa Fe and there are openings to attend!",
+            "Ok, So now on to Hecho A Mano. On Friday, they open their newest exhibition which combines the paintings of Matthew Mullins with the paintings and sculptural works of Esther Elia. Matthew is a beautiful and quite accomplished landscape painter whose work I was unfamiliar with before writing this. The title of the show is a pun, a play on the art term pentimenti, which relates to the visible traces of an artist's process that can be found in the work.",
+            "Mullins, as always, begins with the land. And it is there where he completes plein air studies to observe and capture the subtleties of the land near his home in Northern New Mexico. He then adds to this by placing a grid-based design on top of the image which creates patterns to intentionally interrupt how our eyes, and mind, categorizes these images. The patterns add a contemporary look to the pieces but they also cause the viewer to focus on the rhythms as well as the geological and organic aspects of the land laid raw and bare."
+          ],
+          "pullQuote": "These traces can be layers of paint, the energy held in a juicy brushstroke, remnants of altered compositions or evidence of fixing mistakes, says Mullins. Standing before a painting that is five hundred years old, we can still sense the artist's spirit, presence and humanity from those rough, unpolished moments in the painting.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/9ede81ae-1ddb-4026-b1d3-676fc5340348.jpg?rdr=true"
+        },
+        {
+          "id": "no-50-pick-alla-el-caribe-poetry-reading-exhibi",
+          "ribbonLeft": "ALLA",
+          "venue": "Alla",
+          "address": "102 W San Francisco St Ste 20 (Upstairs)",
+          "title": "El Caribe - Poetry Reading & Exhibition of Handmade Cuban Literary Art Books",
+          "displayDate": "Friday November 6th 5 - 7P",
+          "startDate": "2026-11-06T17:00:00.000Z",
+          "endDate": "2026-11-06T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Talk / Tour"
+          ],
+          "writeup": [
+            "Natasha Nargis, the former owner of Natasha's of Santa Fe, has organized a unique event this Friday which features a poetry reading in Spanish, Haitian Creole and English by Eleuterio Santiago-Diaz and Karim Jaekel, meant to celebrate the Haitian/Cuban poet Hilario Batista Felix. The evening will also include an exhibition of handmade Cuban literary art books.",
+            "Unbroken Nostalgia: Haitian Poetry in Cuba was released this past spring and is the first English translation of the work of Hilario Batista Felix, a poet, journalist and language activist who currently resides in Havana, Cuba. Felix is a descendent of Haitian migrant workers who came to Eastern Cuba in the mid-twentieth century to harvest sugar cane. Eleuterio Santiago-Diaz specializes in Latin American literature with emphasis on the Hispanic Caribbean and Afro-Hispanic literature and culture. He currently teaches at the University of New Mexico in their Latin American and Iberian Institute."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/c1d19b35-529a-4ed1-80d7-5d01d9f0be56.jpg?rdr=true"
+        }
+      ],
+      "guides": [
+        {
+          "ribbonLeft": "NEXT SIX",
+          "items": [
+            {
+              "id": "no-50-guide-peyton-wright-gallery-the-frequency-",
+              "title": "The Frequency of Ascension",
+              "description": "New Work by Kina Czerska",
+              "venue": "Peyton Wright Gallery",
+              "address": "237 E. Palace Avenue",
+              "displayDate": "Friday November 5th 5 - 7P",
+              "startDate": "2026-11-05T17:00:00.000Z",
+              "endDate": "2026-11-05T19:00:00.000Z",
+              "categories": [
+                "Opening / Reception"
+              ]
+            },
+            {
+              "id": "no-50-guide-electra-gallery-vital-spaces-image-a",
+              "title": "Image as Action Movement as Another Way of Seeing",
+              "description": "A workshop with Sydney T Sorenson and Jonah Scott Mendelsohn",
+              "venue": "Electra Gallery & Vital Spaces",
+              "displayDate": "Saturday November 7th noon - 2P and Vital Spaces, Saturday, November 14th noon - 2P",
+              "startDate": "2026-11-07T12:00:00.000Z",
+              "endDate": "2026-11-14T14:00:00.000Z",
+              "categories": [
+                "Workshop"
+              ]
+            },
+            {
+              "id": "no-50-guide-site-santa-fe-marlene-nathan-meyerso",
+              "title": "Listening to the Land",
+              "description": "Looking closer and subversive arts and action, A conversation with editor of El Palacio, Emily Withnaill and fall issue contributors Jamie Figueroa, Laura Paskus, Santana Shorty, Jason Asenap and Jeanette DeDios",
+              "venue": "Site Santa Fe, Marlene Nathan Meyerson Auditorium",
+              "displayDate": "Sunday November 8th 11A - 12:30P",
+              "startDate": "2026-11-08T11:00:00.000Z",
+              "endDate": "2026-11-08T12:30:00.000Z",
+              "categories": [
+                "Talk / Tour"
+              ]
+            },
+            {
+              "id": "no-50-guide-living-threads-awakening-the-inner-l",
+              "title": "Awakening the Inner Light Ritual",
+              "description": "A conversation and community ritual celebrating Tracee Stanley's book, Living Ritual, featuring Stanley, Eric Mindling, Dr. Chanti-Tacoronte-Perez, with songs by Maya Rose",
+              "venue": "Living Threads",
+              "address": "1610 Lena Street",
+              "displayDate": "Sunday November 8th 3:30 - 5:30P",
+              "startDate": "2026-11-08T15:30:00.000Z",
+              "endDate": "2026-11-08T17:30:00.000Z",
+              "categories": [
+                "Talk / Tour"
+              ]
+            },
+            {
+              "id": "no-50-guide-sky-cinemas-santa-fe-sky-midtown-cam",
+              "title": "Santa Fe Opera Presents Amadeus",
+              "description": "Special pre-show introduction from the Santa Fe Opera's Dolores McElroy",
+              "venue": "Sky Cinemas Santa Fe, Sky Midtown Campus",
+              "displayDate": "Sunday November 8th 2PM",
+              "startDate": "2026-11-08T14:00:00.000Z",
+              "categories": [
+                "Talk / Tour"
+              ]
+            },
+            {
+              "id": "no-50-guide-relay-santa-fe-the-santa-fe-lamp-sho",
+              "title": "The Santa Fe Lamp Show",
+              "description": "Light, sculptural lamps, shadow work, projection, kinetic pieces and salvaged fixtures made by 37 artists from across New Mexico",
+              "venue": "Relay, Santa Fe",
+              "address": "2873 All Trades Road, Studio B",
+              "displayDate": "Opening Night, Saturday November 7th 6 - 10P",
+              "startDate": "2026-11-07T18:00:00.000Z",
+              "endDate": "2026-11-07T22:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Sculpture & Ceramics"
+              ]
+            }
+          ]
+        }
+      ],
+      "publisherFooter": "Rose Media / Joshua Rose",
       "sourceType": "constant-contact-archive",
       "sourceCampaignUrl": "https://conta.cc/4fOqyRJ",
       "constantContactAid": "uw1ggZTapmg",
@@ -1058,7 +1671,7 @@
           "imageUrl": "https://files.constantcontact.com/96dc6557901/e90cbc17-842a-4034-93ad-fd0c98b05baf.jpg?rdr=true"
         }
       ],
-      "extractionStatus": "panels-only"
+      "extractionStatus": "complete"
     },
     {
       "slug": "no-49",
@@ -1068,8 +1681,218 @@
       "sentAt": "2026-10-29T15:00:00.000Z",
       "subject": "THE SCENEST: Slow Dance Santa Fe, Wild Love, Cruisin' New Mexico and the Best Minds of Our Generation at Site Santa Fe",
       "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-      "introEssay": [],
-      "featuredPicks": [],
+      "leadArtist": "Roberta Gentry",
+      "leadImageUrl": "https://files.constantcontact.com/96dc6557901/c08f9b6f-983f-4956-bae9-5c979b3211f9.jpg?rdr=true",
+      "epigraph": {
+        "lines": [
+          "I feel the rhythm with which you sway—",
+          "Fingertip to fingertip, mouth to mouth,",
+          "The shifting course of the Pojoaque River,",
+          "White apache plume blossoming to silvery puff.",
+          "And as an astronomer catches light echoes",
+          "From a nova, which I pull spines out of my palm,",
+          "I know this instant moment which is ours."
+        ],
+        "attribution": "Arthur Sze, Apache Plume"
+      },
+      "introEssay": [
+        "I have never lived in a city that offers as much as Santa Fe does each and every week, all year round. And by that, I DON'T JUST MEAN THE EVENTS THAT HAPPEN AT THE VARIOUS GALLERIES AND OTHER VENUES ACROSS TOWN. WHAT I AM REFERRING TO AT THIS MOMENT IS THE LENGTHS THE CITY ITSELF GOES TO IN ORDER TO PROVIDE ENTERTAINMENT AND ACCESSIBLE EVENTS FOR ALL OF US LUCKY RESIDENTS TO PARTAKE IN. Last year, I happened to stumble upon the Día de los Muertos event on the Santa Fe Plaza, and it was such as wonderful event that, believe it or not, actually went until the late late hour of 10 p.m. They say that last year was the fourth annual event, but it's the first one I remember. The bands were playing all night, and there were even very large video screens that projected the performances for the larger crowds. The best part of the evening, though, was a parade featuring larger-than-life Día de los Muertos characters walking around the plaza. It was a beautiful, chilly fall evening, and I believe we ended it with a late dinner somewhere downtown. . Ever since, I have been anxiously awaiting the announcement of this year's event, and I am now happy to report that it looks even bigger and better than last year's.",
+        "This year, it looks like the Dia de los Muertos event will take place over two days, with a full schedule of events each day. The parade I mentioned is happening on Saturday evening, so I'll get to that in a bit. On Friday, October 30, things get underway at 4 p.m. with a film about Día de los Muertos celebrations. Then the music starts at 5:25 p.m. (Why 5:25, Santa Fe?) with a performance by Rob Martinez. This is followed by a performance by Tíos Míos, and then, at 7:25 p.m., Flor de Toloache takes the stage. Flor de Toloache was founded in New York City in 2008 and is the first all-woman mariachi band, as well as the first all-woman group to win Best Ranchero Album at the Latin Grammys. Friday night ends with everyone's favorite, Nosotros, performing from 8:50 to 10 p.m.",
+        "Saturday's celebration begins at 11 a.m. and continues until 10 p.m. The day gets started at 11 a.m. with mariachi performers on the bandstand, followed by a Route 66 classic car show featuring the pride of Española, the Viejitos Car Club, until 6 p.m. Events will take place throughout the day, including ofrenda adornments, face painting, and a performance by Santa Fe's Ballet Folklórico at 5 p.m. There will also be a screening of Coco on two Jumbotron screens at 6 p.m. At 8 p.m., there will be a traditional Mexica-Azteca blessing by Las Catrinas y Las Mojigangas. The candlelight parade, led by Las Catrinas y Las Mojigangas, begins at 8:15 p.m. Then, at 8:30 p.m., Man Boy Brown, featuring Raúl Pacheco of Ozomatli, will perform until 10 p.m. Sounds like another winning performance by the City of Santa Fe and something not to miss. There will be really good music each night so I would say attend both nights but also attend the events I am writing about below."
+      ],
+      "featuredPicks": [
+        {
+          "id": "no-49-pick-slow-dance-grand-opening-slow-dance",
+          "ribbonLeft": "SLOW",
+          "ribbonRight": "DANCE",
+          "venue": "Slow Dance",
+          "address": "73 W. Marcy Street",
+          "title": "Grand Opening: Slow Dance",
+          "displayDate": "Friday, October 3, 7 – 10 PM",
+          "startDate": "2026-10-03T19:00:00.000Z",
+          "endDate": "2026-10-03T22:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Mixed Media & Fiber"
+          ],
+          "writeup": [
+            "I love to write about art openings but give me a grand opening and I'm losing it, and give me a grand opening on Marcy just off the plaza and I'm going to be bouncing off the walls in pure bliss. And that is exactly what is happening this Friday from 7 to 10pm at Santa Fe's newest space, Slow Dance. Slow Dance is the brainchild of Joel Leshefka, a name many of you are probably familiar with. I called Joel for a bit of a chat and to find out what's behind Slow Dance. Joel has been running retail, art and music spaces now for twenty years, first in Seattle and now in Santa Fe as well. Before the pandemic hit, Joel had a 2400 square foot event space in Santa Fe called Peralta. Then, his partner at the time opened ZiZi Ceramics and Joel would host experimental and avant garde music events there under the name No Future, which he still organizes at various venues around town. However, neither of these spaces had the capacity to show art work, which is something Joel always loved doing. He has been looking for a space on Marcy for years and at one time flirted with the idea of taking over the Design Warehouse space. \"I HAVE ALWAYS LOVED THE SPACE AND LOVE MY NEIGHBORS AND I WOULD SAY RIGHT NOW THERE ARE PEOPLE ON THE BLOCK INTERESTED IN BUILDING SOMETHING A LITTLE SPECIAL,\" says Joel. Then, JJ Justice decided to go from two spaces on Marcy to one and suddenly the coast was clear for Slow Dance to move in and open up, which will be happening this Friday from 7 to 10PM.",
+            "Joel is quick to point out that this is not a gallery space. He completely admires the work of art galleries and the amount of time and effort it takes to make a space like that successful but his model relies on daily retail and then curated quarterly art shows. Said retail will include vinyl that aligns with his eclectic musical taste, books from places like Radius Books (\"I went in to Radius and asked them which books arent being sold anywhere else around town,\" says Joel) and Problem Press; and other unique goods that aren't typically found around Santa Fe. So, I would say on Friday, visit the other openings during the usual 5 to 7PM timeslot and then head downtown for the official opening of Slow Dance as well as the Dia de Los Muertos celebration, both of which go until 10PM."
+          ],
+          "pullQuote": "I HAVE ALWAYS LOVED THE SPACE AND LOVE MY NEIGHBORS AND I WOULD SAY RIGHT NOW THERE ARE PEOPLE ON THE BLOCK INTERESTED IN BUILDING SOMETHING A LITTLE SPECIAL",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/28350277-7f56-4684-85b2-521c61bbcff7.jpg?rdr=true"
+        },
+        {
+          "id": "no-49-pick-blue-rain-gallery-wild-love-new-work",
+          "ribbonLeft": "BLUE RAIN",
+          "ribbonRight": "GALLERY",
+          "venue": "Blue Rain Gallery",
+          "title": "Wild Love: New Work by Robin Jones",
+          "displayDate": "Friday, October 30, 5 – 7 PM",
+          "startDate": "2026-10-30T17:00:00.000Z",
+          "endDate": "2026-10-30T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ],
+          "writeup": [
+            "Robin Jones represents the hyperrealistic style of figurative painting that is growing increasingly popular around the country. This figurative painting, however, is a blend of pop art, illustration and realism rather than more of the academic approach to portrait painting. . For Jones, these figurative paintings are a way to explore \"the more ethereal and shamanistic realms of human existence, blending otherworldly events and omens with affectionately realistic portraits of preteen and adolescent girls.\"",
+            "Painting these young girls is something that Jones has focused on heavily during her career. She sees them as some of the strongest and most influential voices in environmental activism. \"I LIKE TO THINK OF MY PAINTINGS AS 'PORTRAITS OF THE FUTURE,'\" SAYS JONES, \"BECAUSE THE SUBJECTS WILL BE IMPACTED IN THE FUTURE BY THE DECISIONS AND CHOICES MADE NOW.\"",
+            "Wild Love, her current show opening Friday at Blue Rain Galleries, shows humans interacting with the natural world. In the Realm of Hungry Ghosts, oil, gold leaf and india ink on aluminum panel (30 x 24\") depicts a young girl with hands together in prayer, surrounded by flowers, leaves and a large orange dragonfly. \"In Buddhism, the hungry ghost realm is one of the six realms of cyclic existence,\" says Jones, \"representing a state of relentless, unquenchable craving and suffering. Finding your peace, calm and love in a world of chaos is the inspiration for this painting.\""
+          ],
+          "pullQuote": "I LIKE TO THINK OF MY PAINTINGS AS 'PORTRAITS OF THE FUTURE,' BECAUSE THE SUBJECTS WILL BE IMPACTED IN THE FUTURE BY THE DECISIONS AND CHOICES MADE NOW.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/694af450-ae0e-44e0-ad2f-dfa8285800f4.jpg?rdr=true",
+          "listingUrl": "https://blueraingallery.com/event/new-paintings-42"
+        },
+        {
+          "id": "no-49-pick-evoke-contemporary-cruisin-new-mexic",
+          "ribbonLeft": "EVOKE",
+          "ribbonRight": "CONTEMPORARY",
+          "venue": "Evoke Contemporary",
+          "title": "Cruisin' New Mexico: New Work by Nicholas Herrera",
+          "displayDate": "Friday, October 30, 5 – 7 PM",
+          "startDate": "2026-10-30T17:00:00.000Z",
+          "endDate": "2026-10-30T19:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "Musing about the hidden lives of old tools and automobiles, Herrera once said, \"imagine how much work they performed. There was a lot of soul, and you can feel it in tools. When I see an old piece of machinery that is all worn out- you can feel the life in it. It's like an old car in an arroyo. When you bring it back to life, like that truck, it's like, wow.\"",
+            "It has been the season of Nicholas Herrera at Evoke the past few months as the gallery first launched their September Salon which included several of his found wood sculptural works and retablos; then they screened two films, Recuerdo by Christopher Beaver and The Midnight Fire by Beth Wald, both of which focused on the life and art of Herrera. And now, Evoke Contemporary is hosting the opening for Cruisin' New Mexico, \"an exploration of modern santero art through the lens of automotive culture and heavy metalwork.\" Unlike the first exhibition, this show will feature Herrera's skills in industrial mediums, including intricate sculptures that he welds together from salvaged metal scraps, vintage car parts and recycled farm implements. Like the opening quote tells us, Herrera finds life in the past histories of these objects, feeling their patinas and rusty exteriors as evidence of lives lived and shared."
+          ],
+          "pullQuote": "BY SEAMLESSLY BLENDING THE CENTURIES-OLD SPIRITUAL TRADITIONS OF NORTHERN NEW MEXICO WITH THE BOLD AESTHETICS OF LOWRIDERS AND HIGHWAY CULTURE, HERRERA TRANSFORMS JUNKYARD STEEL INTO ICONS OF PROTECTION AND HERITAGE. CRUISIN' NEW MEXICO IS A STRIKING, DEEPLY REGIONAL TRIBUTE TO THE SPIRIT OF THE OPEN ROAD IN WELDED METAL.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/11adc1e6-99b3-43b4-b0cd-885b6d60b760.jpg?rdr=true"
+        },
+        {
+          "id": "no-49-pick-wheelwright-museum-of-the-american-i",
+          "ribbonLeft": "WHEELWRIGHT",
+          "ribbonRight": "MUSEUM",
+          "venue": "Wheelwright Museum of the American Indian",
+          "address": "Museum Hill, Santa Fe",
+          "title": "Outburst: Native American Art After Vietnam",
+          "displayDate": "Saturday, October 31, 10 AM – 5 PM",
+          "startDate": "2026-10-31T10:00:00.000Z",
+          "endDate": "2026-10-31T17:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Museum"
+          ],
+          "writeup": [
+            "It's been a banner year for the Wheelwright Museum. First the two iterations of the wildly successful Emmi Whitehorse exhibition and now comes Outburst, the first exhibition to explore the intersection of activism, creativity and the effects of military service on Native American Art from the 1970s. Artists included in this groundbreaking exhibition include James Luna, Dan Namingha, Doug Hyde, Frank Buffalo Hyde, Rick Bartow, TC Cannon, Angelo John, Michael Naranjo, Zig Jackson, Yazzie Johnson, Fritz Scholder, Bob Hazous, Michael Kabotie, Beatrice Mandleman and many more.",
+            "According to the museum, more than 42,000 Native Americans served in the Vietnam War, which is proportionally three times more than the general population. Despite this, very little of the literature around the war focuses on the experiences, perspectives or testimonies of Native veterans. However, within the narrative of Native American history, the war served as a springboard for Native activism, \"starting with the Occupation of Alcatraz (1968-1969) and culminating in the Longest Walk (1978).\"",
+            "THE EXHIBITION IS DIVIDED INTO FOUR DISTINCT SECTIONS: HONOR, WHICH REFLECTS THE PRIDE IN SERVICE AND INCLUDES MANY ARTISTS WHO FOUGHT IN EARLIER WARS; COMING HOME, WHICH ADDRESSES WORKS EMERGING FROM THE LIVED EXPERIENCES OF NATIVE VETERANS; TRANSCENDENCE, WHICH FEATURES WORKS THAT CONTAIN A DESIRE TO HEAL AND REVERENCE, WHICH EXPLORES THE IMPACT OF WIDER INTEREST IN NATIVE CULTURE, FASHION AND ART WHICH TOOK PLACE DURING THE SAME TIME PERIOD.",
+            "Outburst will be accompanied by a film, a publication and a program series that has been supported by the Terra Foundation for American Art and the Andy Warhol Foundation for the Visual Arts. The film was made in collaboration with filmmaker Kelso Meyer (Dine') who is the son of textile artist DY Begay and features six American Indian artists sharing their personal stories of experiencing war or living through the Vietnam era. So, look out for some extensive programming throughout the year as well to accompany this exhibition. Outburst will be at the Wheelwright through April 17, 2027."
+          ],
+          "pullQuote": "THE EXHIBITION IS DIVIDED INTO FOUR DISTINCT SECTIONS: HONOR, WHICH REFLECTS THE PRIDE IN SERVICE AND INCLUDES MANY ARTISTS WHO FOUGHT IN EARLIER WARS; COMING HOME, WHICH ADDRESSES WORKS EMERGING FROM THE LIVED EXPERIENCES OF NATIVE VETERANS; TRANSCENDENCE, WHICH FEATURES WORKS THAT CONTAIN A DESIRE TO HEAL AND REVERENCE, WHICH EXPLORES THE IMPACT OF WIDER INTEREST IN NATIVE CULTURE, FASHION AND ART WHICH TOOK PLACE DURING THE SAME TIME PERIOD.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/4ba8e8b8-fd4c-4b58-b2e0-5b8870a46d08.jpg?rdr=true",
+          "listingUrl": "https://wheelwright.org/"
+        },
+        {
+          "id": "no-49-pick-site-santa-fe-coffee-conversation-ho",
+          "ribbonLeft": "SITE",
+          "ribbonRight": "SANTA FE",
+          "venue": "SITE Santa Fe",
+          "title": "Coffee & Conversation: Howl by Allen Ginsberg",
+          "displayDate": "Saturday, October 31, 10 – 11:30 AM",
+          "startDate": "2026-10-31T10:00:00.000Z",
+          "endDate": "2026-10-31T11:30:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Talk / Tour",
+            "Museum"
+          ],
+          "writeup": [
+            "I go on and on about programming and its importance for education in the larger community and luckily many of our local institutions provide such services early and often. One of the more popular series is Coffee and Conversation at Site Santa Fe. THIS FALL, THESE DISCUSSIONS INVITE US TO \"ENGAGE IN DISCUSSIONS OF SIMPLICITY, TIME AND THE PROMISE OF THE AMERICAN DREAM. \"DISUCSSION WILL FOCUS ON TEXTS THAT BRING TO LIVE ASPECTS OF THE THREE CURRENT EXHIBITIONS ON VIEW AT SITE. THE OCTOBER READING, HAPPENING THIS SATURDAY, IS HOWL BY ALLEN GINSBERG, INSPIRED BY THE HYPERREALISTIC PAINTINGS OF THE URBAN AMERICAN LANDSCAPE BY SAYRE GOMEZ ON EXHIBITION NOW. These events are free, but an RSVP is required which can be found at sitesantafe.org."
+          ],
+          "pullQuote": "ENGAGE IN DISCUSSIONS OF SIMPLICITY, TIME AND THE PROMISE OF THE AMERICAN DREAM",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/b40206cc-2945-4d61-a49f-de3623ac96b2.jpg?rdr=true",
+          "listingUrl": "https://www.sitesantafe.org/en/events/coffee-and-conversation-simplicity/",
+          "onViewUntil": "2027-01-30T18:30:00.000Z",
+          "onViewLabel": "Still on view · Through Jan 30"
+        }
+      ],
+      "guides": [
+        {
+          "ribbonLeft": "NEXT",
+          "ribbonRight": "FIVE",
+          "items": [
+            {
+              "id": "no-49-guide-phil-space-maker-taker-faker",
+              "title": "Maker/Taker/Faker",
+              "description": "A conversation on the photo exhibition LA VUE by James Hart with James Huguinn, Sage Paisner and James Hart, and a closing party to follow.",
+              "venue": "PHIL SPACE",
+              "address": "1410 2nd Street",
+              "displayDate": "Thursday, October 29, 6:30–9 PM",
+              "startDate": "2026-10-29T18:30:00.000Z",
+              "endDate": "2026-10-29T21:00:00.000Z",
+              "categories": [
+                "Talk / Tour",
+                "Photography"
+              ]
+            },
+            {
+              "id": "no-49-guide-santa-fe-community-gallery-spirited-",
+              "title": "Spirited: New Mexico Art for the Afterlife",
+              "description": "Bringing together work from 50 artists from Northern New Mexico.",
+              "venue": "Santa Fe Community Gallery",
+              "address": "201 W. Marcy Street",
+              "displayDate": "Thursday, October 29, 5–7 PM",
+              "startDate": "2026-10-29T17:00:00.000Z",
+              "endDate": "2026-10-29T19:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-49-guide-jean-cocteau-theater-the-rocky-horro",
+              "title": "The Rocky Horror Picture Show",
+              "description": "Screening of the classic film.",
+              "venue": "Jean Cocteau Theater",
+              "displayDate": "Saturday, October 31 & Sunday, November 1, 7 PM each day",
+              "categories": [
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-49-guide-relay-santa-fe-studio-b-the-veil-is-",
+              "title": "The Veil Is Thin",
+              "description": "Honoring those who have passed, featuring Sound bath with Slow Dreams, community altar and photo projection (8-9P).",
+              "venue": "Relay Santa Fe, Studio B",
+              "address": "2873 All Trades Road",
+              "displayDate": "Monday, November 2, 6:30–11 PM",
+              "startDate": "2026-11-02T18:30:00.000Z",
+              "endDate": "2026-11-02T23:00:00.000Z",
+              "categories": [
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-49-guide-4kinship-at-santa-fe-art-institute-m",
+              "title": "Learn Weaving from Yolnu Elder, Sylvia Nulpinditj",
+              "description": "Visiting Santa Fe from Milingimbi Island in Arnhem Land Northern Australia. Join 4Kinship for a special afternoon of cultural exchange, storytelling, and hands-on weaving along with Dine' and Taos Pueblo weaver Allison McCabe.",
+              "venue": "4Kinship at Santa Fe Art Institute, Midtown Campus",
+              "address": "1600 St. Michaels Drive",
+              "displayDate": "Sunday, November 1, 1–4 PM",
+              "startDate": "2026-11-01T13:00:00.000Z",
+              "endDate": "2026-11-01T16:00:00.000Z",
+              "categories": [
+                "Workshop",
+                "Mixed Media & Fiber"
+              ]
+            }
+          ]
+        }
+      ],
+      "publisherFooter": "THE SCENEST by Joshua Rose / Rose Media",
       "sourceType": "constant-contact-archive",
       "sourceCampaignUrl": "https://conta.cc/4Dhytkt",
       "constantContactAid": "EmFUaSr__xw",
@@ -1155,7 +1978,7 @@
           "imageUrl": "https://files.constantcontact.com/96dc6557901/a79f9ad6-ba41-4a20-9278-8d15b8f379d9.jpg?rdr=true"
         }
       ],
-      "extractionStatus": "panels-only"
+      "extractionStatus": "complete"
     },
     {
       "slug": "no-48",
@@ -1165,8 +1988,232 @@
       "sentAt": "2026-10-22T15:00:00.000Z",
       "subject": "THE SCENEST: 750 skateboards and 500 Sewing Machines later, What Changes Without Leaving, Dutch Treats & Other Delights and Belonging and Beloved",
       "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-      "introEssay": [],
-      "featuredPicks": [],
+      "leadArtist": "Maja Ruznic",
+      "leadImageUrl": "https://files.constantcontact.com/96dc6557901/641560c4-08c3-44e7-af8e-1f8eb5a12348.jpg?rdr=true",
+      "epigraph": {
+        "lines": [
+          "The sacred here emerges and abides.",
+          "The day burns down, the hours dissolve time;",
+          "The bears parade the deeper continent",
+          "As silences pervade the firmament,",
+          "and wind wavers on the radiant rime.",
+          "Here is the house where wilderness resides"
+        ],
+        "attribution": "Meditation on Wilderness, N. Scott Momaday"
+      },
+      "introEssay": [
+        "I think of all the decisions that have been made over the past year or so, the one that singularly benefits Santa Fe the most is definitely not being chosen as the new venue for the Sundance Film Festival.",
+        "Why you ask?",
+        "Well, after experiencing the Santa Fe International Film Festival this past weekend I would say that it is such an engaging, inclusive yet expansive, intimate, regional yet also quite international, intelligent, sophisticated and ultimately very well-planned event (well, actually, 175 individual events all sitting perfectly under the umbrella of the larger festival) that Santa Fe should be honored to host each year. And, like everything we love the most in Santa Fe, it is locally driven, locally organized, and so beautifully spread all around town but also including all the best venues in Santa Fe in a manner that only someone who lives here and understands the complexities of each locale would be able to pull off. And, even better, it just seems to be hitting its stride. Also, if I were to plan an event in Santa Fe, I would say that the best weekend to do so would be this past weekend, mainly the second weekend of October. Visitors get Santa Fe in its full autumnal splendor (Margaret, are you grieving over Goldengrove unleaving? ...), the summer crowds have somewhat subsided, and there is something that remains that is so romantic, so beautifully Santa Fe that wandering the streets after watching films and piling into a warm bustling restaurant with a fire going in the fireplace just seems to be the perfect activity for a chilly fall evening in Northern New Mexico. You know that feeling when you leave the chilly, quiet and dim lit nighttime streets of the town and enter an event space that is warm, inviting, lively, crowded and full of people? (The Germans probably have a word for it.) Whatever it is, that is how I felt this past weekend. And, like all good things that happen in Santa Fe, the Film Festival is already eliciting ancillary events all over town such as book readings, coffee chats, panel discussions, art openings, museum openings, live music and that rare occurrence known as an afterparty. In fact, I will right now go out on a limb, possibly an Aspen, and proclaim that I don't think there is a better venue or time for a film festival anywhere in the country than mid-October in Santa Fe. The only problem I find with the current Santa Fe International Film Festival is that it only happens once a year and now we are forced to wait 362 days until the next one.",
+        "I am forever giddy at watching what is happening with Amy Denet Deal and 4Kinship, especially now that she has moved the shop and everything that goes along with it to the Santa Fe Art Institute. Calling 4Kinship a shop is quite the understatement as Amy provides so much more than that. I visited the other day and it is such an inviting, lovely space and of course Amy is always finding new ways and new programs to help our community. Amy is truly a shining light in Santa Fe and the work she does not just for Indigenous youth but for the art and cultural scene as a whole is truly something to behold.",
+        "Amy's latest interest is a promise to provide 150 sewing machines to Indigenous youth. Well, that infamous number happened quite quickly and now she has raised the total to 500, thanks to a partnership between her non-profit Indigenous Futures 4EVER, the Santa Fe Art Institute, New York's Fashion Institute of Technology and SVP Worldwide, the company behind SINGER.",
+        "Through Amy's hard work, the machines are headed into Native communities with Indigenous fashion workshops and mentoring starting in late October. The public can help procure tools for November classrooms by texting GOMAKE to 707070.",
+        "What will happen in 2027 includes Amy's vision of an Indigenous creative incubator, a sample room and a workforce pipeline.",
+        "\"There is a bigger story here about what happens when institutions like Santa Fe Art Institute open their doors to grassroots organizations doing community work,\" says Denet Deal. \"Space is one of the biggest barriers for small nonprofits. We have the relationships, the community, the ideas and the willingness to do the work. But without somewhere to actually make things happen, even the best ideas can stall. SFAI gave us room to work and look what's happening. We're bringing 500 sewing machines into Indigenous communities.\""
+      ],
+      "featuredPicks": [
+        {
+          "id": "no-48-pick-the-teahouse-norman-dudley-fine-art-",
+          "ribbonLeft": "The Teahouse / Norman Dudley Fine Art",
+          "venue": "The Teahouse & Norman Dudley Fine Art",
+          "address": "821 & 826 Canyon Road",
+          "title": "Arid Echoes & What Changes Without Leaving",
+          "displayDate": "Thursday, October 22 (6-8P) & Friday, October 23 (5-8P)",
+          "startDate": "2026-10-22T00:00:00.000Z",
+          "endDate": "2026-10-23T00:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Sculpture & Ceramics"
+          ],
+          "writeup": [
+            "I have to say there are angels amongst us and like the last post about Amy Denet Deal, what I am talking about is people in our community who come in and immediately start making an impact and improving the daily life of all those who live in Santa Fe. Cole and Brittani Campbell have been coming to Santa Fe for the last two decades, drawn by the artists, architecture and independent creative spirit of the area. Before moving to Santa Fe, Campbell created functional sculpture out of a showroom in Amarillo and also worked as an interior designer. The first thing he and his wife did when they moved to Santa Fe was save The Teahouse by buying it and returning it to its former glory. Once The Teahouse was established and up and running as before, they then purchased 826 Canyon Road from Sandy Zane and turned it into Norman Dudley Fine Art. \"Zane came to believe in our vision for both the space and its future,\" says Campbell. \"Her trust remains one of the foundations upon which Norman Dudley was built.\"",
+            "This week will truly start shedding light on the vision of Cole and Brittani as they launch a series of intimate dinners at The Teahouse with artists they represent in the gallery. On Thursday, October 22 from 6 to 8PM, they will present Arid Echoes, a cocktail reception featuring six gluten-free passed hors d'oeuvres along with a talk with sculptor Erin McGuinness. The evening will also feature a preview of select ceramic works by McGuinness before her gallery exhibition opens the following evening across the street.",
+            "Then, on Friday night, Norman Dudley Fine Art will host a reception for their exhibition featuring the work of McGuinness as well as paintings by Josefin Tolstoy. \"Tolstoy's paintings approach the figure through layered forms and an earthypalette,\" says Campbell, \"examining the relationship between containment and freedom. Together, their works consider how what endures within us continues to shape who we become.\" Come and see what Brittani and Cole are only starting to create at the top of Canyon Road and you can surely expect some wonderful things from this talented duo."
+          ],
+          "pullQuote": "McGuinness's forms evoke bones and weathered remains, exploring the relationship between the body and the earth, says Campbell. Guests will have time to look closely at the sculpture and speak with Erin about her process.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/0f18ec28-7242-451a-8575-edd9ddd60c95.jpg?rdr=true"
+        },
+        {
+          "id": "no-48-pick-meyer-gallery-dutch-treats-other-del",
+          "ribbonLeft": "Meyer Gallery",
+          "venue": "Meyer Gallery",
+          "address": "225 Canyon Road",
+          "title": "Dutch Treats & Other Delights: New Paintings by Natalie Featherston",
+          "displayDate": "Friday, October 23, 4 - 6 pm",
+          "startDate": "2026-10-23T00:00:00.000Z",
+          "endDate": "2026-10-23T00:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ],
+          "writeup": [
+            "Natalie Featherston is one of the best and most celebrated Trompe l'oeil painters working today. Featherston has spent her entire painting career working within that discipline and her new body of work gives a nod to the Dutch still life painters of the 1600s.",
+            "For this new series, Featherston looks into the work of the Old Masters to see what it is about their painting style that has endured over the centuries. At the same time, she is adding her own sense of humor and visual puns to bring the work solidly into the 21st century. \"Sharing that moment of perspective shift—where what you thought was real reveals itself as painted—is my favorite moment of connection with the viewer,\" says Featherston. \"My work is inspired by whimsy, humor and storytelling.\"",
+            "One painting in this new exhibition is titled Every Man a Master and at first look it is a fairly traditional still life painting in the style of the Dutch Masters. A lobster hangs off the end of the table, a peeled lemon also rests on the silvery edge of a tray and a glass goblet separates the two, filled with wine but even more so, a reflection of the room in which it sits. However, if you look closely, you will see that the painting is unfinished and in the unfinished areas of the canvas you can see numbered spaces found in paint-by-numbers kits."
+          ],
+          "pullQuote": "I spent untold hours at the Met in NYC studying those paintings of lemons and glass, drapery, grapes and tables dripping with excess and 17th-century luxury and wanting so badly to be able to paint like those masters, says Featherston. While it might seem like I'm making fun, it's really a very honest desire to emulate the masters and how one might come close to breathing the same artistic air.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/81948ad6-a128-4a0f-bbfd-3a97eb850aab.jpg?rdr=true",
+          "listingUrl": "https://www.meyergalleries.com/show/meyer-gallery-natalie-featherston"
+        },
+        {
+          "id": "no-48-pick-winterowd-fine-art-new-paintings-by-",
+          "ribbonLeft": "Winterowd Fine Art",
+          "venue": "Winterowd Fine Art",
+          "address": "701 Canyon Road",
+          "title": "New Paintings by Kyle Steed",
+          "displayDate": "Friday, October 23rd, 5 to 7 pm",
+          "startDate": "2026-10-23T00:00:00.000Z",
+          "endDate": "2026-10-23T00:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Drawing & Painting"
+          ],
+          "writeup": [
+            "Winterowd Fine Art, a mainstay on Canyon Road for decades, is introducing the works of Kyle Steed with an exhibition featuring canvases that showcase Steed's signature, colorful, expressive paintings.",
+            "First and foremost, Steed's paintings have a sense of order to them, a graphic sensibility that searches for patterns and color combinations. This need for order and structure surely comes out of Steed's background in design and coding. Also, the harmony in his compositions of pinks, purples and reds is influenced by his years living in Japan and a desire to find a balance between form and space. \"Central to his process is an act of reduction, removing what distracts until what remains feels inevitable.\"",
+            "Steed is a self-taught artist who is well-known in his home state of Texas as he has created many colorful large-scale murals for some of the top companies in the region. \"I owe my painting to the murals,\" says Steed. \"That sense of holding a brush and playing with color, the tactile feeling of watching something come to life in front of me— that compelled me to go into the studio to see what I could make in my own voice.\""
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/b1858cc3-bfe7-4d49-8564-f602cb3f2d17.jpg?rdr=true"
+        },
+        {
+          "id": "no-48-pick-santa-fe-art-institute-750-skateboar",
+          "ribbonLeft": "4Kinship Santa Fe Art Institute",
+          "ribbonRight": "Midtown Santa Fe",
+          "venue": "Santa Fe Art Institute",
+          "address": "1600 St. Michaels Drive #31",
+          "title": "750 Skateboards + 500 Sewing Machines Later—Indigenous Creatives",
+          "displayDate": "Saturday, October 24th, 11 am - 5 pm",
+          "startDate": "2026-10-24T00:00:00.000Z",
+          "endDate": "2026-10-24T00:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Opening / Reception",
+            "Exhibition",
+            "Market / Pop-Up",
+            "Mixed Media & Fiber"
+          ],
+          "writeup": [
+            "4Kinship's ever-growing collective of Indigenous creatives is bringing all kinds of energy to the Santa Fe Art Institute and you can see this for yourself this weekend when they host Josh Tafoya, Lysha Yellowleaf's Paa Kwee, Alex Vigil and Alexandra Barton. The group of emerging artists and fashionistas will be showing off their latest collections and offering work for sale as well.",
+            "Only recently, someone walked into the new 4Kinship space and declared, \"It's SoHo in Santa Fe!,\" a statement that only reinforces Denet Deal's vision of creating a space bustling with energy and vitality from all the young Indigenous artists and designers who have found a home at 4Kinship's new space on the Midtown campus.",
+            "This weekend, 4Kinship will also be dropping Diné Skate Garden Project styles and a fresh and new Daak'os Cloud Hoodie for the upcoming change in our daily temperatures. So, come see what's growing and happening at 4Kinship and the Santa Fe Art Institute and meet some of the young designers who are shaping the contemporary face of our city and region."
+          ],
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/2fa70290-961d-4a46-9f60-57e2b32636e8.jpg?rdr=true",
+          "listingUrl": "http://www.4kinship.com"
+        },
+        {
+          "id": "no-48-pick-hecho-a-mano-belonging-beloved-an-ar",
+          "ribbonLeft": "Hecho A Mano",
+          "venue": "Hecho A Mano",
+          "title": "Belonging, Beloved: An Art and Poetry Salon with Thais Mather and Natachee Momaday Gray",
+          "displayDate": "Friday, October 23rd, 5:30 - 6:30 pm",
+          "startDate": "2026-10-23T00:00:00.000Z",
+          "endDate": "2026-10-23T00:00:00.000Z",
+          "hasTime": true,
+          "categories": [
+            "Talk / Tour",
+            "Exhibition"
+          ],
+          "writeup": [
+            "We attended Thais Mather's solo exhibition at Hecho A Mano earlier this month and we have to say it was one of the highlights of the fall season thus far. I have always said that Hecho A Mano is one of the top galleries in town when it comes to events and programming outside of their regularly scheduled exhibitions and the event happening this Friday is proof of such a statement.",
+            "Friday night will feature a conversation and poetry reading with Mather and Natachee Momaday Gray. Gray is the daughter of painter Darren Vigil Gray and granddaughter of N. Scott Momaday. Her work focuses on the \"melding of art and myth, ancestry and nostalgia, food and prayer, glamour, frivolity and time.\" Gray released her debut poetry collection, Silver Box with Finishing Line Press in February of 2023 and has been nominated for a Pushcart Prize and also won the Lena Todd Award for poetry. She is also a blues singer and songwriter who performs under the alias Taja Lucia."
+          ],
+          "pullQuote": "And why are you so far away from me now?/ Remember when I sat on your lap/ and you struggled to hold my/weight?/ Not because of my heaviness/ but because of my heaviness/ precisely because of my fluidity/ and because I move so slowly./ Once I held a tiny glass of dark/blackberry port/ in the archway of a gallery museum/next to Jesus.",
+          "imageUrl": "https://files.constantcontact.com/96dc6557901/33a6649c-2847-4e02-883b-5b3852926649.jpg?rdr=true"
+        }
+      ],
+      "guides": [
+        {
+          "ribbonLeft": "Next",
+          "ribbonRight": "Six",
+          "items": [
+            {
+              "id": "no-48-guide-trades-west-birdbath-oracle-plus-gyr",
+              "title": "BIRDBATH, ORACLE PLUS Gyres",
+              "description": "A new polyrhythmic banjo-harp duo plus skeleton dancers; Santa Fe Noise Ordinance",
+              "venue": "Trades West",
+              "address": "2889 - Trades West last door at the end of the alley",
+              "displayDate": "Saturday, October 24th, doors open at 7 pm",
+              "startDate": "2026-10-24T00:00:00.000Z",
+              "endDate": "2026-10-24T00:00:00.000Z",
+              "categories": [
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-48-guide-sky-midtown-theater-nathan-fielder-a",
+              "title": "NATHAN FIELDER AND ELIZABETH HOLMES LOOK-ALIKE COMPETITION",
+              "description": "Extra points awarded for fake blood, renditions of Evanescence and/or laptop harnesses",
+              "venue": "Sky Midtown Theater",
+              "address": "1020 Midtown Calle Central",
+              "displayDate": "Saturday, October 24th, 2 pm",
+              "startDate": "2026-10-24T00:00:00.000Z",
+              "endDate": "2026-10-24T00:00:00.000Z",
+              "categories": [
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-48-guide-farmers-market-pavilion-santa-fe-rai",
+              "title": "2026 REVIEW SANTA FE PORTFOLIO WALK",
+              "description": "An extraordinary evening celebrating photography, creativity, and connection. Meet talented photographers from around the world, explore powerful visual stories and discover exciting new work, organized by Center Santa Fe",
+              "venue": "Farmers' Market Pavilion - Santa Fe Railyard",
+              "displayDate": "Saturday, October 24th, 6:30 - 8:30 pm",
+              "startDate": "2026-10-24T00:00:00.000Z",
+              "endDate": "2026-10-24T00:00:00.000Z",
+              "categories": [
+                "Photography",
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-48-guide-zane-bennett-gallery-imagine-there-s",
+              "title": "IMAGINE THERE'S NO STYLE",
+              "description": "A panel discussion presented with Friends of Architecture Santa Fe discussing what style means for the future of architecture in Santa Fe. Panelists include Rajah Bose, Charlotte McKernan, Kristin Ross, and Mayrah Udvardi",
+              "venue": "Zane Bennett Gallery",
+              "address": "435 S. Guadalupe",
+              "displayDate": "Saturday, October 24th, 2 pm",
+              "startDate": "2026-10-24T00:00:00.000Z",
+              "endDate": "2026-10-24T00:00:00.000Z",
+              "categories": [
+                "Talk / Tour"
+              ]
+            },
+            {
+              "id": "no-48-guide-jean-cocteau-theater-the-living-room",
+              "title": "THE LIVING ROOM PRESENTS HAUNTED THEATER",
+              "description": "A multimedia evening of creepy tales from the Land of Enchantment, hosted by Billiamzebub, Julian Addams, and 505omatic",
+              "venue": "Jean Cocteau Theater",
+              "displayDate": "Thursday, October 22nd, 6 pm",
+              "startDate": "2026-10-22T00:00:00.000Z",
+              "endDate": "2026-10-22T00:00:00.000Z",
+              "categories": [
+                "Exhibition"
+              ]
+            },
+            {
+              "id": "no-48-guide-slow-dance-soft-opening-slow-dance",
+              "title": "SOFT OPENING - SLOW DANCE",
+              "description": "New retail and art space, next door to Sabo. Grand Opening will feature performances by Untrammel, juneb2btheo and Gyres",
+              "venue": "Slow Dance",
+              "address": "73 W. Marcy Street",
+              "displayDate": "Thursday, October 22nd, 7 pm",
+              "startDate": "2026-10-22T00:00:00.000Z",
+              "endDate": "2026-10-22T00:00:00.000Z",
+              "categories": [
+                "Opening / Reception",
+                "Exhibition"
+              ]
+            }
+          ]
+        }
+      ],
+      "publisherFooter": "Rose Media / Joshua Rose",
       "sourceType": "constant-contact-archive",
       "sourceCampaignUrl": "https://conta.cc/4fTvGnE",
       "constantContactAid": "GUMAwQbiEBo",
@@ -1251,7 +2298,7 @@
           "imageUrl": "https://files.constantcontact.com/96dc6557901/709e643f-9aab-489e-a367-e07517346bf9.jpg?rdr=true"
         }
       ],
-      "extractionStatus": "panels-only"
+      "extractionStatus": "complete"
     },
     {
       "slug": "no-47",
