@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T16:59:35.935Z",
+    "updatedAt": "2026-12-31T20:39:11.695Z",
     "totalEvents": 405,
     "featuredMatches": 9,
     "latestEditionNumber": 56,
     "latestEditionSlug": "no-56",
     "sourceCounts": {
       "Santa Fe Reporter": 186,
-      "Santa Fe New Mexican": 332,
+      "Santa Fe New Mexican": 329,
       "Southwest Contemporary": 5,
       "The Scenest": 9
     }
@@ -384,17 +384,12 @@
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/38280c50-03ee-48c0-8203-46b3c2f4b5cc.large.png",
       "listingUrl": "https://paseopottery.as.me/schedule/b425658f/appointment/97327591/calendar/any?categories%5B%5D=2_Kids+and+Teen+Classes+",
       "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
+        "Santa Fe Reporter"
       ],
       "sourceLinks": [
         {
           "source": "Santa Fe Reporter",
           "url": "https://sfreporter.com/calendar#!/details/winter-break-pottery-camp-for-kids/19713840"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/winter-break-pottery-camp-for-kids/19713840"
         }
       ],
       "venueUrl": "https://paseopottery.com",
@@ -416,22 +411,17 @@
       ],
       "priceText": "$250",
       "isFree": false,
-      "description": "Create a unique 3D glass succulent to take home the same day!\n\nYou’ll get to choose a design to create, select from dozens of types of art glass, then learn how to break, shape, and utilize century’s-old techniques developed by Tiffany and others to bind the glass pieces together into a finished ornament.\n\nThis is a one-time ~2 hour-long workshop.\n\nAppropriate for 12 and up.\n\nAbsolute novices are welcome!",
+      "description": "Where else can one create a unique 3D glass succulent to take home the same day? Dozens of types of art glass are available to break, shape and apply into a finished ornament. This is a one-time, two-hour workshop appropriate for guests 12 and older. Absolute novices are welcome.",
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ljgLZgnZm0qTHoZSkArz9A.large.jpg",
       "listingUrl": "https://tlcstainedglass.com/3d-succulent-workshop/",
       "ticketUrl": "https://tlcstainedglass.com/3d-succulent-workshop/",
       "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
+        "Santa Fe Reporter"
       ],
       "sourceLinks": [
         {
           "source": "Santa Fe Reporter",
           "url": "https://sfreporter.com/calendar#!/details/3d-succulent-workshop/17482791"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/3d-succulent-workshop/17482791"
         }
       ],
       "neighborhood": "Around Santa Fe"
@@ -532,20 +522,15 @@
         "Exhibition"
       ],
       "isFree": false,
-      "description": "Featured are miniature to small works from more than 30 local artists including landscape and portrait paintings, glass sculpture, mixed-media pieces, one-of-a-kind jewelry and more.",
+      "description": "Featuring miniature to small works from more than 30 local artists, including landscape and portrait paintings, glass sculpture, mixed-media pieces, one-of-a-kind jewelry and more.",
       "listingUrl": "http://underwoodgallerynm.com",
       "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
+        "Santa Fe Reporter"
       ],
       "sourceLinks": [
         {
           "source": "Santa Fe Reporter",
           "url": "https://sfreporter.com/calendar#!/details/the-fine-art-of-stocking-stuffing/20614546"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/the-fine-art-of-stocking-stuffing/20614546"
         }
       ],
       "venueUrl": "https://underwoodgallerynm.com",
