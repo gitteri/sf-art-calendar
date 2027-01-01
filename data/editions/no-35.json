@@ -6,8 +6,327 @@
   "sentAt": "2026-06-23T15:00:00.000Z",
   "subject": "THE SCENEST: Welcome to the Golden Age, Wooden Television Evangelistas, Faith, Resilience and. Hope and Velvet Silence Goldmine",
   "sender": "Santa Fe Art Scene <joshua@rosecreative.ccsend.com>",
-  "introEssay": [],
-  "featuredPicks": [],
+  "leadArtist": "Geoff McFetridge",
+  "leadArtworkTitle": "Wearing a Dreamer's Clothes 2026",
+  "leadImageUrl": "https://files.constantcontact.com/96dc6557901/d4b1c458-aab8-45a4-97e1-d20c188ecab7.jpg?rdr=true",
+  "introEssay": [
+    "Reflecting on the golden age of Santa Fe in the 70s and 80s, when art openings mirrored Hollywood premiers and galleries overflowed with buyers from dawn until dusk, this issue asks: Why can't our present moment be a golden age? What stops us is simply a desire to participate.",
+    "Echoing Charles Burchfield's sentiment from a century ago about finding beauty right around one's home rather than envying distant places, we are surrounded by galleries bursting at the seams with original art and passionate creators working late into the night. As Santa Fe Indian Market approaches, hundreds of artists across the West are working by hand to bring beautiful things into our lives, proving that our current summer under our own feet is a true golden age."
+  ],
+  "featuredPicks": [
+    {
+      "id": "no-35-pick-king-galleries-altar-visions-of-the-",
+      "ribbonLeft": "King",
+      "ribbonRight": "Galleries",
+      "venue": "King Galleries",
+      "address": "130 Lincoln Avenue",
+      "title": "Altar Visions of the West: New Work by Arthur Lopez",
+      "displayDate": "Friday July 24th 5 - 7P",
+      "startDate": "2026-07-24T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "Arthur Lopez is preeminent among Santeros working in Santa Fe today, holding numerous accolades including the New Mexico Governor's Award for Excellence in the Arts and fellowship recognition. His masterful woodcarvings take traditional art forms into a contemporary mindset, most vividly demonstrated in his exhibition Altar Visions of the West opening at King Galleries.",
+        "Reimagining mid-century television sets as contemporary altars, Lopez turns the static of the mythologized frontier into a celebration of enduring, sacred craftsmanship. The centerpiece, Clara Vision (Clear View), features Saint Clare of Assisi—the patron saint of television—framed within a hand-carved wooden screen depicting the historic Santa Clara Pueblo mission church."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/3521a159-acb9-40a8-a98e-f8c85e573e6b.jpg?rdr=true"
+    },
+    {
+      "id": "no-35-pick-faust-galleries-aqui-seguimos-storie",
+      "ribbonLeft": "Faust",
+      "ribbonRight": "Galleries",
+      "venue": "Faust Galleries",
+      "address": "142 Lincoln Avenue",
+      "title": "Aqui Seguimos: Stories of Faith, Resilience & Hope",
+      "displayDate": "Friday July 24th 5 - 7P",
+      "startDate": "2026-07-24T17:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "Faust Galleries, known for premier Native American jewelry and recently relocated to 142 Lincoln Avenue, presents Tucson-based painter Alejandra Montano's third Santa Fe solo exhibition. Aqui Seguimos honors the resilience, faith, hope, and quiet strength of Mexican and Mexican-American communities.",
+        "Montano's vibrant paintings celebrate the people who keep going, carry their families, and preserve traditions despite life's challenges, serving as a powerful tribute to cultural memory and the enduring bonds of community."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/ccabd660-e9da-4cf2-ab55-11f1df773011.jpg?rdr=true"
+    },
+    {
+      "id": "no-35-pick-meyer-gallery-velvet-silence-new-pai",
+      "ribbonLeft": "Meyer",
+      "ribbonRight": "Gallery",
+      "venue": "Meyer Gallery",
+      "address": "225 Canyon Rd",
+      "title": "Velvet Silence: New Paintings by Milt Kobayashi",
+      "displayDate": "Friday July 24th 4 - 6 pm",
+      "startDate": "2026-07-24T16:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Drawing & Painting"
+      ],
+      "writeup": [
+        "A star of contemporary realism since the early 1990s, Milt Kobayashi continues his long study of atmosphere, pattern, color, and quiet rooms in Velvet Silence. His expressionist figurative paintings explore figures that sit, lean, wait, or withdraw into thought.",
+        "Kobayashi returns to his signature territory with paintings built around spectacle and imagined moments, quietly theatrical and carefully held together by deep black, red, green, and ochre notes."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/034abd94-25db-4569-bddb-6f4ca8a69998.jpg?rdr=true",
+      "listingUrl": "https://meyergalleries.com/show/meyer-gallery-milt-kobayashi"
+    },
+    {
+      "id": "no-35-pick-blue-rain-gallery-bultos-and-retablo",
+      "ribbonLeft": "Blue Rain",
+      "ribbonRight": "Gallery",
+      "venue": "Blue Rain Gallery",
+      "title": "Bultos and Retablos from Nicolas Otero, Victor Goler and Andrew Montoya",
+      "displayDate": "Friday July 24th 4 - 6P",
+      "startDate": "2026-07-24T16:00:00.000Z",
+      "hasTime": true,
+      "categories": [
+        "Opening / Reception",
+        "Sculpture & Ceramics"
+      ],
+      "writeup": [
+        "Three stars of New Mexico's Spanish Colonial art scene—Victor Goler, Nicolas Otero, and Andrew Montoya—come together at Blue Rain Gallery. Goler unites centuries-old devotional traditions with a contemporary vision, infusing meticulous traditional woodcarving with subtle humor and master craftsmanship.",
+        "Nicolas Otero, renowned for both santos and intricate altar screens, shares small and large-scale santos alongside a special carving of the Virgin Mary, utilizing mid-nineteenth-century inspired designs and natural pigments."
+      ],
+      "imageUrl": "https://files.constantcontact.com/96dc6557901/54db41a6-ec87-4908-9e72-fdb172cf5bf8.jpg?rdr=true"
+    }
+  ],
+  "guides": [
+    {
+      "ribbonLeft": "Also",
+      "items": [
+        {
+          "id": "no-35-guide-santa-fe-spirits-coffee-party-with-i",
+          "title": "Coffee Party with Iconik Coffee Cocktails and Live Music",
+          "description": "Coffee party featuring Iconik coffee cocktails and live music.",
+          "venue": "Santa Fe Spirits",
+          "displayDate": "Thursday July 23RD 6 - 8P",
+          "startDate": "2026-07-23T18:00:00.000Z",
+          "endDate": "2026-07-23T20:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-kk-contemporary-artist-talk-with-mar",
+          "title": "Artist Talk with Mark Steven Shepherd Bisti/De-Na-Zin Wilderness",
+          "description": "Artist talk focusing on the Bisti/De-Na-Zin Wilderness.",
+          "venue": "KK Contemporary",
+          "address": "1109 P. Corazon #7",
+          "displayDate": "Thursday July 23RD 7 - 8:30P",
+          "startDate": "2026-07-23T19:00:00.000Z",
+          "endDate": "2026-07-23T20:30:00.000Z",
+          "categories": [
+            "Talk / Tour"
+          ]
+        },
+        {
+          "id": "no-35-guide-wheelwright-museum-of-the-american-i",
+          "title": "Curator's Tour of Silver Honors Stone with Deb Stanley",
+          "description": "Curator-led tour of the exhibition with Deb Stanley.",
+          "venue": "Wheelwright Museum of the American Indian",
+          "displayDate": "Friday July 24TH 11A - Noon",
+          "startDate": "2026-07-24T11:00:00.000Z",
+          "endDate": "2026-07-24T12:00:00.000Z",
+          "categories": [
+            "Talk / Tour",
+            "Museum"
+          ]
+        },
+        {
+          "id": "no-35-guide-blue-rain-gallery-bultos-and-retablo",
+          "title": "Bultos and Retablos from Nicolas Otero, Victor Goler and Andrew Montoya",
+          "description": "Exhibition opening featuring master santeros.",
+          "venue": "Blue Rain Gallery",
+          "displayDate": "Friday July 24TH 4 - 6P",
+          "startDate": "2026-07-24T16:00:00.000Z",
+          "endDate": "2026-07-24T18:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-35-guide-meyer-gallery-milt-kobayashi-velvet-",
+          "title": "Milt Kobayashi: Velvet Silence",
+          "description": "Opening reception for new paintings by Milt Kobayashi.",
+          "venue": "Meyer Gallery",
+          "address": "225 Canyon Rd",
+          "displayDate": "Friday July 24TH 4 - 6P",
+          "startDate": "2026-07-24T16:00:00.000Z",
+          "endDate": "2026-07-24T18:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Drawing & Painting"
+          ],
+          "listingUrl": "https://meyergalleries.com/show/meyer-gallery-milt-kobayashi"
+        },
+        {
+          "id": "no-35-guide-kk-contemporary-mark-steven-shepherd",
+          "title": "Mark Steven Shepherd Photography and Kery Kirkpatrick Sculpture",
+          "description": "Joint exhibition opening for photography and sculpture.",
+          "venue": "KK Contemporary",
+          "address": "1109 P. Corazon #7",
+          "displayDate": "Friday July 24TH 5 - 7P",
+          "startDate": "2026-07-24T17:00:00.000Z",
+          "endDate": "2026-07-24T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Photography",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-35-guide-king-galleries-altar-visions-of-the-",
+          "title": "Altar Visions of the West, New Work by Arthur Lopez",
+          "description": "Opening reception of carved altars and television sculptures.",
+          "venue": "King Galleries",
+          "address": "130 Lincoln Avenue",
+          "displayDate": "Friday July 24TH 5 - 7P",
+          "startDate": "2026-07-24T17:00:00.000Z",
+          "endDate": "2026-07-24T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Sculpture & Ceramics"
+          ]
+        },
+        {
+          "id": "no-35-guide-sorrel-sky-gallery-spanish-market-sh",
+          "title": "Spanish Market Show with Robert Rivera and Maria Goler",
+          "description": "Spanish Market featured exhibition opening.",
+          "venue": "Sorrel Sky Gallery",
+          "displayDate": "Friday July 24TH 5 - 7P",
+          "startDate": "2026-07-24T17:00:00.000Z",
+          "endDate": "2026-07-24T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-35-guide-railyard-plaza-cracker",
+          "title": "Cracker",
+          "description": "Live music performance at the Railyard.",
+          "venue": "Railyard Plaza",
+          "displayDate": "Friday July 24TH 7P",
+          "startDate": "2026-07-24T19:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-faust-galleries-aqui-seguimos-storie",
+          "title": "Aqui Seguimos: Stories of Faith, Resilience & Hope",
+          "description": "New paintings by Alejandra Montano.",
+          "venue": "Faust Galleries",
+          "address": "142 Lincoln Avenue",
+          "displayDate": "Friday July 24TH 5 - 7P",
+          "startDate": "2026-07-24T17:00:00.000Z",
+          "endDate": "2026-07-24T19:00:00.000Z",
+          "categories": [
+            "Opening / Reception",
+            "Drawing & Painting"
+          ]
+        },
+        {
+          "id": "no-35-guide-jean-cocteau-cinema-sinema-presents-",
+          "title": "Sinema Presents: Galaxy of Terror",
+          "description": "Screening of Galaxy of Terror.",
+          "venue": "Jean Cocteau Cinema",
+          "displayDate": "Friday July 24TH 6P",
+          "startDate": "2026-07-24T18:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-35-guide-santa-fe-noise-ordinace-delaney-hoff",
+          "title": "Delaney Hoffman, No Promise Is Good Promise",
+          "description": "Experimental noise and performance event.",
+          "venue": "Santa Fe Noise Ordinace",
+          "displayDate": "Friday July 24TH 6 - 8P",
+          "startDate": "2026-07-24T18:00:00.000Z",
+          "endDate": "2026-07-24T20:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-35-guide-tumbleroot-brewery-love-and-happines",
+          "title": "Love and Happiness with Raashan Ahmad and Ride",
+          "description": "Music and dance event with Raashan Ahmad.",
+          "venue": "Tumbleroot Brewery",
+          "displayDate": "Saturday July 25TH 8P - Midnight",
+          "startDate": "2026-07-25T20:00:00.000Z",
+          "endDate": "2026-07-26T00:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-vital-spaces-vital-spaces-clothing-s",
+          "title": "Vital Spaces Clothing Swap",
+          "description": "Community clothing swap event.",
+          "venue": "Vital Spaces",
+          "displayDate": "Sunday July 26TH 1PM",
+          "startDate": "2026-07-26T13:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-hotel-glorieta-pool-party-team-every",
+          "title": "Pool Party – Team Everything",
+          "description": "Gathering hosted by Team Everything.",
+          "venue": "Hotel Glorieta",
+          "displayDate": "Sunday July 26TH 1P",
+          "startDate": "2026-07-26T13:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-new-mexico-actor-s-lab-hamlet",
+          "title": "Hamlet",
+          "description": "Theatrical production by New Mexico Actor's Lab.",
+          "venue": "New Mexico Actor's Lab",
+          "displayDate": "Sunday July 26TH 2P",
+          "startDate": "2026-07-26T14:00:00.000Z",
+          "categories": [
+            "Exhibition"
+          ]
+        },
+        {
+          "id": "no-35-guide-the-mystic-summer-sundaze-at-the-mys",
+          "title": "Summer Sundaze at The Mystic",
+          "description": "Afternoon community gathering and music.",
+          "venue": "The Mystic",
+          "displayDate": "Sunday July 26th 4P",
+          "startDate": "2026-07-26T16:00:00.000Z",
+          "categories": [
+            "Market / Pop-Up"
+          ]
+        },
+        {
+          "id": "no-35-guide-las-golorndrinas-plant-phenology-at-",
+          "title": "Plant Phenology at the Lenora Curtin Wetland Preserve",
+          "description": "Botanical education event.",
+          "venue": "Las Golorndrinas",
+          "displayDate": "Monday July 27th 10A",
+          "startDate": "2026-07-27T10:00:00.000Z",
+          "categories": [
+            "Talk / Tour"
+          ]
+        }
+      ]
+    }
+  ],
+  "publisherFooter": "THE SCENEST is published weekly by Joshua Rose / Rose Media.",
   "sourceType": "constant-contact-archive",
   "sourceCampaignUrl": "https://conta.cc/3XNP0wo",
   "constantContactAid": "yYRWWVtQADM",
@@ -92,5 +411,5 @@
       "imageUrl": "https://files.constantcontact.com/96dc6557901/652954ab-b5c5-432d-aa0f-5def243e6fc3.jpg?rdr=true"
     }
   ],
-  "extractionStatus": "panels-only"
+  "extractionStatus": "complete"
 }
