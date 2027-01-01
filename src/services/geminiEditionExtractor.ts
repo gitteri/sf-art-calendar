@@ -115,8 +115,15 @@ interface RawGeminiExtraction {
   publisherFooter?: string;
 }
 
-function buildExtractionPrompt(page: ParsedCampaignPage): string {
+function buildExtractionPrompt(page: ParsedCampaignPage, recitationSafe = false): string {
   const validCategories = Array.from(VALID_CATEGORIES).join(', ');
+  const writeupRule = recitationSafe
+    ? `2. Summarize Joshua's editorial commentary in concise, original prose (1-2 paragraphs per pick) preserving all factual details (artists, venues, dates, themes, exhibitions). Do NOT transcribe poems, lyrics, or long prose verbatim.`
+    : `2. Transcribe Joshua's writing accurately verbatim into clean paragraphs (no OCR artifacts, no hyphenation artifacts, fix obvious line-wrap breaks only).`;
+  const epigraphRule = recitationSafe
+    ? `7. Set epigraph to null and pullQuote to null (do not reproduce poems or literary quotes). Summarize the introEssay in 1-2 concise original paragraphs, and extract any special guide sections (like Holiday Pop-Ups Guide, Markets Guide, etc.) into guides[].`
+    : `7. Extract the opening poem/quote epigraph (lines[] + attribution) if present, the introEssay paragraphs, and any special guide sections (like Holiday Pop-Ups Guide, Markets Guide, etc.) into guides[].`;
+
   return `You are transcribing an issue of "THE SCENEST" (a weekly Santa Fe, NM art & gallery newsletter by Joshua Rose / Rose Media) from its ordered InDesign graphic panels.
 
 Metadata from email header:
@@ -127,12 +134,12 @@ Metadata from email header:
 
 Rules:
 1. Preserve EXACT newsletter order for featuredPicks and guide items.
-2. Transcribe Joshua's writing accurately verbatim into clean paragraphs (no OCR artifacts, no hyphenation artifacts, fix obvious line-wrap breaks only).
+${writeupRule}
 3. Skip Rose Media advertisements, "advertise in The Scenest" banners, social media follow banners, and Constant Contact footers.
-4. For each featured pick, extract its ribbon banner left/right text, venue, street address (if shown), exhibition/event title, human-readable displayDate, ISO startDate/endDate (UTC ISO string when a specific date is known; otherwise null), categories chosen ONLY from [${validCategories}], writeup paragraphs, and pullQuote (if present).
+4. For each featured pick, extract its ribbon banner left/right text, venue, street address (if shown), exhibition/event title, human-readable displayDate, ISO startDate/endDate (UTC ISO string when a specific date is known; otherwise null), categories chosen ONLY from [${validCategories}], writeup paragraphs, and pullQuote (${recitationSafe ? 'null' : 'if present'}).
 5. Use imagePanelIndex (0-based integer from the panel markers) pointing to the artwork/photo panel best representing that pick (or null if none). Prefer panels showing artwork rather than dense text-only blocks.
 6. Use linkPanelIndex (0-based integer) pointing to a panel whose provided linkUrl matches that pick/guide item (or null if none). Do NOT invent URLs.
-7. Extract the opening poem/quote epigraph (lines[] + attribution) if present, the introEssay paragraphs, and any special guide sections (like Holiday Pop-Ups Guide, Markets Guide, etc.) into guides[].
+${epigraphRule}
 8. Return STRICT JSON only (no markdown fences) matching this shape:
 {
   "issueNumber": number,
@@ -231,17 +238,19 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
   let res: any;
   let lastErr: any;
   let parsed: RawGeminiExtraction | undefined;
+  let recitationSafe = false;
   for (let i = 0; i < modelsToTry.length; i++) {
     const model = modelsToTry[i];
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
     for (let attempt = 1; attempt <= 2; attempt++) {
       try {
+        parts[0] = { text: buildExtractionPrompt(page, recitationSafe) };
         res = await axios.post(
           endpoint,
           {
             contents: [{ role: 'user', parts }],
             generationConfig: {
-              temperature: attempt === 1 ? 0.1 : 0,
+              temperature: recitationSafe ? 0.3 : attempt === 1 ? 0.1 : 0,
               responseMimeType: 'application/json'
             }
           },
@@ -250,12 +259,23 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
             headers: { 'Content-Type': 'application/json' }
           }
         );
-        const rawText = res.data?.candidates?.[0]?.content?.parts
+        const candidate = res.data?.candidates?.[0];
+        const finishReason = candidate?.finishReason;
+        const blockReason = res.data?.promptFeedback?.blockReason;
+        const rawText = candidate?.content?.parts
           ?.map((p: any) => p.text || '')
           .join('')
           .trim();
         if (!rawText) {
-          throw new Error('Gemini returned an empty response');
+          if (finishReason === 'RECITATION') {
+            recitationSafe = true;
+          }
+          const detail = finishReason
+            ? `finishReason: ${finishReason}`
+            : blockReason
+              ? `blockReason: ${blockReason}`
+              : 'no candidate text';
+          throw new Error(`Gemini returned an empty response (${detail})`);
         }
         const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
         parsed = JSON.parse(cleaned) as RawGeminiExtraction;
@@ -269,7 +289,8 @@ export async function extractEditionWithGemini(page: ParsedCampaignPage, edition
         if (!retryable) throw err;
         const delayMs = isJsonError ? 1500 : attempt === 1 ? 4000 : 8000;
         const reason = status ? `HTTP ${status}` : err.message;
-        console.warn(`[Gemini Extractor] ${model} attempt ${attempt} failed (${reason}); ${attempt < 2 ? `retrying in ${delayMs / 1000}s...` : 'trying fallback model...'}`);
+        const modeNote = recitationSafe && /RECITATION/i.test(reason) ? ' — switching to recitation-safe summary mode' : '';
+        console.warn(`[Gemini Extractor] ${model} attempt ${attempt} failed (${reason}${modeNote}); ${attempt < 2 ? `retrying in ${delayMs / 1000}s...` : 'trying fallback model...'}`);
         await new Promise(resolve => setTimeout(resolve, delayMs));
       }
     }
