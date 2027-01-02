@@ -1,26 +1,26 @@
 {
   "meta": {
-    "updatedAt": "2027-01-01T20:56:00.307Z",
-    "totalEvents": 399,
-    "featuredMatches": 10,
+    "updatedAt": "2027-01-02T18:59:04.171Z",
+    "totalEvents": 394,
+    "featuredMatches": 9,
     "latestEditionNumber": 56,
     "latestEditionSlug": "no-56-2",
     "sourceCounts": {
-      "Santa Fe Reporter": 185,
-      "Santa Fe New Mexican": 324,
+      "Santa Fe Reporter": 181,
+      "Santa Fe New Mexican": 322,
       "Southwest Contemporary": 5,
-      "The Scenest": 10
+      "The Scenest": 9
     }
   },
   "events": [
     {
-      "id": "sfreporter-20475169-2027-01-01",
+      "id": "sfreporter-20475169-2027-01-02",
       "title": "Sara Genn: How to Build a Sky",
       "venue": "SITE Santa Fe",
       "address": "1606 Paseo de Peralta",
       "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
       "hasTime": true,
       "allDay": false,
       "isOngoing": true,
@@ -61,18 +61,18 @@
       "scenestRibbonLeft": "SITE SANTA FE",
       "scenestWriteup": "It’s no secret—or at least I hope it’s no secret—that the Site Santa Fe opening receptions are by far the best openings in town, and they typically happen three times a year. You are in luck, as a very good one is set to take place this Friday from 5 to 8 p.m. and includes music by DJ Luz Skylarker, food by Zahra Santa Fe and drinks by Santa Fe Spirits. A list of the top three contemporary New Mexico artists of all time would include Georgia O’Keeffe, Agnes Martin and Larry Bell. Bell began his career in 1959, and his earliest works consisted of abstract, monochrome paintings on paper and shaped canvases. In 1963, Bell began exploring the passage of light through cube sculptures. Bell first came to Taos in 1972 for his show at the Dennis Hopper Works of Art Gallery, as the actor was one of his earliest patrons. He ended up staying in Taos (\"It was quiet. You could really control your distractions,” he said in a recent interview). Later, his studio would be home to “the tank,” a high-vacuum thermal evaporator he uses to give his glass sculptures tinted, filmlike surfaces that are reflective yet translucent.\n\nThis current exhibition opening at Site is titled Improvisations and spans forty years of his “two- and three- dimensional practice, featuring glass sculptures— from tabletop constructions to large, freestanding installations— and wall-mounted works in various media.” This exhibition originated at neighboring Phoenix Art Museum – an institution really doing some beautiful things these days, including the recent exhibition of Indigenous art curated by our own Tony Abeyta–, then traveled to San Antonio before ending right here in the state where Bell has lived for the last fifty plus years.\n\nTwo other exhibitions also open this Friday and they are How to Build a Sky by Sara Genn and Closed Forever by Sayre Gomez. Gomez is a Los Angeles-based artist and this exhibition presents a selection of large-scale paintings and sculptures from his last five years. His work focuses on the urban landscape and the decline of capitalism.\n\n\"Gomez considers how hope and disappointment intertwine with the everyday. His work maps a terrain where the poetic and the political continually resurface in the most ordinary scenes: the strip mall, the convenience store, the storefront window,” Site tells us.\n\n“Everything is unique, but barely,” Gomez tells us. His work focuses on the everyday life of Los Angeles— strip malls, junkyards, parking lots, empty buildings, commercial signs, and eternal construction sites and this is often contrasted against the idealized views of Los Angeles with its mountains, sunsets and supposed Hollywood charm.",
       "scenestQuote": "GOMEZ CONSIDERS HOW HOPE AND DISAPPOINTMENT INTERTWINE WITH THE EVERYDAY. HIS WORK MAPS A TERRAIN WHERE THE POETIC AND THE POLITICAL CONTINUALLY RESURFACE IN THE MOST ORDINARY SCENES: THE STRIP MALL, THE CONVENIENCE STORE, THE STOREFRONT WINDOW,",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
       "runEndDate": "2027-02-15T00:00:00.000Z",
-      "occurrenceCount": 39
+      "occurrenceCount": 38
     },
     {
-      "id": "sfreporter-20667559-2027-01-01",
+      "id": "sfreporter-20667559-2027-01-02",
       "title": "Rabbett Before Horses Strickland",
       "venue": "EVOKE Contemporary",
       "address": "550 S. Guadalupe St.",
       "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
       "hasTime": true,
       "allDay": false,
       "isOngoing": true,
@@ -113,18 +113,18 @@
       "scenestRibbonRight": "CONTEMPORARY",
       "scenestWriteup": "Evoke Contemporary is one of my all-time favorite galleries in Santa Fe and they have such a beautiful cache of artists they represent, including my personal favorite, Kent Williams. They are now also getting into the contemporary Indigenous art circle with a new exhibition featuring the work of Rabbett Before Horses Strickland. Strickland is self taught and has no formal art training. In his work, he retells the stories of Nanabozhoo, an Ojibwe trickster and co-creator figure.\n\nAccording to the gallery, Strickland was also inspired by the paintings of Peter Paul Rubens and Botticelli, mainly through their depictions of Greek and Roman mythological figures. He uses those classical influences to feature the origin stories of the Anishinaabe and his work includes depictions of spirits such as Glchi Manidoo, Nokomis, Winona and Nanabozhoo, all of whom appear to the artist in his dreams.",
       "scenestQuote": "STRICKLAND REINTERPRETS NANABOZHOO'S STORIES ACROSS LARGE-SCALE CANVASES, TREATING THEM ALMOST AS HISTORY RATHER THAN FOLKLORE. FORMER TWEED MUSEUM OF ART DIRECTOR KEN BLOOM HAS OBSERVED THAT STRICKLAND IDENTIFIES WITH NANABOZHO AND FILTERS THE MYTHS THROUGH HIS OWN POLITICS, PERCEPTIONS AND SENSE OF SPIRITUALITY.",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
       "runEndDate": "2027-01-24T00:00:00.000Z",
-      "occurrenceCount": 20
+      "occurrenceCount": 19
     },
     {
-      "id": "sfreporter-20545020-2027-01-01",
+      "id": "sfreporter-20545020-2027-01-02",
       "title": "LOUISA McELWAIN: A Dance to the Tempo of the Evolving Day",
       "venue": "EVOKE Contemporary",
       "address": "550 S. Guadalupe St.",
       "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
       "hasTime": true,
       "allDay": false,
       "isOngoing": true,
@@ -165,1148 +165,9 @@
       "scenestRibbonRight": "CONTEMPORARY",
       "scenestWriteup": "Around 2009, I interviewed Louisa McElwain while I was the Editor of Western Art Collector. She was a beautiful painter as we know, wonderfully talented but, towards the end of her life, a tortured soul. During the interview, she said to me, \"The world needs beauty as much as it needs air, for beauty is the evidence of good, of our true nature and divine grace.\" Unfortunately, McElwain left this world way too soon but Evoke Contemporary in the Railyard represents her estate and unveils newly consigned work from time to time.\n\nMcElwain's influence on landscape painting in New Mexico can still be seen in the work of many artists of the region. I remember her telling me how she would tape her painting tool, a masonry trowel, to long sticks and thrash away at the canvas to create the expressionist style she is now so known for.\n\n\"McElwain's deep understanding and connectedness to the southwest landscape gave birth to an emotional relationship that, when turned into paint strokes, became the visual voice of the land,\" says Katherine Erickson, owner of Evoke. \"Louisa's paintings capture the raw, elemental rhythms of the outdoors.\"",
       "scenestQuote": "The awe I feel for the magnificent and the mysterious manifestations of creation is the compelling force in my work.",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
       "runEndDate": "2027-03-20T23:00:00.000Z",
-      "occurrenceCount": 68
-    },
-    {
-      "id": "sfreporter-20585079-2027-01-01",
-      "title": "Elias Rivera, Portraits of Profound Dignity",
-      "venue": "LewAllen Galleries",
-      "address": "1613 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T01:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new exhibition of work by Elias Rivera (1937–2019), which stands as a monumental testament to the intrinsic nobility, dignity and quiet endurance of the human spirit.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eOuoNWhl8EilI6rcogxFIQ.large.jpg",
-      "listingUrl": "https://lewallengalleries.com/elias-riveras-portraits-of-profound-dignity-exhibition-spotlight?utm_source=Klaviyo&utm_medium=email&utm_campaign=Elias%20Rivera%3A%20Portraits%20of%20Profound%20Dignity%20Reminder%20%282026-12-04%29&_kx=C1RMjnOBYwX6CLdlgc2GgUj8RD5t_QsauuZ9NBuGxIA.SgVRPt",
-      "sources": [
-        "The Scenest",
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "The Scenest",
-          "url": "#archive/no-52"
-        },
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/elias-rivera-portraits-of-profound-dignity/20585079"
-        }
-      ],
-      "venueUrl": "https://lewallengalleries.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "featuredInScenest": true,
-      "scenestEditionNumber": 52,
-      "scenestEditionSlug": "no-52",
-      "scenestRibbonLeft": "LEW ALLEN GALLERIES",
-      "scenestWriteup": "LewAllen Galleries in the Railyard presents a stunning collection of paintings and drawings by the late Elias Rivera, representing the artist's estate. After moving from the Bronx to Santa Fe in 1982, Rivera traded a largely monochromatic palette for brilliant color, drawing inspiration from his travels through Mexico, Guatemala, and Peru to produce rich portraits and figurative works.\n\nFeaturing important works such as Steps of Labor and Tarahumara, the exhibition highlights Rivera's unique ability to find universal humanity and profound familiarity within diverse cultural traditions."
-    },
-    {
-      "id": "sfreporter-20591526-2027-01-01",
-      "title": "New Devotional Art by Nicolas Otero",
-      "venue": "Blue Rain Gallery",
-      "address": "544 S. Guadalupe Street",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new exhibition featuring devotional retablos and bultos by Nicolas Otero.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dPBQHD0NqkK_bBEdwv6Wtg.large.jpg",
-      "listingUrl": "https://blueraingallery.com/event/new-devotional-art",
-      "sources": [
-        "The Scenest",
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "The Scenest",
-          "url": "#archive/no-55"
-        },
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/new-devotional-art-by-nicolas-otero/20591526"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/new-devotional-art-by-nicolas-otero/20591526"
-        }
-      ],
-      "venueUrl": "https://blueraingallery.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Feb 25",
-      "featuredInScenest": true,
-      "scenestEditionNumber": 35,
-      "scenestEditionSlug": "no-35",
-      "scenestRibbonLeft": "Blue Rain",
-      "scenestRibbonRight": "Gallery",
-      "scenestWriteup": "Three stars of New Mexico's Spanish Colonial art scene—Victor Goler, Nicolas Otero, and Andrew Montoya—come together at Blue Rain Gallery. Goler unites centuries-old devotional traditions with a contemporary vision, infusing meticulous traditional woodcarving with subtle humor and master craftsmanship.\n\nNicolas Otero, renowned for both santos and intricate altar screens, shares small and large-scale santos alongside a special carving of the Virgin Mary, utilizing mid-nineteenth-century inspired designs and natural pigments.",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-02-26T00:00:00.000Z",
-      "occurrenceCount": 48
-    },
-    {
-      "id": "sfreporter-20474922-2027-01-01",
-      "title": "Ron Kingswood: In a Silent Way",
-      "venue": "LewAllen Galleries",
-      "address": "1613 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T01:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "New work by the Ecological Modernist whose striking new exhibition promises to be an immersive experience that reaches back into his ornithology background; through Jan. 9, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/O_5GOzulK06sxn8lBmD-tw.large.jpg",
-      "listingUrl": "https://lewallengalleries.com/ron-kingswood---in-a-silent-way",
-      "sources": [
-        "The Scenest",
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "The Scenest",
-          "url": "#archive/no-51"
-        },
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/ron-kingswood-in-a-silent-way/20474922"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/ron-kingswood-in-a-silent-way/20474922"
-        }
-      ],
-      "venueUrl": "https://lewallengalleries.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 9",
-      "featuredInScenest": true,
-      "scenestEditionNumber": 51,
-      "scenestEditionSlug": "no-51",
-      "scenestRibbonLeft": "LEW ALLEN GALLERIES",
-      "scenestWriteup": "I love a good wildlife painting. And one of the best and most prolific wildlife artists working today is Canadian-born Ron Kingswood, whose newest exhibition In A Silent Way, opens this Friday at Lew Allen Galleries in the Railyard. Kingswood has been at it for forty years and is known for his paintings which place animals in their natural habitats. Kingswood brings a lifelong obsession with the natural world to these paintings, which transcend mere representation and fall more in lines with Modernism and abstraction.. This is partially due to an eight-year period in his career, when Kingswood delved into pure abstraction. But, it also comes from his careful and thoughtful observation of the natural world and his focus on the feelings that come from spending time closely observing the habits and movements of birds and mammals.\n\nKingswood holds degrees in bird ecology and ornithology from the University of Western Ontario. However, he has evolved from this scientific approach to the genre and now favors a more personal and contemporary approach.\n\n\"Through these delicate spatial relations and partial disclosures of habitat, In A Silent Way establishes a deeply meditative space for viewers,\" says the gallery. \"The paintings quietly address contemporary questions of ecological change and human encroachment, reflecting what anthropologist Anna Tsing calls an 'art of noticing.' Kingwood himself writes \"One can paint it truthfully without replicating it.\"",
-      "scenestQuote": "I WANT TO SORT OF INSTILL THAT BEAUTY OF NATURE, THAT BEAUTY OF COLOR, THAT BEAUTY OF THE NATURAL WORLD,\" SAYS KINGSWOOD. \"THERE IS ONE CONSTANT THREAD THAT HAS PERSISTED THROUGHOUT MY WORK AND THAT IS NATURE ITSELF. THESE VISIONS OF THE LANDSCAPE HAVE ONLY TO BE UNEARTHED BY WANDERING AND ROAMING FAMILIAR REFUGES.",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-10T01:00:00.000Z",
-      "occurrenceCount": 8
-    },
-    {
-      "id": "sfreporter-20475247-2027-01-01",
-      "title": "Sayre Gomez: Closed Forever",
-      "venue": "SITE Santa Fe",
-      "address": "1606 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Museum",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A selection of large-scale paintings and sculptures from the past five years of the LA-based artist's work is on display, working across both airbrushed canvases and finely detailed three-dimensional works. The artist considers how hope and disappointment intertwine with the everyday; through Jan. 11.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fWMkCNINPkacjulsGECyRQ.large.jpg",
-      "sources": [
-        "The Scenest",
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "The Scenest",
-          "url": "#archive/no-47"
-        },
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/sayre-gomez-closed-forever/20475247"
-        }
-      ],
-      "venueUrl": "https://www.sitesantafe.org",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 11",
-      "featuredInScenest": true,
-      "scenestEditionNumber": 47,
-      "scenestEditionSlug": "no-47",
-      "scenestRibbonLeft": "SITE SANTA FE",
-      "scenestWriteup": "It’s no secret—or at least I hope it’s no secret—that the Site Santa Fe opening receptions are by far the best openings in town, and they typically happen three times a year. You are in luck, as a very good one is set to take place this Friday from 5 to 8 p.m. and includes music by DJ Luz Skylarker, food by Zahra Santa Fe and drinks by Santa Fe Spirits. A list of the top three contemporary New Mexico artists of all time would include Georgia O’Keeffe, Agnes Martin and Larry Bell. Bell began his career in 1959, and his earliest works consisted of abstract, monochrome paintings on paper and shaped canvases. In 1963, Bell began exploring the passage of light through cube sculptures. Bell first came to Taos in 1972 for his show at the Dennis Hopper Works of Art Gallery, as the actor was one of his earliest patrons. He ended up staying in Taos (\"It was quiet. You could really control your distractions,” he said in a recent interview). Later, his studio would be home to “the tank,” a high-vacuum thermal evaporator he uses to give his glass sculptures tinted, filmlike surfaces that are reflective yet translucent.\n\nThis current exhibition opening at Site is titled Improvisations and spans forty years of his “two- and three- dimensional practice, featuring glass sculptures— from tabletop constructions to large, freestanding installations— and wall-mounted works in various media.” This exhibition originated at neighboring Phoenix Art Museum – an institution really doing some beautiful things these days, including the recent exhibition of Indigenous art curated by our own Tony Abeyta–, then traveled to San Antonio before ending right here in the state where Bell has lived for the last fifty plus years.\n\nTwo other exhibitions also open this Friday and they are How to Build a Sky by Sara Genn and Closed Forever by Sayre Gomez. Gomez is a Los Angeles-based artist and this exhibition presents a selection of large-scale paintings and sculptures from his last five years. His work focuses on the urban landscape and the decline of capitalism.\n\n\"Gomez considers how hope and disappointment intertwine with the everyday. His work maps a terrain where the poetic and the political continually resurface in the most ordinary scenes: the strip mall, the convenience store, the storefront window,” Site tells us.\n\n“Everything is unique, but barely,” Gomez tells us. His work focuses on the everyday life of Los Angeles— strip malls, junkyards, parking lots, empty buildings, commercial signs, and eternal construction sites and this is often contrasted against the idealized views of Los Angeles with its mountains, sunsets and supposed Hollywood charm.",
-      "scenestQuote": "GOMEZ CONSIDERS HOW HOPE AND DISAPPOINTMENT INTERTWINE WITH THE EVERYDAY. HIS WORK MAPS A TERRAIN WHERE THE POETIC AND THE POLITICAL CONTINUALLY RESURFACE IN THE MOST ORDINARY SCENES: THE STRIP MALL, THE CONVENIENCE STORE, THE STOREFRONT WINDOW,",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-12T00:00:00.000Z",
-      "occurrenceCount": 10
-    },
-    {
-      "id": "sfreporter-20476101-2027-01-02",
-      "title": "Larry Bell: Improvisations",
-      "venue": "SITE Santa Fe",
-      "address": "1606 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-02T05:00:00.000Z",
-      "endDate": "2027-01-03T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Museum",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "The new exhibition spans 40 years of the artist's two- and three-dimensional practice, featuring glass sculptures, tabletops, freestanding installations and wall-mounted works in various media; through Jan. 10.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6fEKpI1lzUyekW9ru3mAkg.large.jpg",
-      "sources": [
-        "The Scenest",
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "The Scenest",
-          "url": "#archive/no-51"
-        },
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/larry-bell-improvisations/20476101"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/larry-bell-improvisations/20476101"
-        }
-      ],
-      "venueUrl": "https://www.sitesantafe.org",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 11",
-      "featuredInScenest": true,
-      "scenestEditionNumber": 47,
-      "scenestEditionSlug": "no-47",
-      "scenestRibbonLeft": "SITE SANTA FE",
-      "scenestWriteup": "It’s no secret—or at least I hope it’s no secret—that the Site Santa Fe opening receptions are by far the best openings in town, and they typically happen three times a year. You are in luck, as a very good one is set to take place this Friday from 5 to 8 p.m. and includes music by DJ Luz Skylarker, food by Zahra Santa Fe and drinks by Santa Fe Spirits. A list of the top three contemporary New Mexico artists of all time would include Georgia O’Keeffe, Agnes Martin and Larry Bell. Bell began his career in 1959, and his earliest works consisted of abstract, monochrome paintings on paper and shaped canvases. In 1963, Bell began exploring the passage of light through cube sculptures. Bell first came to Taos in 1972 for his show at the Dennis Hopper Works of Art Gallery, as the actor was one of his earliest patrons. He ended up staying in Taos (\"It was quiet. You could really control your distractions,” he said in a recent interview). Later, his studio would be home to “the tank,” a high-vacuum thermal evaporator he uses to give his glass sculptures tinted, filmlike surfaces that are reflective yet translucent.\n\nThis current exhibition opening at Site is titled Improvisations and spans forty years of his “two- and three- dimensional practice, featuring glass sculptures— from tabletop constructions to large, freestanding installations— and wall-mounted works in various media.” This exhibition originated at neighboring Phoenix Art Museum – an institution really doing some beautiful things these days, including the recent exhibition of Indigenous art curated by our own Tony Abeyta–, then traveled to San Antonio before ending right here in the state where Bell has lived for the last fifty plus years.\n\nTwo other exhibitions also open this Friday and they are How to Build a Sky by Sara Genn and Closed Forever by Sayre Gomez. Gomez is a Los Angeles-based artist and this exhibition presents a selection of large-scale paintings and sculptures from his last five years. His work focuses on the urban landscape and the decline of capitalism.\n\n\"Gomez considers how hope and disappointment intertwine with the everyday. His work maps a terrain where the poetic and the political continually resurface in the most ordinary scenes: the strip mall, the convenience store, the storefront window,” Site tells us.\n\n“Everything is unique, but barely,” Gomez tells us. His work focuses on the everyday life of Los Angeles— strip malls, junkyards, parking lots, empty buildings, commercial signs, and eternal construction sites and this is often contrasted against the idealized views of Los Angeles with its mountains, sunsets and supposed Hollywood charm.",
-      "scenestQuote": "GOMEZ CONSIDERS HOW HOPE AND DISAPPOINTMENT INTERTWINE WITH THE EVERYDAY. HIS WORK MAPS A TERRAIN WHERE THE POETIC AND THE POLITICAL CONTINUALLY RESURFACE IN THE MOST ORDINARY SCENES: THE STRIP MALL, THE CONVENIENCE STORE, THE STOREFRONT WINDOW,",
-      "runStartDate": "2027-01-02T05:00:00.000Z",
-      "runEndDate": "2027-01-12T05:00:00.000Z",
-      "occurrenceCount": 9
-    },
-    {
-      "id": "sfreporter-20661923-2027-01-02",
-      "title": "Darkness Photography Exhibition",
-      "venue": "Dusk Gallery",
-      "address": "129 W. San Francisco Street",
-      "city": "Santa Fe",
-      "startDate": "2027-01-02T00:00:00.000Z",
-      "endDate": "2027-01-02T02:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Opening / Reception",
-        "Museum",
-        "Photography",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "You’re invited to the opening reception of DARKNESS at Dusk Gallery.\n\nExperience photographs that live in low light, in the quiet spaces between heartbeats—images that know the weight of an unlit room. The exhibition brings together portraits of the unseen, landscapes from the hour before dawn, still life's of the barely visible, and quiet reckonings with the void.\n\nWhen: Friday, January 1 | 5:00 PM – 7:00 PM\n\nWhere: Dusk Gallery, 129 W. San Francisco Street, Santa Fe, NM\n\nAdmission: Free | Open to the public\n\nGather with fellow art lovers and Santa Fe’s creative community for an evening of art and conversation. Light refreshments will be served. We look forward to welcoming you.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/I4U8n9AH-UqEywmcp3RVEA.large.jpg",
-      "listingUrl": "https://duskphotogallery.com/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/darkness-photography-exhibition/20661923"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/darkness-photography-exhibition/20661923"
-        }
-      ],
-      "venueUrl": "https://www.duskgallerysantafe.com",
-      "neighborhood": "Plaza & Downtown"
-    },
-    {
-      "id": "sfreporter-20829463-2027-01-01",
-      "title": "What Remains, Changes\" & \"Dreaming Varanasi",
-      "venue": "Pasqual's Gallery",
-      "address": "103 East Water Street",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T07:00:00.000Z",
-      "hasTime": false,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Exhibition"
-      ],
-      "isFree": false,
-      "description": "The photographic work of husband and wife JoAnn Carney and William Drake will be exhibited together at Pasqual's Gallery.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/947a5bba-fc81-4393-b73a-6bf93a8cbd47.large.png",
-      "listingUrl": "https://www.santafe.org/event/what-remains-changes-%26-dreaming-varanasi/18833/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/what-remains-changes-dreaming-varanasi/20829463"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/what-remains-changes-dreaming-varanasi/20829463"
-        }
-      ],
-      "neighborhood": "Plaza & Downtown"
-    },
-    {
-      "id": "sfreporter-17482791-2027-01-01",
-      "title": "3D Succulent Workshop",
-      "venue": "TLC Stained Glass",
-      "address": "1730 Camino Carlos Rey #100",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Workshop"
-      ],
-      "priceText": "$250",
-      "isFree": false,
-      "description": "Where else can one create a unique 3D glass succulent to take home the same day? Dozens of types of art glass are available to break, shape and apply into a finished ornament. This is a one-time, two-hour workshop appropriate for guests 12 and older. Absolute novices are welcome.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ljgLZgnZm0qTHoZSkArz9A.large.jpg",
-      "listingUrl": "https://tlcstainedglass.com/3d-succulent-workshop/",
-      "ticketUrl": "https://tlcstainedglass.com/3d-succulent-workshop/",
-      "sources": [
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/3d-succulent-workshop/17482791"
-        }
-      ],
-      "neighborhood": "Around Santa Fe"
-    },
-    {
-      "id": "sfreporter-20434596-2027-01-01",
-      "title": "Extended Visions",
-      "venue": "ViVO Contemporary",
-      "address": "725 Canyon Road",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A group exhibition featuring works by Norma Alonzo, Ilse Bolle, Barrie Brown, Nina Glaser, Warren Keating, Tracy King, Ann Laser, Gary Oakley and Laurinda Stockwell. The multi-artist exhibition engages viewers with vibrant colors, textured surfaces, and innovative contemporary expression; through Jan. 19, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/_4YMMc5GEEWpolg0lE_cmg.large.jpg",
-      "listingUrl": "https://vivocontemporary.com/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/extended-visions/20434596"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/extended-visions/20434596"
-        }
-      ],
-      "venueUrl": "https://www.vivocontemporary.com",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Jan 19",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-20T00:00:00.000Z",
-      "occurrenceCount": 19
-    },
-    {
-      "id": "sfreporter-20616367-2027-01-01",
-      "title": "WINTER CRUSH - A Group Exhibition",
-      "venue": "Charlotte Jackson Fine Art",
-      "address": "554 South Guadalupe St.",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Drawing & Painting",
-        "Mixed Media & Fiber",
-        "Exhibition",
-        "Sculpture & Ceramics"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new group exhibition at a Santa Fe gallery, showcasing contemporary works in various mediums. Open through January 11.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/NPadSSQxnUmCbvyqILSK0Q.large.jpg",
-      "listingUrl": "https://www.charlottejackson.com/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/winter-crush-a-group-exhibition/20616367"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/winter-crush-a-group-exhibition/20616367"
-        }
-      ],
-      "venueUrl": "https://www.charlottejackson.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 9",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-09T17:00:00.000Z",
-      "occurrenceCount": 7
-    },
-    {
-      "id": "sfreporter-20586575-2027-01-01",
-      "title": "First Tongue: Bek Duir and R. Melinda Hoffman",
-      "venue": "Zane Bennett Contemporary Art",
-      "address": "435 South Guadalupe Street",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Artists Bek Duir (they/them) and R. Melinda Hoffman (she/her) present *First Tongue*, a relational art installation that uses contact sheets, analog black-and-white photography, and digital video to explore selfhood and community building. Together, the artists bring their distinct practices into a shared exploration of autonomy, communication, and the generative potential of collaboration. Inspired by Hoffman’s longstanding interest in the narrative potential of contact sheets, the exhibition reimagines the photographic grid as a visual poem. The atmospheric, veiled, and dreamlike images—shaped by an unexpected darkroom accident—embrace imperfection as a visual metaphor for communication in an increasingly polarized world. \n\nGrounding the exhibition is Hoffman’s photographic documentation of Duir communicating in their first language, American Sign Language (ASL). Rooted in Duir’s personal journey of identity, family, rupture, and self-discovery, the process-based collaborative work transcends autobiography to consider the complexities of being heard, seen, and understood. More than a documentary record, this exhibition posits that resilience can be built by sharing self-affirming creative expression with those around us.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oiYmXoWwe0-1tHL4j7Cx6A.large.jpg",
-      "listingUrl": "https://zanebennettgallery.com/exhibitions/70-first-tongue-bek-duir-and-r.-melinda-hoffman/overview/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/first-tongue-bek-duir-and-r-melinda-hoffman/20586575"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/exhibition-first-tongue-bek-duir-and-r-melinda-hoffman/20586575"
-        }
-      ],
-      "venueUrl": "https://zanebennettgallery.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 30",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-31T00:00:00.000Z",
-      "occurrenceCount": 22
-    },
-    {
-      "id": "sfreporter-20430102-2027-01-01",
-      "title": "MARTIN FERREYRA: EXUVIA",
-      "venue": "Hecho a Mano",
-      "address": "129 W. Palace Ave",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new solo show for the Argentine artist revolvings around the psychological concept of masks and their ability to both hide and reveal different aspects of humanity; through Jan. 3.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/MP9D7aEfwE-c58g6JAzFIA.large.jpg",
-      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-martin-ferreyra-exuvia",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/martin-ferreyra-exuvia/20430102"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/martin-ferreyra-exuvia/20430102"
-        }
-      ],
-      "venueUrl": "https://hechoamano.org",
-      "neighborhood": "Plaza & Downtown",
-      "displayDate": "On view · Through Jan 3",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-04T00:00:00.000Z",
-      "occurrenceCount": 3
-    },
-    {
-      "id": "sfreporter-20476918-2027-01-01",
-      "title": "Regalos",
-      "venue": "Hecho a Mano",
-      "address": "129 W. Palace Ave",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "The annual celebration of New Mexico artists returns. Each piece is 12 x 12 inches an opportunity to bring home something original during these holidays; through Jan. 3.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tw1p03qqEEa9jMRvEhhY7w.large.jpg",
-      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-regalos-12-x-12",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/regalos/20476918"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/regalos/20476918"
-        }
-      ],
-      "venueUrl": "https://hechoamano.org",
-      "neighborhood": "Plaza & Downtown",
-      "displayDate": "On view · Through Jan 3",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-04T00:00:00.000Z",
-      "occurrenceCount": 3
-    },
-    {
-      "id": "sfreporter-20591540-2027-01-01",
-      "title": "A Guide to Finding the Horizon",
-      "venue": "K Contemporary",
-      "address": "203 Canyon Road",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new exhibition of painting, film photography and collaborative works by Nina Tichava and Jason Lockwood, an ode to the New Mexican and Southwestern landscape; through Feb, 5, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/XmREpFZXvkafARc2eKSCgA.large.jpg",
-      "listingUrl": "https://kaycontemporaryart.com/exhibitions",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/a-guide-to-finding-the-horizon/20591540"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/a-guide-to-finding-the-horizon/20591540"
-        }
-      ],
-      "venueUrl": "https://kcontemporaryart.com",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Feb 5",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-02-06T00:00:00.000Z",
-      "occurrenceCount": 31
-    },
-    {
-      "id": "sfreporter-20378727-2027-01-01",
-      "title": "Jack Roth: The Vital Diversity of Black",
-      "venue": "LewAllen Galleries",
-      "address": "1613 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T01:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Museum-quality exhibition of work by Jack Roth (1927–2004), exploring black, Color Field painting, Abstract Expressionism, mathematical precision and abstraction; through Jan. 2, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b7b131ca-6a0c-40eb-930a-fcdc9d35d183.large.png",
-      "listingUrl": "https://www.lewallengalleries.com/",
-      "sources": [
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/jack-roth-the-vital-diversity-of-black/20378727"
-        }
-      ],
-      "venueUrl": "https://lewallengalleries.com",
-      "neighborhood": "Railyard & Guadalupe"
-    },
-    {
-      "id": "sfreporter-20435543-2027-01-01",
-      "title": "ALFRED EISENSTAEDT \"The important thing is not the camera but the eye\"",
-      "venue": "Monroe Gallery of Photography",
-      "address": "112 Don Gaspar Avenue",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Photography",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Exhibition celebrates career and life of legendary photographer Alfred Eisenstaedt (1898-1995) and begins a year of special exhibits commemorating Monroe Gallery’s 25 years in Santa Fe.\n\nThe exhibition of more than 40 photographs features numerous classic images, several little-known gems, and never-before-exhibited photographs that are sure to surprise and intrigue.\n\nOpen with a public reception on Friday, November 27 from 5 - 7.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/NZYxqTz_CkqBbOG8pjEKnQ.large.jpg",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/alfred-eisenstaedt-the-important-thing-is-not-the-camera-but-the-eye/20435543"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/alfred-eisenstaedt-the-important-thing-is-not-the-camera-but-the-eye/20435543"
-        }
-      ],
-      "venueUrl": "https://www.monroegallery.com",
-      "neighborhood": "Plaza & Downtown",
-      "displayDate": "On view · Through Jan 31",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-02-01T00:00:00.000Z",
-      "occurrenceCount": 27
-    },
-    {
-      "id": "sfreporter-19433889-2027-01-01",
-      "title": "Print Focus: Gemini G.E.L.",
-      "venue": "Zane Bennett Contemporary Art",
-      "address": "435 S. Guadalupe St",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Drawing & Painting",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new exhibition featuring prints by artists John Baldessari, Jasper Johns, Robert Rauschenberg, Susan Rothenberg, and Richard Serra honors the indelible mark Gemini G.E.L. has made on fine art printmaking and celebrate its commitment to innovation and “focus on the discoveries of the future.”",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aUTCQTXc6E6kKDpI2xLqIQ.large.jpg",
-      "listingUrl": "https://zanebennettgallery.com/exhibitions/69-print-focus-gemini-g.e.l./overview/",
-      "sources": [
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/print-focus-gemini-g-e-l/19433889"
-        }
-      ],
-      "venueUrl": "https://zanebennettgallery.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 16",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-17T00:00:00.000Z",
-      "occurrenceCount": 12
-    },
-    {
-      "id": "sfreporter-20373324-2027-01-01",
-      "title": "Holiday Small Works Showcase",
-      "venue": "McLarry Fine Art",
-      "address": "225 Canyon Rd",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Happy Holidays from McLarry Fine Art! Join us on November 20th through the new year for our annual Holiday Small Works Showcase. Our family of over 30 artists have painted and sculpted small to provide easily gift-able pieces. Held in our grand main room, the salon style feature is sure to have something you or your loved ones will love!\n\nImage: Placita Afternoon by Donna Clair, 11 x 14 inches, Oil on Canvas",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/B3QSnLwZ7Eil7UmIiGXs6Q.large.jpg",
-      "listingUrl": "https://mclarryfineart.com/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/holiday-small-works-showcase/20373324"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/holiday-small-works-showcase/20373324"
-        }
-      ],
-      "venueUrl": "https://www.mclarryfineart.com",
-      "neighborhood": "Canyon Road"
-    },
-    {
-      "id": "sfreporter-19888370-2027-01-01",
-      "title": "Capitol Collective: Jorge Otero-Pailos",
-      "venue": "Zane Bennett Contemporary Art",
-      "address": "435 S. Guadalupe St",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Opening during Constitution Week, artist, architect, and experimental preservationist Jorge Otero-Pailos's Capitol Collective reimagines the architectural plan as a painterly and generative medium. The exhibition brings together works based on the United States Capitol, the artist’s various residences, and the former U.S. Embassy in Oslo to explore the dynamic between architecture, belonging, collective memory, and identity. Moving between the intimate scale of home and the civic scale of the Capitol and embassy, Otero-Pailos reveals architectural plans as evolving records of lived experience, power, memory, and possibility. Extending his pioneering practice of experimental preservation into painting, Capitol Collective considers how the spaces we inhabit and the histories we choose to preserve are continually transformed by those who occupy, remember, and reimagine them.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Zx-tszwMiEKe5oMqrt6rDg.large.jpg",
-      "listingUrl": "https://zanebennettgallery.com/exhibitions/59-capitol-collective-jorge-otero-pailos/overview/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/capitol-collective-jorge-otero-pailos/19888370"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/capitol-collective-jorge-otero-pailos/19888370"
-        }
-      ],
-      "venueUrl": "https://zanebennettgallery.com",
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Jan 9",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-01-10T00:00:00.000Z",
-      "occurrenceCount": 7
-    },
-    {
-      "id": "sfreporter-19386305-2027-01-01",
-      "title": "Deconstructing Landscape",
-      "venue": "Thoma Collection",
-      "address": "540 S Guadalupe St",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T17:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition",
-        "Museum"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Drawn from the Carl and Marilynn Thoma Foundation collection, *Deconstructing Landscape* features artists who offer unique interpretations of the traditional picturesque landscape across a variety of genres. At a time when our ecosystem is under threat from increasingly fearsome forces, it is especially poignant to see nature through the lens of artistic expression.\n\nLandscape-based art is a vital theme in the Thoma Foundation’s collection, reflecting the Thomas’ deep-rooted connection to the land. From Carl’s upbringing as a third-generation cattle rancher in the Oklahoma panhandle to the couple’s continued stewardship of their New Mexico ranch and Oregon vineyard, the natural world is central to their story.\n\nFeatured artists include Terry Adkins, Refik Anadol, Larry Bell, Edward Burtynsky, Judy Chicago, DRIFT, Spencer Finch, Dan Flavin, Guillermo Galindo, John Gerrard, Allison Janae Hamilton, Yael Kanarek, Ellsworth Kelly, Rafael Lozano-Hemmer, Helen Lundeberg, Richard Misrach, Quayola, Michal Rovner, Fritz Scholder, Muzae Sesay, David Benjamin Sherry, Yinka Shonibare, Elias Sime, Jennifer Steinkamp, Penelope Umbrico, Woody Vasulka, Will Wilson, and Marina Zurkow.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pZJw3YyJQE2bIJ4DuOrjRQ.large.jpg",
-      "listingUrl": "https://thomacollection.org/deconstructing-landscape/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/deconstructing-landscape/19386305"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/deconstructing-landscape/19386305"
-        }
-      ],
-      "neighborhood": "Railyard & Guadalupe",
-      "displayDate": "On view · Through Mar 27",
-      "runStartDate": "2027-01-01T17:00:00.000Z",
-      "runEndDate": "2027-03-27T23:00:00.000Z",
-      "occurrenceCount": 62
-    },
-    {
-      "id": "sfreporter-20465544-2027-01-01",
-      "title": "Susan Burnstine: Afterglow",
-      "venue": "Obscura Gallery",
-      "address": "225 Delgado St.",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T18:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A solo photographic exhibition by Susan Burnstine, who uses homemade cameras and lenses to photograph vistas across the country, then prints the images on vellum over gold; through Jan. 16.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6IrPG6JEVkqO0ccjVqIOeQ.large.jpg",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/susan-burnstine-afterglow/20465544"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/susan-burnstine-afterglow/20465544"
-        }
-      ],
-      "venueUrl": "https://www.obscuragallery.net",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Jan 16",
-      "runStartDate": "2027-01-01T18:00:00.000Z",
-      "runEndDate": "2027-01-17T00:00:00.000Z",
-      "occurrenceCount": 12
-    },
-    {
-      "id": "sfreporter-20439798-2027-01-01",
-      "title": "QUIVER: Vision Beyond Fear",
-      "venue": "Webster Collection and W Department",
-      "address": "54½ Lincoln Avenue",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T18:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "A new installation by Cochiti Pueblo artist and designer Virgil Ortiz, who works across ceramics, couture, photography, video, performance, and design. Through Feb. 28.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/vSQ_Ex1-3kWVPbQh-FxEwQ.large.jpg",
-      "listingUrl": "https://webstersantafe.com/fine-art/exhibition/virgil-ortiz-quiver-vision-beyond-fear/",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/quiver-vision-beyond-fear/20439798"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/quiver-vision-beyond-fear/20439798"
-        }
-      ],
-      "neighborhood": "Plaza & Downtown",
-      "displayDate": "On view · Through Feb 27",
-      "runStartDate": "2027-01-01T18:00:00.000Z",
-      "runEndDate": "2027-02-28T00:00:00.000Z",
-      "occurrenceCount": 58
-    },
-    {
-      "id": "sfreporter-20434581-2027-01-01",
-      "title": "Paul Shapiro - Southwest by Northwest",
-      "venue": "New Concept Gallery",
-      "address": "610A Canyon Road",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T19:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition",
-        "Photography"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Splitting his time between Santa Fe, New Mexico and Washington state's Whidbey Island, the photography artist feels a deep connection to the wild beauty of these distinctly different locales, seeing the commonalities in their ancient and enduring characters; ; through Jan. 3, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dkzc7g3sy0yraOREk7vPXw.large.jpg",
-      "listingUrl": "http://www.newconceptgallery.com",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/paul-shapiro-southwest-by-northwest/20434581"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/paul-shapiro-southwest-by-northwest/20434581"
-        }
-      ],
-      "venueUrl": "https://www.newconceptgallery.com",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Jan 15",
-      "runStartDate": "2027-01-01T19:00:00.000Z",
-      "runEndDate": "2027-01-16T00:00:00.000Z",
-      "occurrenceCount": 13
-    },
-    {
-      "id": "sfreporter-20434625-2027-01-01",
-      "title": "Julia Roberts - Sueños de Colores",
-      "venue": "New Concept Gallery",
-      "address": "610A Canyon Road",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T19:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "The exhibit will showcase an assortment of southwestern settings that, while informed by real locations, largely exist only in the local artist's dreams; through Sunday, Jan. 3, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/s6V7AgfDrUm27h4VM56nwQ.large.jpg",
-      "listingUrl": "http://www.newconceptgallery.com",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/julia-roberts-suenos-de-colores/20434625"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/julia-roberts-suenos-de-colores/20434625"
-        }
-      ],
-      "venueUrl": "https://www.newconceptgallery.com",
-      "neighborhood": "Canyon Road",
-      "displayDate": "On view · Through Jan 3",
-      "runStartDate": "2027-01-01T19:00:00.000Z",
-      "runEndDate": "2027-01-04T00:00:00.000Z",
-      "occurrenceCount": 3
-    },
-    {
-      "id": "sfnewmexican-13613242-2027-01-01",
-      "title": "MYO Stained Glass Honeycomb",
-      "venue": "TLC Stained Glass",
-      "address": "1730 Camino Carlos Rey #100",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T19:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Exhibition"
-      ],
-      "priceText": "$75",
-      "isFree": false,
-      "description": "Choose from 4000 kinds of art glass and learn how to foil and solder the pieces together into a finished piece to take home!",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cKyTHFx_hESiQtm4E6ap9g.large.jpg",
-      "listingUrl": "https://tlcstainedglass.com/stained-glass-honeycomb-workshop/",
-      "ticketUrl": "https://tlcstainedglass.com/stained-glass-honeycomb-workshop/",
-      "sources": [
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/myo-stained-glass-honeycomb/13613242"
-        }
-      ],
-      "neighborhood": "Around Santa Fe",
-      "displayDate": "On view · Through Jan 18",
-      "runStartDate": "2027-01-01T19:00:00.000Z",
-      "runEndDate": "2027-01-18T19:00:00.000Z",
-      "occurrenceCount": 18
-    },
-    {
-      "id": "sfnewmexican-16049079-2027-01-01",
-      "title": "Glass Panel Workshop",
-      "venue": "TLC Stained Glass",
-      "address": "1730 Camino Carlos Rey #100",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T20:00:00.000Z",
-      "endDate": "2027-01-02T00:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Talk / Tour",
-        "Workshop"
-      ],
-      "priceText": "$900",
-      "isFree": false,
-      "description": "THE WORKSHOP:\n\nThis experience invites participants to create simple, colorful leaded stained glass panels.\n\nYou’ll get to choose a design to create, select from dozens of types of art glass, then learn how to break, shape, and utilize century’s-old techniques bind the glass pieces together into a finished panel. (And yes, you can take it on a plane.)\n\nTHE DEETS:\n\nNovices are welcome!\n\nThis workshop happens over the course of 2 afternoons.\n\nAppropriate for ages 16 and up.\n\nPlease plan to wear closed-toed shoes, bring your readers (if you need them), and be prepared to stand on padded flooring for the duration of the workshop. We'll take a break half-way through.\n\nADA accessible.\n\nAsk about our BIPOC and local's discounts!\n\nWe can typically schedule for another day of the week, if given advance notice.\n\nNEED TO CANCEL/RESCHEDULE?\n\nWe're always happy to assist with rescheduling when needed, provided 48hrs notice. Full refund available for any cancellation given at least 72hrs notice.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fTbTRqZSXEeM1WI2zS3crw.large.jpg",
-      "listingUrl": "https://tlcstainedglass.com/trad-leaded-panel-workshop/",
-      "ticketUrl": "https://tlcstainedglass.com/trad-leaded-panel-workshop/",
-      "sources": [
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/glass-panel-workshop/16049079"
-        }
-      ],
-      "neighborhood": "Around Santa Fe"
-    },
-    {
-      "id": "sfnewmexican-17485427-2027-01-01",
-      "title": "3D Hummingbird Workshop",
-      "venue": "TLC Stained Glass",
-      "address": "1730 Camino Carlos Rey #100",
-      "city": "Santa Fe",
-      "startDate": "2027-01-01T20:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Workshop"
-      ],
-      "isFree": false,
-      "description": "Create a unique 3D stained glass hummingbird to take home the same day!\n\nYou’ll get to choose from dozens of types of art glass, then learn how to break, shape, and utilize century’s-old techniques developed by Tiffany and others to bind the glass pieces together into a finished ornament.\n\nThis is a one-time ~2 hour-long workshop.\n\nAppropriate for 12 and up.\n\nAbsolute novices are welcome!\n\nWeekday times available on request",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cjxEph4xhk2EzA9hXkbWYg.large.jpg",
-      "listingUrl": "https://tlcstainedglass.com/3dhumm/",
-      "ticketUrl": "https://tlcstainedglass.com/3dhumm/",
-      "sources": [
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/3d-hummingbird-workshop/17485427"
-        }
-      ],
-      "neighborhood": "Around Santa Fe"
-    },
-    {
-      "id": "sfreporter-20041148-2027-01-02",
-      "title": "First Friday Throwdown",
-      "venue": "Paseo Pottery",
-      "address": "1273 Calle de Commercio",
-      "city": "Santa Fe",
-      "startDate": "2027-01-02T00:00:00.000Z",
-      "endDate": "2027-01-02T03:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Sculpture & Ceramics",
-        "Exhibition"
-      ],
-      "priceText": "$25",
-      "isFree": false,
-      "description": "The first Friday of every month from 5-8 PM Paseo Pottery hosts a Pottery Throw Down to celebrate our local non-profit organizations. Each month we will invite a local non-profit and proceeds from the event are donated to them as our way of saying THANKS for the important work they do in Santa Fe. There will be live pottery demos, libations, music, and a chance for newbies to try their hand at the wheel with the help of our volunteers. Grab a friend, and come play in the mud with us! Cost: $25/person.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7CYBdCJzpDVk6qZKIyiMuQdg.large.jpg",
-      "listingUrl": "https://paseopottery.as.me/THROWDOWN",
-      "sources": [
-        "Santa Fe Reporter",
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/first-friday-throwdown/20041148"
-        },
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/first-friday-throwdown/20041148"
-        }
-      ],
-      "venueUrl": "https://paseopottery.com",
-      "neighborhood": "Midtown & Siler"
-    },
-    {
-      "id": "sfnewmexican-19907997-2027-01-02",
-      "title": "Phasmagorica Experience",
-      "venue": "Phasmagorica Chapter House",
-      "address": "Museum Hill",
-      "city": "Santa Fe",
-      "startDate": "2027-01-02T02:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": true,
-      "categories": [
-        "Mixed Media & Fiber",
-        "Exhibition"
-      ],
-      "priceText": "$125",
-      "isFree": false,
-      "description": "**A paranormal experiment where you become the medium.**\n\n*As featured in Forbes and the Los Angeles Times*\n\nInside a converted church in Santa Fe, Phasmagorica is a séance reimagined as art: an exploration of the unseen through sound, ritual and collective intent.\n\nFollow a curving passage into an opulent Salon, where the Archivist's collection traces the history of the séance and paramusicology: sound and frequency as a conduit to the supernatural.\n\nTest your clairvoyance. Attune. Then enter the Chamber, shaped by sacred geometry, spectral light and immersive sound, where the tools of spirit communication are placed in your hands.\n\nGuests report synchronicities, phenomena and encounters we cannot explain.\n\nAfter the experiment, return to the Salon for revelry, refreshments and the inevitable comparison of experience.\n\nEsoteric and social. Unexpectedly, wildly fun.\n\n*\"Neither trickery nor spook show, Phasmagorica is instead a guided tour into realms of wonder and magic. It's completely unique, an awakening of the senses, and maybe even transformative.\"*— Lisa Morton, séance historian and author of *Calling the Spirits*\n\n**Belief optional. Experience inevitable.**\n\nThursday - Sunday · 90 minutes · 13 guests per seating · Adults onlyphasmagorica.com",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/o60HIT7l50iNC3giA5t5yg.large.jpg",
-      "listingUrl": "https://www.phasmagorica.com/",
-      "ticketUrl": "https://www.phasmagorica.com/",
-      "sources": [
-        "Santa Fe New Mexican"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe New Mexican",
-          "url": "https://www.santafenewmexican.com/calendar/#!/details/phasmagorica-experience/19907997"
-        }
-      ],
-      "neighborhood": "Museum Hill",
-      "displayDate": "On view · Through Apr 30",
-      "runStartDate": "2027-01-02T02:00:00.000Z",
-      "runEndDate": "2027-05-01T01:00:00.000Z",
-      "occurrenceCount": 69
+      "occurrenceCount": 67
     },
     {
       "id": "sfreporter-20585079-2027-01-02",
@@ -1350,6 +211,205 @@
       "scenestWriteup": "LewAllen Galleries in the Railyard presents a stunning collection of paintings and drawings by the late Elias Rivera, representing the artist's estate. After moving from the Bronx to Santa Fe in 1982, Rivera traded a largely monochromatic palette for brilliant color, drawing inspiration from his travels through Mexico, Guatemala, and Peru to produce rich portraits and figurative works.\n\nFeaturing important works such as Steps of Labor and Tarahumara, the exhibition highlights Rivera's unique ability to find universal humanity and profound familiarity within diverse cultural traditions."
     },
     {
+      "id": "sfreporter-20591526-2027-01-02",
+      "title": "New Devotional Art by Nicolas Otero",
+      "venue": "Blue Rain Gallery",
+      "address": "544 S. Guadalupe Street",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new exhibition featuring devotional retablos and bultos by Nicolas Otero.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dPBQHD0NqkK_bBEdwv6Wtg.large.jpg",
+      "listingUrl": "https://blueraingallery.com/event/new-devotional-art",
+      "sources": [
+        "The Scenest",
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "The Scenest",
+          "url": "#archive/no-55"
+        },
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/new-devotional-art-by-nicolas-otero/20591526"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/new-devotional-art-by-nicolas-otero/20591526"
+        }
+      ],
+      "venueUrl": "https://blueraingallery.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Feb 25",
+      "featuredInScenest": true,
+      "scenestEditionNumber": 35,
+      "scenestEditionSlug": "no-35",
+      "scenestRibbonLeft": "Blue Rain",
+      "scenestRibbonRight": "Gallery",
+      "scenestWriteup": "Three stars of New Mexico's Spanish Colonial art scene—Victor Goler, Nicolas Otero, and Andrew Montoya—come together at Blue Rain Gallery. Goler unites centuries-old devotional traditions with a contemporary vision, infusing meticulous traditional woodcarving with subtle humor and master craftsmanship.\n\nNicolas Otero, renowned for both santos and intricate altar screens, shares small and large-scale santos alongside a special carving of the Virgin Mary, utilizing mid-nineteenth-century inspired designs and natural pigments.",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-02-26T00:00:00.000Z",
+      "occurrenceCount": 47
+    },
+    {
+      "id": "sfreporter-20474922-2027-01-02",
+      "title": "Ron Kingswood: In a Silent Way",
+      "venue": "LewAllen Galleries",
+      "address": "1613 Paseo de Peralta",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T01:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "New work by the Ecological Modernist whose striking new exhibition promises to be an immersive experience that reaches back into his ornithology background; through Jan. 9, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/O_5GOzulK06sxn8lBmD-tw.large.jpg",
+      "listingUrl": "https://lewallengalleries.com/ron-kingswood---in-a-silent-way",
+      "sources": [
+        "The Scenest",
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "The Scenest",
+          "url": "#archive/no-51"
+        },
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/ron-kingswood-in-a-silent-way/20474922"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/ron-kingswood-in-a-silent-way/20474922"
+        }
+      ],
+      "venueUrl": "https://lewallengalleries.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 9",
+      "featuredInScenest": true,
+      "scenestEditionNumber": 51,
+      "scenestEditionSlug": "no-51",
+      "scenestRibbonLeft": "LEW ALLEN GALLERIES",
+      "scenestWriteup": "I love a good wildlife painting. And one of the best and most prolific wildlife artists working today is Canadian-born Ron Kingswood, whose newest exhibition In A Silent Way, opens this Friday at Lew Allen Galleries in the Railyard. Kingswood has been at it for forty years and is known for his paintings which place animals in their natural habitats. Kingswood brings a lifelong obsession with the natural world to these paintings, which transcend mere representation and fall more in lines with Modernism and abstraction.. This is partially due to an eight-year period in his career, when Kingswood delved into pure abstraction. But, it also comes from his careful and thoughtful observation of the natural world and his focus on the feelings that come from spending time closely observing the habits and movements of birds and mammals.\n\nKingswood holds degrees in bird ecology and ornithology from the University of Western Ontario. However, he has evolved from this scientific approach to the genre and now favors a more personal and contemporary approach.\n\n\"Through these delicate spatial relations and partial disclosures of habitat, In A Silent Way establishes a deeply meditative space for viewers,\" says the gallery. \"The paintings quietly address contemporary questions of ecological change and human encroachment, reflecting what anthropologist Anna Tsing calls an 'art of noticing.' Kingwood himself writes \"One can paint it truthfully without replicating it.\"",
+      "scenestQuote": "I WANT TO SORT OF INSTILL THAT BEAUTY OF NATURE, THAT BEAUTY OF COLOR, THAT BEAUTY OF THE NATURAL WORLD,\" SAYS KINGSWOOD. \"THERE IS ONE CONSTANT THREAD THAT HAS PERSISTED THROUGHOUT MY WORK AND THAT IS NATURE ITSELF. THESE VISIONS OF THE LANDSCAPE HAVE ONLY TO BE UNEARTHED BY WANDERING AND ROAMING FAMILIAR REFUGES.",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-10T01:00:00.000Z",
+      "occurrenceCount": 7
+    },
+    {
+      "id": "sfreporter-20475247-2027-01-02",
+      "title": "Sayre Gomez: Closed Forever",
+      "venue": "SITE Santa Fe",
+      "address": "1606 Paseo de Peralta",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Museum",
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A selection of large-scale paintings and sculptures from the past five years of the LA-based artist's work is on display, working across both airbrushed canvases and finely detailed three-dimensional works. The artist considers how hope and disappointment intertwine with the everyday; through Jan. 11.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fWMkCNINPkacjulsGECyRQ.large.jpg",
+      "sources": [
+        "The Scenest",
+        "Santa Fe Reporter"
+      ],
+      "sourceLinks": [
+        {
+          "source": "The Scenest",
+          "url": "#archive/no-47"
+        },
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/sayre-gomez-closed-forever/20475247"
+        }
+      ],
+      "venueUrl": "https://www.sitesantafe.org",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 11",
+      "featuredInScenest": true,
+      "scenestEditionNumber": 47,
+      "scenestEditionSlug": "no-47",
+      "scenestRibbonLeft": "SITE SANTA FE",
+      "scenestWriteup": "It’s no secret—or at least I hope it’s no secret—that the Site Santa Fe opening receptions are by far the best openings in town, and they typically happen three times a year. You are in luck, as a very good one is set to take place this Friday from 5 to 8 p.m. and includes music by DJ Luz Skylarker, food by Zahra Santa Fe and drinks by Santa Fe Spirits. A list of the top three contemporary New Mexico artists of all time would include Georgia O’Keeffe, Agnes Martin and Larry Bell. Bell began his career in 1959, and his earliest works consisted of abstract, monochrome paintings on paper and shaped canvases. In 1963, Bell began exploring the passage of light through cube sculptures. Bell first came to Taos in 1972 for his show at the Dennis Hopper Works of Art Gallery, as the actor was one of his earliest patrons. He ended up staying in Taos (\"It was quiet. You could really control your distractions,” he said in a recent interview). Later, his studio would be home to “the tank,” a high-vacuum thermal evaporator he uses to give his glass sculptures tinted, filmlike surfaces that are reflective yet translucent.\n\nThis current exhibition opening at Site is titled Improvisations and spans forty years of his “two- and three- dimensional practice, featuring glass sculptures— from tabletop constructions to large, freestanding installations— and wall-mounted works in various media.” This exhibition originated at neighboring Phoenix Art Museum – an institution really doing some beautiful things these days, including the recent exhibition of Indigenous art curated by our own Tony Abeyta–, then traveled to San Antonio before ending right here in the state where Bell has lived for the last fifty plus years.\n\nTwo other exhibitions also open this Friday and they are How to Build a Sky by Sara Genn and Closed Forever by Sayre Gomez. Gomez is a Los Angeles-based artist and this exhibition presents a selection of large-scale paintings and sculptures from his last five years. His work focuses on the urban landscape and the decline of capitalism.\n\n\"Gomez considers how hope and disappointment intertwine with the everyday. His work maps a terrain where the poetic and the political continually resurface in the most ordinary scenes: the strip mall, the convenience store, the storefront window,” Site tells us.\n\n“Everything is unique, but barely,” Gomez tells us. His work focuses on the everyday life of Los Angeles— strip malls, junkyards, parking lots, empty buildings, commercial signs, and eternal construction sites and this is often contrasted against the idealized views of Los Angeles with its mountains, sunsets and supposed Hollywood charm.",
+      "scenestQuote": "GOMEZ CONSIDERS HOW HOPE AND DISAPPOINTMENT INTERTWINE WITH THE EVERYDAY. HIS WORK MAPS A TERRAIN WHERE THE POETIC AND THE POLITICAL CONTINUALLY RESURFACE IN THE MOST ORDINARY SCENES: THE STRIP MALL, THE CONVENIENCE STORE, THE STOREFRONT WINDOW,",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-12T00:00:00.000Z",
+      "occurrenceCount": 9
+    },
+    {
+      "id": "sfreporter-20476101-2027-01-03",
+      "title": "Larry Bell: Improvisations",
+      "venue": "SITE Santa Fe",
+      "address": "1606 Paseo de Peralta",
+      "city": "Santa Fe",
+      "startDate": "2027-01-03T05:00:00.000Z",
+      "endDate": "2027-01-04T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Museum",
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The new exhibition spans 40 years of the artist's two- and three-dimensional practice, featuring glass sculptures, tabletops, freestanding installations and wall-mounted works in various media; through Jan. 10.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6fEKpI1lzUyekW9ru3mAkg.large.jpg",
+      "sources": [
+        "The Scenest",
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "The Scenest",
+          "url": "#archive/no-51"
+        },
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/larry-bell-improvisations/20476101"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/larry-bell-improvisations/20476101"
+        }
+      ],
+      "venueUrl": "https://www.sitesantafe.org",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 11",
+      "featuredInScenest": true,
+      "scenestEditionNumber": 47,
+      "scenestEditionSlug": "no-47",
+      "scenestRibbonLeft": "SITE SANTA FE",
+      "scenestWriteup": "It’s no secret—or at least I hope it’s no secret—that the Site Santa Fe opening receptions are by far the best openings in town, and they typically happen three times a year. You are in luck, as a very good one is set to take place this Friday from 5 to 8 p.m. and includes music by DJ Luz Skylarker, food by Zahra Santa Fe and drinks by Santa Fe Spirits. A list of the top three contemporary New Mexico artists of all time would include Georgia O’Keeffe, Agnes Martin and Larry Bell. Bell began his career in 1959, and his earliest works consisted of abstract, monochrome paintings on paper and shaped canvases. In 1963, Bell began exploring the passage of light through cube sculptures. Bell first came to Taos in 1972 for his show at the Dennis Hopper Works of Art Gallery, as the actor was one of his earliest patrons. He ended up staying in Taos (\"It was quiet. You could really control your distractions,” he said in a recent interview). Later, his studio would be home to “the tank,” a high-vacuum thermal evaporator he uses to give his glass sculptures tinted, filmlike surfaces that are reflective yet translucent.\n\nThis current exhibition opening at Site is titled Improvisations and spans forty years of his “two- and three- dimensional practice, featuring glass sculptures— from tabletop constructions to large, freestanding installations— and wall-mounted works in various media.” This exhibition originated at neighboring Phoenix Art Museum – an institution really doing some beautiful things these days, including the recent exhibition of Indigenous art curated by our own Tony Abeyta–, then traveled to San Antonio before ending right here in the state where Bell has lived for the last fifty plus years.\n\nTwo other exhibitions also open this Friday and they are How to Build a Sky by Sara Genn and Closed Forever by Sayre Gomez. Gomez is a Los Angeles-based artist and this exhibition presents a selection of large-scale paintings and sculptures from his last five years. His work focuses on the urban landscape and the decline of capitalism.\n\n\"Gomez considers how hope and disappointment intertwine with the everyday. His work maps a terrain where the poetic and the political continually resurface in the most ordinary scenes: the strip mall, the convenience store, the storefront window,” Site tells us.\n\n“Everything is unique, but barely,” Gomez tells us. His work focuses on the everyday life of Los Angeles— strip malls, junkyards, parking lots, empty buildings, commercial signs, and eternal construction sites and this is often contrasted against the idealized views of Los Angeles with its mountains, sunsets and supposed Hollywood charm.",
+      "scenestQuote": "GOMEZ CONSIDERS HOW HOPE AND DISAPPOINTMENT INTERTWINE WITH THE EVERYDAY. HIS WORK MAPS A TERRAIN WHERE THE POETIC AND THE POLITICAL CONTINUALLY RESURFACE IN THE MOST ORDINARY SCENES: THE STRIP MALL, THE CONVENIENCE STORE, THE STOREFRONT WINDOW,",
+      "runStartDate": "2027-01-03T05:00:00.000Z",
+      "runEndDate": "2027-01-12T05:00:00.000Z",
+      "occurrenceCount": 8
+    },
+    {
       "id": "sfreporter-17482791-2027-01-02",
       "title": "3D Succulent Workshop",
       "venue": "TLC Stained Glass",
@@ -1384,37 +444,6 @@
         }
       ],
       "neighborhood": "Around Santa Fe"
-    },
-    {
-      "id": "sfreporter-20378727-2027-01-02",
-      "title": "Jack Roth: The Vital Diversity of Black",
-      "venue": "LewAllen Galleries",
-      "address": "1613 Paseo de Peralta",
-      "city": "Santa Fe",
-      "startDate": "2027-01-02T17:00:00.000Z",
-      "endDate": "2027-01-03T01:00:00.000Z",
-      "hasTime": true,
-      "allDay": false,
-      "isOngoing": false,
-      "categories": [
-        "Exhibition"
-      ],
-      "priceText": "Free",
-      "isFree": true,
-      "description": "Museum-quality exhibition of work by Jack Roth (1927–2004), exploring black, Color Field painting, Abstract Expressionism, mathematical precision and abstraction; through Jan. 2, 2027.",
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b7b131ca-6a0c-40eb-930a-fcdc9d35d183.large.png",
-      "listingUrl": "https://www.lewallengalleries.com/",
-      "sources": [
-        "Santa Fe Reporter"
-      ],
-      "sourceLinks": [
-        {
-          "source": "Santa Fe Reporter",
-          "url": "https://sfreporter.com/calendar#!/details/jack-roth-the-vital-diversity-of-black/20378727"
-        }
-      ],
-      "venueUrl": "https://lewallengalleries.com",
-      "neighborhood": "Railyard & Guadalupe"
     },
     {
       "id": "sfreporter-20717311-2027-01-02",
@@ -1452,6 +481,428 @@
         }
       ],
       "neighborhood": "Plaza & Downtown"
+    },
+    {
+      "id": "sfreporter-20434596-2027-01-02",
+      "title": "Extended Visions",
+      "venue": "ViVO Contemporary",
+      "address": "725 Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A group exhibition featuring works by Norma Alonzo, Ilse Bolle, Barrie Brown, Nina Glaser, Warren Keating, Tracy King, Ann Laser, Gary Oakley and Laurinda Stockwell. The multi-artist exhibition engages viewers with vibrant colors, textured surfaces, and innovative contemporary expression; through Jan. 19, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/_4YMMc5GEEWpolg0lE_cmg.large.jpg",
+      "listingUrl": "https://vivocontemporary.com/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/extended-visions/20434596"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/extended-visions/20434596"
+        }
+      ],
+      "venueUrl": "https://www.vivocontemporary.com",
+      "neighborhood": "Canyon Road",
+      "displayDate": "On view · Through Jan 19",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-20T00:00:00.000Z",
+      "occurrenceCount": 18
+    },
+    {
+      "id": "sfreporter-20616367-2027-01-02",
+      "title": "WINTER CRUSH - A Group Exhibition",
+      "venue": "Charlotte Jackson Fine Art",
+      "address": "554 South Guadalupe St.",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Drawing & Painting",
+        "Mixed Media & Fiber",
+        "Exhibition",
+        "Sculpture & Ceramics"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new group exhibition at a Santa Fe gallery, showcasing contemporary works in various mediums. Open through January 11.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/NPadSSQxnUmCbvyqILSK0Q.large.jpg",
+      "listingUrl": "https://www.charlottejackson.com/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/winter-crush-a-group-exhibition/20616367"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/winter-crush-a-group-exhibition/20616367"
+        }
+      ],
+      "venueUrl": "https://www.charlottejackson.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 9",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-09T17:00:00.000Z",
+      "occurrenceCount": 6
+    },
+    {
+      "id": "sfreporter-20586575-2027-01-02",
+      "title": "First Tongue: Bek Duir and R. Melinda Hoffman",
+      "venue": "Zane Bennett Contemporary Art",
+      "address": "435 South Guadalupe Street",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Mixed Media & Fiber",
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Artists Bek Duir (they/them) and R. Melinda Hoffman (she/her) present *First Tongue*, a relational art installation that uses contact sheets, analog black-and-white photography, and digital video to explore selfhood and community building. Together, the artists bring their distinct practices into a shared exploration of autonomy, communication, and the generative potential of collaboration. Inspired by Hoffman’s longstanding interest in the narrative potential of contact sheets, the exhibition reimagines the photographic grid as a visual poem. The atmospheric, veiled, and dreamlike images—shaped by an unexpected darkroom accident—embrace imperfection as a visual metaphor for communication in an increasingly polarized world. \n\nGrounding the exhibition is Hoffman’s photographic documentation of Duir communicating in their first language, American Sign Language (ASL). Rooted in Duir’s personal journey of identity, family, rupture, and self-discovery, the process-based collaborative work transcends autobiography to consider the complexities of being heard, seen, and understood. More than a documentary record, this exhibition posits that resilience can be built by sharing self-affirming creative expression with those around us.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oiYmXoWwe0-1tHL4j7Cx6A.large.jpg",
+      "listingUrl": "https://zanebennettgallery.com/exhibitions/70-first-tongue-bek-duir-and-r.-melinda-hoffman/overview/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/first-tongue-bek-duir-and-r-melinda-hoffman/20586575"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/exhibition-first-tongue-bek-duir-and-r-melinda-hoffman/20586575"
+        }
+      ],
+      "venueUrl": "https://zanebennettgallery.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 30",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-31T00:00:00.000Z",
+      "occurrenceCount": 21
+    },
+    {
+      "id": "sfreporter-20476918-2027-01-02",
+      "title": "Regalos",
+      "venue": "Hecho a Mano",
+      "address": "129 W. Palace Ave",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The annual celebration of New Mexico artists returns. Each piece is 12 x 12 inches an opportunity to bring home something original during these holidays; through Jan. 3.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tw1p03qqEEa9jMRvEhhY7w.large.jpg",
+      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-regalos-12-x-12",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/regalos/20476918"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/regalos/20476918"
+        }
+      ],
+      "venueUrl": "https://hechoamano.org",
+      "neighborhood": "Plaza & Downtown"
+    },
+    {
+      "id": "sfreporter-20430102-2027-01-02",
+      "title": "MARTIN FERREYRA: EXUVIA",
+      "venue": "Hecho a Mano",
+      "address": "129 W. Palace Ave",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new solo show for the Argentine artist revolvings around the psychological concept of masks and their ability to both hide and reveal different aspects of humanity; through Jan. 3.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/MP9D7aEfwE-c58g6JAzFIA.large.jpg",
+      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-martin-ferreyra-exuvia",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/martin-ferreyra-exuvia/20430102"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/martin-ferreyra-exuvia/20430102"
+        }
+      ],
+      "venueUrl": "https://hechoamano.org",
+      "neighborhood": "Plaza & Downtown"
+    },
+    {
+      "id": "sfreporter-20591540-2027-01-02",
+      "title": "A Guide to Finding the Horizon",
+      "venue": "K Contemporary",
+      "address": "203 Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new exhibition of painting, film photography and collaborative works by Nina Tichava and Jason Lockwood, an ode to the New Mexican and Southwestern landscape; through Feb, 5, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/XmREpFZXvkafARc2eKSCgA.large.jpg",
+      "listingUrl": "https://kaycontemporaryart.com/exhibitions",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/a-guide-to-finding-the-horizon/20591540"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/a-guide-to-finding-the-horizon/20591540"
+        }
+      ],
+      "venueUrl": "https://kcontemporaryart.com",
+      "neighborhood": "Canyon Road",
+      "displayDate": "On view · Through Feb 5",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-02-06T00:00:00.000Z",
+      "occurrenceCount": 30
+    },
+    {
+      "id": "sfreporter-20378727-2027-01-02",
+      "title": "Jack Roth: The Vital Diversity of Black",
+      "venue": "LewAllen Galleries",
+      "address": "1613 Paseo de Peralta",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T01:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Museum-quality exhibition of work by Jack Roth (1927–2004), exploring black, Color Field painting, Abstract Expressionism, mathematical precision and abstraction; through Jan. 2, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b7b131ca-6a0c-40eb-930a-fcdc9d35d183.large.png",
+      "listingUrl": "https://www.lewallengalleries.com/",
+      "sources": [
+        "Santa Fe Reporter"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/jack-roth-the-vital-diversity-of-black/20378727"
+        }
+      ],
+      "venueUrl": "https://lewallengalleries.com",
+      "neighborhood": "Railyard & Guadalupe"
+    },
+    {
+      "id": "sfreporter-20435543-2027-01-02",
+      "title": "ALFRED EISENSTAEDT \"The important thing is not the camera but the eye\"",
+      "venue": "Monroe Gallery of Photography",
+      "address": "112 Don Gaspar Avenue",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Photography",
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Exhibition celebrates career and life of legendary photographer Alfred Eisenstaedt (1898-1995) and begins a year of special exhibits commemorating Monroe Gallery’s 25 years in Santa Fe.\n\nThe exhibition of more than 40 photographs features numerous classic images, several little-known gems, and never-before-exhibited photographs that are sure to surprise and intrigue.\n\nOpen with a public reception on Friday, November 27 from 5 - 7.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/NZYxqTz_CkqBbOG8pjEKnQ.large.jpg",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/alfred-eisenstaedt-the-important-thing-is-not-the-camera-but-the-eye/20435543"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/alfred-eisenstaedt-the-important-thing-is-not-the-camera-but-the-eye/20435543"
+        }
+      ],
+      "venueUrl": "https://www.monroegallery.com",
+      "neighborhood": "Plaza & Downtown",
+      "displayDate": "On view · Through Jan 31",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-02-01T00:00:00.000Z",
+      "occurrenceCount": 26
+    },
+    {
+      "id": "sfreporter-19433889-2027-01-02",
+      "title": "Print Focus: Gemini G.E.L.",
+      "venue": "Zane Bennett Contemporary Art",
+      "address": "435 S. Guadalupe St",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Drawing & Painting",
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new exhibition featuring prints by artists John Baldessari, Jasper Johns, Robert Rauschenberg, Susan Rothenberg, and Richard Serra honors the indelible mark Gemini G.E.L. has made on fine art printmaking and celebrate its commitment to innovation and “focus on the discoveries of the future.”",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aUTCQTXc6E6kKDpI2xLqIQ.large.jpg",
+      "listingUrl": "https://zanebennettgallery.com/exhibitions/69-print-focus-gemini-g.e.l./overview/",
+      "sources": [
+        "Santa Fe Reporter"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/print-focus-gemini-g-e-l/19433889"
+        }
+      ],
+      "venueUrl": "https://zanebennettgallery.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 16",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-17T00:00:00.000Z",
+      "occurrenceCount": 11
+    },
+    {
+      "id": "sfreporter-19888370-2027-01-02",
+      "title": "Capitol Collective: Jorge Otero-Pailos",
+      "venue": "Zane Bennett Contemporary Art",
+      "address": "435 S. Guadalupe St",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Opening during Constitution Week, artist, architect, and experimental preservationist Jorge Otero-Pailos's Capitol Collective reimagines the architectural plan as a painterly and generative medium. The exhibition brings together works based on the United States Capitol, the artist’s various residences, and the former U.S. Embassy in Oslo to explore the dynamic between architecture, belonging, collective memory, and identity. Moving between the intimate scale of home and the civic scale of the Capitol and embassy, Otero-Pailos reveals architectural plans as evolving records of lived experience, power, memory, and possibility. Extending his pioneering practice of experimental preservation into painting, Capitol Collective considers how the spaces we inhabit and the histories we choose to preserve are continually transformed by those who occupy, remember, and reimagine them.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Zx-tszwMiEKe5oMqrt6rDg.large.jpg",
+      "listingUrl": "https://zanebennettgallery.com/exhibitions/59-capitol-collective-jorge-otero-pailos/overview/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/capitol-collective-jorge-otero-pailos/19888370"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/capitol-collective-jorge-otero-pailos/19888370"
+        }
+      ],
+      "venueUrl": "https://zanebennettgallery.com",
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Jan 9",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-01-10T00:00:00.000Z",
+      "occurrenceCount": 6
+    },
+    {
+      "id": "sfreporter-19386305-2027-01-02",
+      "title": "Deconstructing Landscape",
+      "venue": "Thoma Collection",
+      "address": "540 S Guadalupe St",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition",
+        "Museum"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Drawn from the Carl and Marilynn Thoma Foundation collection, *Deconstructing Landscape* features artists who offer unique interpretations of the traditional picturesque landscape across a variety of genres. At a time when our ecosystem is under threat from increasingly fearsome forces, it is especially poignant to see nature through the lens of artistic expression.\n\nLandscape-based art is a vital theme in the Thoma Foundation’s collection, reflecting the Thomas’ deep-rooted connection to the land. From Carl’s upbringing as a third-generation cattle rancher in the Oklahoma panhandle to the couple’s continued stewardship of their New Mexico ranch and Oregon vineyard, the natural world is central to their story.\n\nFeatured artists include Terry Adkins, Refik Anadol, Larry Bell, Edward Burtynsky, Judy Chicago, DRIFT, Spencer Finch, Dan Flavin, Guillermo Galindo, John Gerrard, Allison Janae Hamilton, Yael Kanarek, Ellsworth Kelly, Rafael Lozano-Hemmer, Helen Lundeberg, Richard Misrach, Quayola, Michal Rovner, Fritz Scholder, Muzae Sesay, David Benjamin Sherry, Yinka Shonibare, Elias Sime, Jennifer Steinkamp, Penelope Umbrico, Woody Vasulka, Will Wilson, and Marina Zurkow.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pZJw3YyJQE2bIJ4DuOrjRQ.large.jpg",
+      "listingUrl": "https://thomacollection.org/deconstructing-landscape/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/deconstructing-landscape/19386305"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/deconstructing-landscape/19386305"
+        }
+      ],
+      "neighborhood": "Railyard & Guadalupe",
+      "displayDate": "On view · Through Mar 27",
+      "runStartDate": "2027-01-02T17:00:00.000Z",
+      "runEndDate": "2027-03-27T23:00:00.000Z",
+      "occurrenceCount": 61
     },
     {
       "id": "sfnewmexican-19875170-2027-01-02",
@@ -1522,6 +973,196 @@
       "neighborhood": "Museum Hill"
     },
     {
+      "id": "sfreporter-20465544-2027-01-02",
+      "title": "Susan Burnstine: Afterglow",
+      "venue": "Obscura Gallery",
+      "address": "225 Delgado St.",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T18:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A solo photographic exhibition by Susan Burnstine, who uses homemade cameras and lenses to photograph vistas across the country, then prints the images on vellum over gold; through Jan. 16.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6IrPG6JEVkqO0ccjVqIOeQ.large.jpg",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/susan-burnstine-afterglow/20465544"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/susan-burnstine-afterglow/20465544"
+        }
+      ],
+      "venueUrl": "https://www.obscuragallery.net",
+      "neighborhood": "Canyon Road",
+      "displayDate": "On view · Through Jan 16",
+      "runStartDate": "2027-01-02T18:00:00.000Z",
+      "runEndDate": "2027-01-17T00:00:00.000Z",
+      "occurrenceCount": 11
+    },
+    {
+      "id": "sfreporter-20439798-2027-01-02",
+      "title": "QUIVER: Vision Beyond Fear",
+      "venue": "Webster Collection and W Department",
+      "address": "54½ Lincoln Avenue",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T18:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new installation by Cochiti Pueblo artist and designer Virgil Ortiz, who works across ceramics, couture, photography, video, performance, and design. Through Feb. 28.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/vSQ_Ex1-3kWVPbQh-FxEwQ.large.jpg",
+      "listingUrl": "https://webstersantafe.com/fine-art/exhibition/virgil-ortiz-quiver-vision-beyond-fear/",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/quiver-vision-beyond-fear/20439798"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/quiver-vision-beyond-fear/20439798"
+        }
+      ],
+      "neighborhood": "Plaza & Downtown",
+      "displayDate": "On view · Through Feb 27",
+      "runStartDate": "2027-01-02T18:00:00.000Z",
+      "runEndDate": "2027-02-28T00:00:00.000Z",
+      "occurrenceCount": 57
+    },
+    {
+      "id": "sfreporter-20434581-2027-01-02",
+      "title": "Paul Shapiro - Southwest by Northwest",
+      "venue": "New Concept Gallery",
+      "address": "610A Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T19:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Exhibition",
+        "Photography"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "Splitting his time between Santa Fe, New Mexico and Washington state's Whidbey Island, the photography artist feels a deep connection to the wild beauty of these distinctly different locales, seeing the commonalities in their ancient and enduring characters; ; through Jan. 3, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dkzc7g3sy0yraOREk7vPXw.large.jpg",
+      "listingUrl": "http://www.newconceptgallery.com",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/paul-shapiro-southwest-by-northwest/20434581"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/paul-shapiro-southwest-by-northwest/20434581"
+        }
+      ],
+      "venueUrl": "https://www.newconceptgallery.com",
+      "neighborhood": "Canyon Road",
+      "displayDate": "On view · Through Jan 15",
+      "runStartDate": "2027-01-02T19:00:00.000Z",
+      "runEndDate": "2027-01-16T00:00:00.000Z",
+      "occurrenceCount": 12
+    },
+    {
+      "id": "sfreporter-20434625-2027-01-02",
+      "title": "Julia Roberts - Sueños de Colores",
+      "venue": "New Concept Gallery",
+      "address": "610A Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T19:00:00.000Z",
+      "endDate": "2027-01-03T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The exhibit will showcase an assortment of southwestern settings that, while informed by real locations, largely exist only in the local artist's dreams; through Sunday, Jan. 3, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/s6V7AgfDrUm27h4VM56nwQ.large.jpg",
+      "listingUrl": "http://www.newconceptgallery.com",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/julia-roberts-suenos-de-colores/20434625"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/julia-roberts-suenos-de-colores/20434625"
+        }
+      ],
+      "venueUrl": "https://www.newconceptgallery.com",
+      "neighborhood": "Canyon Road"
+    },
+    {
+      "id": "sfnewmexican-13613242-2027-01-02",
+      "title": "MYO Stained Glass Honeycomb",
+      "venue": "TLC Stained Glass",
+      "address": "1730 Camino Carlos Rey #100",
+      "city": "Santa Fe",
+      "startDate": "2027-01-02T19:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Mixed Media & Fiber",
+        "Exhibition"
+      ],
+      "priceText": "$75",
+      "isFree": false,
+      "description": "Choose from 4000 kinds of art glass and learn how to foil and solder the pieces together into a finished piece to take home!",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cKyTHFx_hESiQtm4E6ap9g.large.jpg",
+      "listingUrl": "https://tlcstainedglass.com/stained-glass-honeycomb-workshop/",
+      "ticketUrl": "https://tlcstainedglass.com/stained-glass-honeycomb-workshop/",
+      "sources": [
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/myo-stained-glass-honeycomb/13613242"
+        }
+      ],
+      "neighborhood": "Around Santa Fe",
+      "displayDate": "On view · Through Jan 18",
+      "runStartDate": "2027-01-02T19:00:00.000Z",
+      "runEndDate": "2027-01-18T19:00:00.000Z",
+      "occurrenceCount": 17
+    },
+    {
       "id": "sfnewmexican-16049079-2027-01-02",
       "title": "Glass Panel Workshop",
       "venue": "TLC Stained Glass",
@@ -1583,6 +1224,41 @@
         }
       ],
       "neighborhood": "Around Santa Fe"
+    },
+    {
+      "id": "sfnewmexican-19907997-2027-01-03",
+      "title": "Phasmagorica Experience",
+      "venue": "Phasmagorica Chapter House",
+      "address": "Museum Hill",
+      "city": "Santa Fe",
+      "startDate": "2027-01-03T02:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": true,
+      "categories": [
+        "Mixed Media & Fiber",
+        "Exhibition"
+      ],
+      "priceText": "$125",
+      "isFree": false,
+      "description": "**A paranormal experiment where you become the medium.**\n\n*As featured in Forbes and the Los Angeles Times*\n\nInside a converted church in Santa Fe, Phasmagorica is a séance reimagined as art: an exploration of the unseen through sound, ritual and collective intent.\n\nFollow a curving passage into an opulent Salon, where the Archivist's collection traces the history of the séance and paramusicology: sound and frequency as a conduit to the supernatural.\n\nTest your clairvoyance. Attune. Then enter the Chamber, shaped by sacred geometry, spectral light and immersive sound, where the tools of spirit communication are placed in your hands.\n\nGuests report synchronicities, phenomena and encounters we cannot explain.\n\nAfter the experiment, return to the Salon for revelry, refreshments and the inevitable comparison of experience.\n\nEsoteric and social. Unexpectedly, wildly fun.\n\n*\"Neither trickery nor spook show, Phasmagorica is instead a guided tour into realms of wonder and magic. It's completely unique, an awakening of the senses, and maybe even transformative.\"*— Lisa Morton, séance historian and author of *Calling the Spirits*\n\n**Belief optional. Experience inevitable.**\n\nThursday - Sunday · 90 minutes · 13 guests per seating · Adults onlyphasmagorica.com",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/o60HIT7l50iNC3giA5t5yg.large.jpg",
+      "listingUrl": "https://www.phasmagorica.com/",
+      "ticketUrl": "https://www.phasmagorica.com/",
+      "sources": [
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/phasmagorica-experience/19907997"
+        }
+      ],
+      "neighborhood": "Museum Hill",
+      "displayDate": "On view · Through Apr 30",
+      "runStartDate": "2027-01-03T02:00:00.000Z",
+      "runEndDate": "2027-05-01T01:00:00.000Z",
+      "occurrenceCount": 68
     },
     {
       "id": "sfnewmexican-18776047-2027-01-03",
@@ -1687,6 +1363,78 @@
       "neighborhood": "Plaza & Downtown"
     },
     {
+      "id": "sfreporter-20476918-2027-01-03",
+      "title": "Regalos",
+      "venue": "Hecho a Mano",
+      "address": "129 W. Palace Ave",
+      "city": "Santa Fe",
+      "startDate": "2027-01-03T17:00:00.000Z",
+      "endDate": "2027-01-04T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The annual celebration of New Mexico artists returns. Each piece is 12 x 12 inches an opportunity to bring home something original during these holidays; through Jan. 3.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tw1p03qqEEa9jMRvEhhY7w.large.jpg",
+      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-regalos-12-x-12",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/regalos/20476918"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/regalos/20476918"
+        }
+      ],
+      "venueUrl": "https://hechoamano.org",
+      "neighborhood": "Plaza & Downtown"
+    },
+    {
+      "id": "sfreporter-20430102-2027-01-03",
+      "title": "MARTIN FERREYRA: EXUVIA",
+      "venue": "Hecho a Mano",
+      "address": "129 W. Palace Ave",
+      "city": "Santa Fe",
+      "startDate": "2027-01-03T17:00:00.000Z",
+      "endDate": "2027-01-04T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "A new solo show for the Argentine artist revolvings around the psychological concept of masks and their ability to both hide and reveal different aspects of humanity; through Jan. 3.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/MP9D7aEfwE-c58g6JAzFIA.large.jpg",
+      "listingUrl": "https://hechoamano.org/show/hecho-a-mano-martin-ferreyra-exuvia",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/martin-ferreyra-exuvia/20430102"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/martin-ferreyra-exuvia/20430102"
+        }
+      ],
+      "venueUrl": "https://hechoamano.org",
+      "neighborhood": "Plaza & Downtown"
+    },
+    {
       "id": "sfreporter-20325927-2027-01-03",
       "title": "Tinta & Frontera: Ink + Borders",
       "venue": "Jen Tough Gallery",
@@ -1761,6 +1509,42 @@
       ],
       "venueUrl": "https://www.internationalfolkart.org",
       "neighborhood": "Museum Hill"
+    },
+    {
+      "id": "sfreporter-20434625-2027-01-03",
+      "title": "Julia Roberts - Sueños de Colores",
+      "venue": "New Concept Gallery",
+      "address": "610A Canyon Road",
+      "city": "Santa Fe",
+      "startDate": "2027-01-03T19:00:00.000Z",
+      "endDate": "2027-01-04T00:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Exhibition"
+      ],
+      "priceText": "Free",
+      "isFree": true,
+      "description": "The exhibit will showcase an assortment of southwestern settings that, while informed by real locations, largely exist only in the local artist's dreams; through Sunday, Jan. 3, 2027.",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/s6V7AgfDrUm27h4VM56nwQ.large.jpg",
+      "listingUrl": "http://www.newconceptgallery.com",
+      "sources": [
+        "Santa Fe Reporter",
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe Reporter",
+          "url": "https://sfreporter.com/calendar#!/details/julia-roberts-suenos-de-colores/20434625"
+        },
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/julia-roberts-suenos-de-colores/20434625"
+        }
+      ],
+      "venueUrl": "https://www.newconceptgallery.com",
+      "neighborhood": "Canyon Road"
     },
     {
       "id": "sfnewmexican-16049079-2027-01-03",
@@ -1896,6 +1680,38 @@
         }
       ],
       "neighborhood": "Midtown & Siler"
+    },
+    {
+      "id": "sfnewmexican-19705553-2027-01-05",
+      "title": "Artful Soul's \"Open Studio\" !!!",
+      "venue": "Artful Soul: Creative Experiences",
+      "address": "227 Don Gaspar Ave",
+      "city": "Santa Fe",
+      "startDate": "2027-01-05T00:00:00.000Z",
+      "endDate": "2027-01-05T04:00:00.000Z",
+      "hasTime": true,
+      "allDay": false,
+      "isOngoing": false,
+      "categories": [
+        "Opening / Reception",
+        "Drawing & Painting",
+        "Exhibition"
+      ],
+      "isFree": false,
+      "description": "Artful Soul's \"Open Studio Night\" is a gathering of Santa Fe creatives. One Night Per Month: Usually the first Monday of the month. Together we unite, to make art, collaborate, share ideas, inspire each other, critique each other's work, offer support and keep our creative fires alive. The joy of these gatherings is in the synergy created when artists get together. We all work on our own art, sometimes in silence and sometimes sharing and talking. We oftentimes ask each other for feedback and learn many things about each other’s processes. There's NO instruction at our Open Studio. Basic equipment and supplies are included for use such as, easels, paint brushes, aprons, water buckets, paper towels and palette knives. Many participants bring their own art and materials, however, if you'd like to purchase and use Artful Soul's art supplies they are available.. -Acrylic Paint $5 -11 x 14 Stretched Canvas $5 AGAIN...THERE'S NO INSTRUCTION AT OUR OPEN STUDIO NIGHT, JUST ARTISTS CREATING TOGETHER. 5-9 PM / $5.00 Click below to reserve your space. We are limited to 12 Participants, so we suggest you reserve your spot in advance. https://app.squarespacescheduling.com/schedule.php?owner=23124736&appointmentType=31850929",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/1WwzgoPq40yz7UOR1TBWVQ.large.png",
+      "listingUrl": "https://www.facebook.com/events/968304266162912/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22lov_feed%22%2C%22surface%22%3A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+      "ticketUrl": "https://app.squarespacescheduling.com/schedule.php?owner=23124736&appointmentType=31850929",
+      "sources": [
+        "Santa Fe New Mexican"
+      ],
+      "sourceLinks": [
+        {
+          "source": "Santa Fe New Mexican",
+          "url": "https://www.santafenewmexican.com/calendar/#!/details/artful-soul-s-open-studio/19705553"
+        }
+      ],
+      "neighborhood": "Plaza & Downtown"
     },
     {
       "id": "sfreporter-17482791-2027-01-04",
